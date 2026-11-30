@@ -240,3 +240,7 @@ NSE's own daily file: latest saved is 2026-11-27
 13:55  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day
 13:55  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day
 13:55  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day
+14:00  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day
+14:00  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day
+14:05  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day
+14:05  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day
