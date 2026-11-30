@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 12:15 IST",
- "updated_ts": 1796021159,
+ "updated": "2026-11-30 12:26 IST",
+ "updated_ts": 1796021761,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -315,13 +315,6 @@
  ],
  "today_net": 899.0,
  "log": [
-  "10:55  SKIP  ULTRACEMCO  vwap      VWAP reclaim: max 3 trades a day",
-  "11:00  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day",
-  "11:00  CLOSE BEL         target     @ 417.90  net Rs +793 [vwap] (charges 83)",
-  "11:00  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day",
-  "11:00  SKIP  ITC         orb30_2r  ORB30 up: max 3 trades a day",
-  "11:00  SKIP  ITC         orb60     ORB60 up: max 3 trades a day",
-  "11:00  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day",
   "11:05  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day",
   "11:10  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
   "11:10  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
@@ -374,7 +367,14 @@
   "12:05  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day",
   "12:05  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
   "12:10  CLOSE KOTAKBANK   target     @ 514.20  net Rs +740 [vwap] (charges 83)",
-  "12:15  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day"
+  "12:15  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
+  "12:20  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
+  "12:20  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day",
+  "12:20  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day",
+  "12:20  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day",
+  "12:25  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day",
+  "12:25  SKIP  AXISBANK    orb60     ORB60 up: max 3 trades a day",
+  "12:25  SKIP  GRASIM      vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 332,
  "all_wins": 182,
