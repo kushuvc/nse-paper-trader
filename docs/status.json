@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 13:36 IST",
- "updated_ts": 1796025973,
+ "updated": "2026-11-30 13:46 IST",
+ "updated_ts": 1796026575,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,8 +324,6 @@
  ],
  "today_net": 310.0,
  "log": [
-  "11:35  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
-  "11:35  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
   "11:35  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
   "11:35  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
   "11:35  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day",
@@ -383,7 +381,9 @@
   "13:25  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
   "13:35  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day",
   "13:35  SKIP  GRASIM      orb60     ORB60 up: max 3 trades a day",
-  "13:35  SKIP  M&M         orb60     ORB60 up: max 3 trades a day"
+  "13:35  SKIP  M&M         orb60     ORB60 up: max 3 trades a day",
+  "13:40  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
+  "13:45  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 333,
  "all_wins": 182,
