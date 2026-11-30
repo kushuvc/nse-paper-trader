@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 11:41 IST",
- "updated_ts": 1796019075,
+ "updated": "2026-11-30 11:51 IST",
+ "updated_ts": 1796019676,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -288,10 +288,6 @@
  ],
  "today_net": 341.0,
  "log": [
-  "10:30  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day",
-  "10:35  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day",
-  "10:35  SKIP  SHRIRAMFIN  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:35  SKIP  SHRIRAMFIN  orb60     ORB60 up: max 3 trades a day",
   "10:35  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
   "10:35  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
   "10:35  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day",
@@ -347,7 +343,11 @@
   "11:35  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
   "11:40  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
   "11:40  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day",
-  "11:40  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day"
+  "11:40  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day",
+  "11:45  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day",
+  "11:45  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day",
+  "11:45  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day",
+  "11:45  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 329,
  "all_wins": 180,

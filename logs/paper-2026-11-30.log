@@ -182,3 +182,7 @@ NSE's own daily file: latest saved is 2026-11-27
 11:40  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day
 11:40  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day
 11:40  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day
+11:45  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day
+11:45  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day
+11:45  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day
+11:45  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day
