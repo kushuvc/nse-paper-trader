@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 10:41 IST",
- "updated_ts": 1796015466,
+ "updated": "2026-11-30 10:51 IST",
+ "updated_ts": 1796016067,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -261,10 +261,6 @@
  ],
  "today_net": -235.0,
  "log": [
-  "09:55  SKIP  CIPLA       orb30_2r  ORB30 up: max 3 trades a day",
-  "09:55  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day",
-  "09:55  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day",
-  "09:55  SKIP  M&M         orb15     ORB15 down: max 3 trades a day",
   "09:55  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day",
   "09:55  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day",
   "09:55  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day",
@@ -320,7 +316,11 @@
   "10:40  SKIP  APOLLOHOSP  orb60     ORB60 down: max 3 trades a day",
   "10:40  SKIP  COALINDIA   orb30_2r  ORB30 down: max 3 trades a day",
   "10:40  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day",
-  "10:40  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day"
+  "10:40  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
+  "10:45  SKIP  BEL         orb60     ORB60 up: max 3 trades a day",
+  "10:50  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day",
+  "10:50  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day",
+  "10:50  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 326,
  "all_wins": 178,
