@@ -220,3 +220,12 @@ NSE's own daily file: latest saved is 2026-11-27
 13:10  SKIP  ASIANPAINT  vwap      VWAP reclaim: max 3 trades a day
 13:10  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day
 13:10  SKIP  JSWSTEEL    vwap      VWAP reclaim: max 3 trades a day
+13:20  SKIP  ADANIPORTS  orb15     ORB15 up: max 3 trades a day
+13:20  SKIP  ADANIPORTS  orb30_2r  ORB30 up: max 3 trades a day
+13:20  SKIP  ADANIPORTS  orb60     ORB60 up: max 3 trades a day
+13:20  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day
+13:20  SKIP  HDFCBANK    orb15     ORB15 up: max 3 trades a day
+13:20  SKIP  HDFCBANK    orb30_2r  ORB30 up: max 3 trades a day
+13:20  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day
+13:20  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day
+13:25  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day
