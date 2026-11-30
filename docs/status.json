@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 13:46 IST",
- "updated_ts": 1796026575,
+ "updated": "2026-11-30 13:56 IST",
+ "updated_ts": 1796027177,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,12 +324,6 @@
  ],
  "today_net": 310.0,
  "log": [
-  "11:35  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
-  "11:35  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
-  "11:35  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day",
-  "11:35  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
-  "11:40  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
-  "11:40  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day",
   "11:40  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day",
   "11:45  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day",
   "11:45  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day",
@@ -383,7 +377,13 @@
   "13:35  SKIP  GRASIM      orb60     ORB60 up: max 3 trades a day",
   "13:35  SKIP  M&M         orb60     ORB60 up: max 3 trades a day",
   "13:40  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
-  "13:45  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day"
+  "13:45  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day",
+  "13:55  SKIP  TATASTEEL   orb15     ORB15 up: max 3 trades a day",
+  "13:55  SKIP  TATASTEEL   orb30_2r  ORB30 up: max 3 trades a day",
+  "13:55  SKIP  TATASTEEL   orb60     ORB60 up: max 3 trades a day",
+  "13:55  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day",
+  "13:55  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day",
+  "13:55  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 333,
  "all_wins": 182,
