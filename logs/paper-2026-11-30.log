@@ -153,3 +153,18 @@ NSE's own daily file: latest saved is 2026-11-27
 11:10  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day
 11:10  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day
 11:10  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day
+11:15  CLOSE AXISBANK    stop       @ 1395.00  net Rs -597 [orb15] (charges 71)
+11:15  SKIP  HCLTECH     orb15     ORB15 up: max 3 trades a day
+11:15  SKIP  HCLTECH     orb30_2r  ORB30 up: max 3 trades a day
+11:15  SKIP  HCLTECH     orb60     ORB60 up: max 3 trades a day
+11:15  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day
+11:15  SKIP  TCS         orb15     ORB15 up: max 3 trades a day
+11:15  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day
+11:15  SKIP  TCS         orb60     ORB60 up: max 3 trades a day
+11:15  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day
+11:20  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day
+11:20  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day
+11:20  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day
+11:20  SKIP  NESTLEIND   orb30_2r  ORB30 up: max 3 trades a day
+11:20  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day
+11:20  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day
