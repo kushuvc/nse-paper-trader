@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 12:56 IST",
- "updated_ts": 1796023566,
+ "updated": "2026-11-30 13:06 IST",
+ "updated_ts": 1796024168,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,7 +324,6 @@
  ],
  "today_net": 310.0,
  "log": [
-  "11:15  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day",
   "11:15  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
   "11:15  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day",
   "11:15  SKIP  TCS         orb60     ORB60 up: max 3 trades a day",
@@ -383,7 +382,8 @@
   "12:50  SKIP  HDFCBANK    vwap      VWAP reclaim: max 3 trades a day",
   "12:50  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day",
   "12:50  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day",
-  "12:50  SKIP  ULTRACEMCO  vwap      VWAP reclaim: max 3 trades a day"
+  "12:50  SKIP  ULTRACEMCO  vwap      VWAP reclaim: max 3 trades a day",
+  "13:05  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 333,
  "all_wins": 182,
