@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 10:01 IST",
- "updated_ts": 1796013060,
+ "updated": "2026-11-30 10:11 IST",
+ "updated_ts": 1796013661,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -186,12 +186,6 @@
  ],
  "today_net": -610.0,
  "log": [
-  "09:30  SKIP  LT          trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  NTPC        trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  NESTLEIND   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  SBILIFE     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  SBIN        trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  TATACONSUM  trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  TMPV        trap90    tiny target, wide stop: max 3 trades a day",
@@ -245,7 +239,13 @@
   "10:00  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day",
   "10:00  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day"
+  "10:00  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  BEL         orb15     ORB15 down: max 3 trades a day",
+  "10:05  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day",
+  "10:05  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:10  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day",
+  "10:10  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 325,
  "all_wins": 177,

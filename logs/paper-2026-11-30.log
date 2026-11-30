@@ -90,3 +90,9 @@ NSE's own daily file: latest saved is 2026-11-27
 10:00  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day
 10:00  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day
 10:00  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  BEL         orb15     ORB15 down: max 3 trades a day
+10:05  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day
+10:05  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day
+10:10  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day
+10:10  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day
