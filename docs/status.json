@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 09:50 IST",
- "updated_ts": 1796012458,
+ "updated": "2026-11-30 10:01 IST",
+ "updated_ts": 1796013060,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -23,17 +23,6 @@
    "target": 4107.4,
    "entry_time": "09:30",
    "note": "gap +1.1% and go"
-  },
-  "gap_go|HINDUNILVR": {
-   "strategy": "gap_go",
-   "symbol": "HINDUNILVR",
-   "side": 1,
-   "qty": 44,
-   "entry": 2147.4,
-   "stop": 2136.15,
-   "target": 2169.8,
-   "entry_time": "09:30",
-   "note": "gap +1.0% and go"
   },
   "gap_go|ICICIBANK": {
    "strategy": "gap_go",
@@ -173,26 +162,30 @@
    "net": 1.14,
    "r": 0.002,
    "mode": "live"
+  },
+  {
+   "strategy": "gap_go",
+   "symbol": "HINDUNILVR",
+   "side": 1,
+   "qty": 44,
+   "entry": 2147.4,
+   "stop": 2136.15,
+   "target": 2169.8,
+   "entry_time": "09:30",
+   "note": "gap +1.0% and go",
+   "date": "2026-11-30",
+   "exit": 2136.15,
+   "exit_time": "10:00",
+   "reason": "stop",
+   "gross": -532.7,
+   "charges": 80.36,
+   "net": -613.06,
+   "r": -1.239,
+   "mode": "live"
   }
  ],
- "today_net": 3.0,
+ "today_net": -610.0,
  "log": [
-  "09:30  SKIP  CIPLA       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  COALINDIA   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ETERNAL     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  GRASIM      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  HDFCLIFE    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  HINDUNILVR  BUY     44 @ 2147.40  stop 2136.15  target 2169.80  [gap_go: gap +1.0% and go]",
-  "09:30  SKIP  HINDUNILVR  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  ICICIBANK   BUY     47 @ 1621.90  stop 1611.30  target 1643.10  [gap_go: gap +1.2% and go]",
-  "09:30  SKIP  ICICIBANK   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ITC         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  INFY        trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  INDIGO      gap_go    gap -1.3% and go: max 3 trades a day",
-  "09:30  SKIP  JSWSTEEL    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  JIOFIN      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  KOTAKBANK   gap_go    gap +1.1% and go: max 3 trades a day",
-  "09:30  SKIP  KOTAKBANK   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  LT          trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  NTPC        trap90    tiny target, wide stop: max 3 trades a day",
@@ -236,12 +229,49 @@
   "09:50  OPEN  BAJFINANCE  SHORT   59 @ 1083.70  stop 1092.10  target 1067.00  [orb30_2r: ORB30 down]",
   "09:50  OPEN  ETERNAL     BUY    120 @ 367.50  stop 363.35  target 375.80  [orb30_2r: ORB30 up]",
   "09:50  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day"
+  "09:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  CIPLA       orb15     ORB15 up: max 3 trades a day",
+  "09:55  SKIP  CIPLA       orb30_2r  ORB30 up: max 3 trades a day",
+  "09:55  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day",
+  "09:55  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  M&M         orb15     ORB15 down: max 3 trades a day",
+  "09:55  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day",
+  "09:55  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  POWERGRID   orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  CLOSE HINDUNILVR  stop       @ 2136.15  net Rs -613 [gap_go] (charges 80)",
+  "10:00  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day"
  ],
- "all_trades": 324,
+ "all_trades": 325,
  "all_wins": 177,
- "all_net": -11721.0,
+ "all_net": -12334.0,
  "recent": [
+  {
+   "date": "2026-11-30",
+   "symbol": "HINDUNILVR",
+   "strategy": "gap_go",
+   "side": "1",
+   "qty": "44",
+   "entry_time": "09:30",
+   "entry": "2147.4",
+   "stop": "2136.15",
+   "target": "2169.8",
+   "exit_time": "10:00",
+   "exit": "2136.15",
+   "reason": "stop",
+   "gross": "-532.7",
+   "charges": "80.36",
+   "net": "-613.06",
+   "r": "-1.239",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-11-30",
    "symbol": "AXISBANK",
@@ -745,27 +775,6 @@
    "mode": "live",
    "via": "orb30_2r",
    "setup": "short, before 10:30, with market, no gap, wide stop, after usual delivery, after a mixed market"
-  },
-  {
-   "date": "2026-11-26",
-   "symbol": "HINDALCO",
-   "strategy": "orb30_2r",
-   "side": "1",
-   "qty": "37",
-   "entry_time": "09:50",
-   "entry": "907.7",
-   "stop": "894.45",
-   "target": "934.2",
-   "exit_time": "15:15",
-   "exit": "917.5",
-   "reason": "square-off",
-   "gross": "349.09",
-   "charges": "35.85",
-   "net": "313.24",
-   "r": "0.639",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -784,7 +793,7 @@
   "2026-11-25": -195.0,
   "2026-11-26": 3152.0,
   "2026-11-27": -525.0,
-  "2026-11-30": 3.0
+  "2026-11-30": -610.0
  },
  "by_strategy": {
   "orb15": {
@@ -816,12 +825,12 @@
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 39,
+   "today_trades": 1,
+   "today_net": -613,
+   "open": 2,
+   "all_trades": 40,
    "all_wins": 17,
-   "all_net": 904
+   "all_net": 291
   },
   "gap_fade": {
    "desc": "gap >=1% that reverses: target yesterday's close",
@@ -1040,11 +1049,11 @@
     ]
    },
    "gap_go": {
-    "days": 15,
-    "trades": 39,
-    "net": 904,
-    "per_trade": 23,
-    "t": -0.01,
+    "days": 16,
+    "trades": 40,
+    "net": 291,
+    "per_trade": 7,
+    "t": -0.15,
     "drawdown": -3286,
     "passed": 2,
     "of": 7,
@@ -1054,31 +1063,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "15 of 60 days"
+      "now": "16 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "39 of 150 trades"
+      "now": "40 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": true,
-      "now": "Rs +23 a trade"
+      "now": "Rs +7 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.01"
+      "now": "t = -0.15"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -257 then Rs +1161"
+      "now": "Rs -845 then Rs +1136"
      },
      {
       "id": "drawdown",

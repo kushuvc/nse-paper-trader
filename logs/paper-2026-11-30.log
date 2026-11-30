@@ -74,3 +74,19 @@ NSE's own daily file: latest saved is 2026-11-27
 09:50  OPEN  ETERNAL     BUY    120 @ 367.50  stop 363.35  target 375.80  [orb30_2r: ORB30 up]
 09:50  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day
 09:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  CIPLA       orb15     ORB15 up: max 3 trades a day
+09:55  SKIP  CIPLA       orb30_2r  ORB30 up: max 3 trades a day
+09:55  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day
+09:55  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  M&M         orb15     ORB15 down: max 3 trades a day
+09:55  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day
+09:55  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  POWERGRID   orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day
+10:00  CLOSE HINDUNILVR  stop       @ 2136.15  net Rs -613 [gap_go] (charges 80)
+10:00  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day
+10:00  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day
+10:00  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day
