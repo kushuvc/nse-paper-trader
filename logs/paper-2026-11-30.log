@@ -247,3 +247,9 @@ NSE's own daily file: latest saved is 2026-11-27
 14:15  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day
 14:25  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day
 14:30  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day
+14:50  SKIP  BAJAJFINSV  vwap      VWAP reclaim: after 14:30
+14:50  SKIP  ETERNAL     vwap      VWAP reclaim: after 14:30
+14:50  SKIP  ICICIBANK   vwap      VWAP reclaim: after 14:30
+14:50  SKIP  SBIN        vwap      VWAP reclaim: after 14:30
+14:55  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: after 14:30
+14:55  SKIP  BAJAJFINSV  orb60     ORB60 up: after 14:30

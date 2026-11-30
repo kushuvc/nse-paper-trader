@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 14:46 IST",
- "updated_ts": 1796030186,
+ "updated": "2026-11-30 14:56 IST",
+ "updated_ts": 1796030788,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,12 +324,6 @@
  ],
  "today_net": 310.0,
  "log": [
-  "12:00  SKIP  BSE         orb15     ORB15 down: max 3 trades a day",
-  "12:00  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
-  "12:00  SKIP  BSE         orb60     ORB60 down: max 3 trades a day",
-  "12:00  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
-  "12:00  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
-  "12:05  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day",
   "12:05  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day",
   "12:05  CLOSE ITC         target     @ 309.35  net Rs +364 [vwap] (charges 82)",
   "12:05  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day",
@@ -383,7 +377,13 @@
   "14:05  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day",
   "14:15  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
   "14:25  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
-  "14:30  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day"
+  "14:30  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day",
+  "14:50  SKIP  BAJAJFINSV  vwap      VWAP reclaim: after 14:30",
+  "14:50  SKIP  ETERNAL     vwap      VWAP reclaim: after 14:30",
+  "14:50  SKIP  ICICIBANK   vwap      VWAP reclaim: after 14:30",
+  "14:50  SKIP  SBIN        vwap      VWAP reclaim: after 14:30",
+  "14:55  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: after 14:30",
+  "14:55  SKIP  BAJAJFINSV  orb60     ORB60 up: after 14:30"
  ],
  "all_trades": 333,
  "all_wins": 182,
