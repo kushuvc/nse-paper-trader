@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 14:56 IST",
- "updated_ts": 1796030788,
+ "updated": "2026-11-30 15:06 IST",
+ "updated_ts": 1796031390,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -32,17 +32,6 @@
    "entry": 2595.3,
    "stop": 2561.75,
    "target": 2628.85,
-   "entry_time": "09:35",
-   "note": "ORB15 up"
-  },
-  "orb15|BAJAJFINSV": {
-   "strategy": "orb15",
-   "symbol": "BAJAJFINSV",
-   "side": 1,
-   "qty": 49,
-   "entry": 1874.3,
-   "stop": 1864.2,
-   "target": 1884.4,
    "entry_time": "09:35",
    "note": "ORB15 up"
   },
@@ -320,13 +309,30 @@
    "net": -589.28,
    "r": -1.189,
    "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "BAJAJFINSV",
+   "side": 1,
+   "qty": 49,
+   "entry": 1874.3,
+   "stop": 1864.2,
+   "target": 1884.4,
+   "entry_time": "09:35",
+   "note": "ORB15 up",
+   "date": "2026-11-30",
+   "exit": 1884.4,
+   "exit_time": "15:00",
+   "reason": "target",
+   "gross": 458.06,
+   "charges": 79.71,
+   "net": 378.35,
+   "r": 0.764,
+   "mode": "live"
   }
  ],
- "today_net": 310.0,
+ "today_net": 688.0,
  "log": [
-  "12:05  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day",
-  "12:05  CLOSE ITC         target     @ 309.35  net Rs +364 [vwap] (charges 82)",
-  "12:05  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day",
   "12:05  SKIP  LT          orb60     ORB60 up: max 3 trades a day",
   "12:05  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day",
   "12:05  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
@@ -383,12 +389,36 @@
   "14:50  SKIP  ICICIBANK   vwap      VWAP reclaim: after 14:30",
   "14:50  SKIP  SBIN        vwap      VWAP reclaim: after 14:30",
   "14:55  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: after 14:30",
-  "14:55  SKIP  BAJAJFINSV  orb60     ORB60 up: after 14:30"
+  "14:55  SKIP  BAJAJFINSV  orb60     ORB60 up: after 14:30",
+  "15:00  CLOSE BAJAJFINSV  target     @ 1884.40  net Rs +378 [orb15] (charges 80)",
+  "15:00  SKIP  DRREDDY     vwap      VWAP loss: after 14:30",
+  "15:05  SKIP  MAXHEALTH   vwap      VWAP loss: after 14:30"
  ],
- "all_trades": 333,
- "all_wins": 182,
- "all_net": -11414.0,
+ "all_trades": 334,
+ "all_wins": 183,
+ "all_net": -11036.0,
  "recent": [
+  {
+   "date": "2026-11-30",
+   "symbol": "BAJAJFINSV",
+   "strategy": "orb15",
+   "side": "1",
+   "qty": "49",
+   "entry_time": "09:35",
+   "entry": "1874.3",
+   "stop": "1864.2",
+   "target": "1884.4",
+   "exit_time": "15:00",
+   "exit": "1884.4",
+   "reason": "target",
+   "gross": "458.06",
+   "charges": "79.71",
+   "net": "378.35",
+   "r": "0.764",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-11-30",
    "symbol": "BAJFINANCE",
@@ -892,27 +922,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-11-27",
-   "symbol": "ADANIPORTS",
-   "strategy": "trap90",
-   "side": "1",
-   "qty": "17",
-   "entry_time": "09:30",
-   "entry": "1925.9",
-   "stop": "1897.0",
-   "target": "1928.8",
-   "exit_time": "11:45",
-   "exit": "1897.0",
-   "reason": "stop",
-   "gross": "-504.3",
-   "charges": "34.4",
-   "net": "-538.7",
-   "r": "-1.096",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -931,17 +940,17 @@
   "2026-11-25": -195.0,
   "2026-11-26": 3152.0,
   "2026-11-27": -525.0,
-  "2026-11-30": 311.0
+  "2026-11-30": 689.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 1,
-   "today_net": -597,
-   "open": 2,
-   "all_trades": 46,
-   "all_wins": 26,
-   "all_net": -1312
+   "today_trades": 2,
+   "today_net": -219,
+   "open": 1,
+   "all_trades": 47,
+   "all_wins": 27,
+   "all_net": -934
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
@@ -1023,10 +1032,10 @@
   "accounts": {
    "orb15": {
     "days": 16,
-    "trades": 46,
-    "net": -1312,
-    "per_trade": -29,
-    "t": -0.45,
+    "trades": 47,
+    "net": -934,
+    "per_trade": -20,
+    "t": -0.33,
     "drawdown": -3580,
     "passed": 1,
     "of": 7,
@@ -1042,25 +1051,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "46 of 150 trades"
+      "now": "47 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -29 a trade"
+      "now": "Rs -20 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.45"
+      "now": "t = -0.33"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -2466 then Rs +1154"
+      "now": "Rs -2466 then Rs +1532"
      },
      {
       "id": "drawdown",
