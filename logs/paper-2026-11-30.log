@@ -284,3 +284,26 @@ NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
   2026-11-30: saved. 1586 of 2795 shares rose (57.5%), Nifty 50 26,151 (+2.12%), 58% of the money traded was taken for delivery, India VIX 16.16.
 1 new. 100 days saved, 2026-07-08 to 2026-11-30.
 Latest day, 2026-11-30: 1586 of 2795 shares rose (57.5%), Nifty 50 26,151 (+2.12%), 58% of the money traded was taken for delivery, India VIX 16.16.
+PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
+Learner: model from 74 days of history
+NSE's own daily file: latest saved is 2026-11-30
+19:50  SKIP  ADANIENT    vwap      VWAP loss: past square-off
+19:50  SKIP  ADANIPORTS  vwap      VWAP loss: past square-off
+19:50  SKIP  BSE         vwap      VWAP reclaim: past square-off
+19:50  SKIP  BHARTIARTL  orb60     ORB60 up: past square-off
+19:50  SKIP  JIOFIN      orb60     ORB60 up: past square-off
+19:50  SKIP  JIOFIN      vwap      VWAP reclaim: past square-off
+19:50  SKIP  ONGC        vwap      VWAP loss: past square-off
+19:50  SKIP  RELIANCE    vwap      VWAP loss: past square-off
+19:50  SKIP  SHRIRAMFIN  vwap      VWAP reclaim: past square-off
+19:50  SKIP  ULTRACEMCO  orb60     ORB60 up: past square-off
+19:50  SKIP  ULTRACEMCO  vwap      VWAP reclaim: past square-off
+2026-11-30: 18 closed (13 won), 0 still open, net Rs +1846 after charges
+  orb15     3 trades, net Rs -472
+  orb30_2r  3 trades, net Rs +296
+  orb60     3 trades, net Rs +769
+  gap_go    3 trades, net Rs -647
+  gap_fade  0 trades, net Rs +0
+  vwap      3 trades, net Rs +1896
+  trap90    3 trades, net Rs +3
+  learner   0 trades, net Rs +0
