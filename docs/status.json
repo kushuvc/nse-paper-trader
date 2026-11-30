@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 11:01 IST",
- "updated_ts": 1796016669,
+ "updated": "2026-11-30 11:11 IST",
+ "updated_ts": 1796017270,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -279,10 +279,6 @@
  ],
  "today_net": 938.0,
  "log": [
-  "10:00  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  SKIP  BEL         orb15     ORB15 down: max 3 trades a day",
-  "10:05  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day",
   "10:05  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
   "10:10  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day",
   "10:10  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day",
@@ -338,7 +334,11 @@
   "11:00  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day",
   "11:00  SKIP  ITC         orb30_2r  ORB30 up: max 3 trades a day",
   "11:00  SKIP  ITC         orb60     ORB60 up: max 3 trades a day",
-  "11:00  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day"
+  "11:00  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day",
+  "11:05  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day",
+  "11:10  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
+  "11:10  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
+  "11:10  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 328,
  "all_wins": 180,
