@@ -229,3 +229,6 @@ NSE's own daily file: latest saved is 2026-11-27
 13:20  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day
 13:20  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day
 13:25  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day
+13:35  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day
+13:35  SKIP  GRASIM      orb60     ORB60 up: max 3 trades a day
+13:35  SKIP  M&M         orb60     ORB60 up: max 3 trades a day
