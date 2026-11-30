@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28 04:46 IST",
- "updated_ts": 1795821415,
- "in_session": false,
+ "updated": "2026-11-30 09:10 IST",
+ "updated_ts": 1796010052,
+ "in_session": true,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -11,7 +11,7 @@
   "vwap",
   "trap90"
  ],
- "date": "2026-11-28",
+ "date": "2026-11-30",
  "open": {},
  "closed": [],
  "today_net": 0,
