@@ -66,3 +66,11 @@ NSE's own daily file: latest saved is 2026-11-27
 09:40  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  ETERNAL     orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  BAJAJ-AUTO  orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  BAJAJ-AUTO  SHORT    3 @ 10490.00  stop 10645.00  target 10180.00  [orb30_2r: ORB30 down]
+09:50  SKIP  BAJFINANCE  orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  BAJFINANCE  SHORT   59 @ 1083.70  stop 1092.10  target 1067.00  [orb30_2r: ORB30 down]
+09:50  OPEN  ETERNAL     BUY    120 @ 367.50  stop 363.35  target 375.80  [orb30_2r: ORB30 up]
+09:50  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day
