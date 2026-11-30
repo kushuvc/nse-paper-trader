@@ -186,3 +186,10 @@ NSE's own daily file: latest saved is 2026-11-27
 11:45  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day
 11:45  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day
 11:45  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day
+11:55  CLOSE BSE         stop       @ 3988.85  net Rs -545 [gap_go] (charges 51)
+11:55  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day
+12:00  SKIP  BSE         orb15     ORB15 down: max 3 trades a day
+12:00  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day
+12:00  SKIP  BSE         orb60     ORB60 down: max 3 trades a day
+12:00  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day
+12:00  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day
