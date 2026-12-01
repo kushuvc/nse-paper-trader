@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 13:56 IST",
- "updated_ts": 1796113580,
+ "updated": "2026-12-01 14:06 IST",
+ "updated_ts": 1796114182,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -433,7 +433,6 @@
  ],
  "today_net": -2243.0,
  "log": [
-  "11:20  SKIP  M&M         learner   via orb60 (expects +0.09R): max 3 trades a day",
   "11:20  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
   "11:25  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day",
   "11:25  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day",
@@ -492,7 +491,8 @@
   "13:40  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day",
   "13:40  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day",
   "13:40  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day",
-  "13:45  SKIP  ITC         vwap      VWAP loss: max 3 trades a day"
+  "13:45  SKIP  ITC         vwap      VWAP loss: max 3 trades a day",
+  "14:00  SKIP  ASIANPAINT  vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 356,
  "all_wins": 195,
