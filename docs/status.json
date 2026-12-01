@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 12:01 IST",
- "updated_ts": 1796106682,
+ "updated": "2026-12-01 12:11 IST",
+ "updated_ts": 1796107284,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -388,9 +388,6 @@
  ],
  "today_net": -1162.0,
  "log": [
-  "10:50  CLOSE ADANIENT    target     @ 2600.20  net Rs +433 [orb15] (charges 44)",
-  "10:50  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
-  "10:50  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day",
   "10:50  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day",
   "10:50  CLOSE BAJFINANCE  target     @ 1083.40  net Rs +383 [orb60] (charges 78)",
   "10:50  SKIP  JSWSTEEL    vwap      VWAP reclaim: max 3 trades a day",
@@ -447,7 +444,10 @@
   "12:00  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
   "12:00  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
   "12:00  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day",
-  "12:00  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day"
+  "12:00  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day",
+  "12:10  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
+  "12:10  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day",
+  "12:10  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 351,
  "all_wins": 193,
