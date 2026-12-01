@@ -356,3 +356,8 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-01,LT,vwap,-1,23,10:25,4172.0,4185.4,4145.2,12:50,4145.2,target,578.14,80.97,497.17,1.613,live,,
 2026-12-01,HDFCLIFE,vwap,1,72,10:20,601.95,595.05,615.65,13:40,595.05,stop,-514.04,45.64,-559.68,-1.127,live,,
 2026-12-01,INFY,gap_go,-1,85,09:30,1166.2,1171.2,1156.2,14:10,1171.2,stop,-464.74,82.16,-546.9,-1.287,live,,
+2026-12-01,BSE,orb15,1,5,09:35,4137.0,4050.05,4223.95,15:15,4088.0,square-off,-253.23,21.78,-275.01,-0.633,live,,
+2026-12-01,HINDALCO,orb30_2r,-1,71,09:50,917.7,924.7,903.8,15:15,916.55,square-off,55.6,69.06,-13.46,-0.027,live,,
+2026-12-01,ICICIBANK,learner,1,28,09:30,1657.7,1639.95,1685.1,15:15,1654.9,square-off,-96.95,49.17,-146.12,-0.294,live,gap_fade,"long, before 10:30, flat market, against gap, wide stop, after usual delivery, after a mixed market"
+2026-12-01,ICICIBANK,gap_fade,1,28,09:30,1657.7,1639.95,1685.1,15:15,1654.9,square-off,-96.95,49.17,-146.12,-0.294,live,,
+2026-12-01,INDIGO,learner,-1,8,11:00,5666.0,5726.5,5545.0,15:15,5646.0,square-off,141.9,48.0,93.9,0.194,live,orb30_2r,"short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market"

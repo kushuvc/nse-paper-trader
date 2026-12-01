@@ -227,3 +227,10 @@ NSE's own daily file: latest saved is 2026-11-30
 14:50  SKIP  TRENT       vwap      VWAP reclaim: after 14:30
 14:55  SKIP  ICICIBANK   vwap      VWAP reclaim: after 14:30
 15:00  SKIP  ETERNAL     vwap      VWAP loss: after 14:30
+15:15  SKIP  ADANIENT    vwap      VWAP loss: past square-off
+15:15  CLOSE BSE         square-off @ 4088.00  net Rs -275 [orb15] (charges 22)
+15:15  CLOSE HINDALCO    square-off @ 916.55  net Rs -13 [orb30_2r] (charges 69)
+15:15  SKIP  HINDUNILVR  orb60     ORB60 up: past square-off
+15:15  CLOSE ICICIBANK   square-off @ 1654.90  net Rs -146 [learner] (charges 49)
+15:15  CLOSE ICICIBANK   square-off @ 1654.90  net Rs -146 [gap_fade] (charges 49)
+15:15  CLOSE INDIGO      square-off @ 5646.00  net Rs +94 [learner] (charges 48)
