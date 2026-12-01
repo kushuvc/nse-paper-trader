@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 10:11 IST",
- "updated_ts": 1796100061,
+ "updated": "2026-12-01 10:21 IST",
+ "updated_ts": 1796100663,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -172,6 +172,61 @@
    "target": 903.8,
    "entry_time": "09:50",
    "note": "ORB30 down"
+  },
+  "orb60|APOLLOHOSP": {
+   "strategy": "orb60",
+   "symbol": "APOLLOHOSP",
+   "side": -1,
+   "qty": 10,
+   "entry": 9101.5,
+   "stop": 9150.5,
+   "target": 9052.5,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
+  },
+  "orb60|BAJFINANCE": {
+   "strategy": "orb60",
+   "symbol": "BAJFINANCE",
+   "side": -1,
+   "qty": 80,
+   "entry": 1089.6,
+   "stop": 1095.8,
+   "target": 1083.4,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
+  },
+  "vwap|HCLTECH": {
+   "strategy": "vwap",
+   "symbol": "HCLTECH",
+   "side": -1,
+   "qty": 70,
+   "entry": 1423.7,
+   "stop": 1428.45,
+   "target": 1414.3,
+   "entry_time": "10:20",
+   "note": "VWAP loss"
+  },
+  "orb60|HDFCLIFE": {
+   "strategy": "orb60",
+   "symbol": "HDFCLIFE",
+   "side": 1,
+   "qty": 135,
+   "entry": 601.95,
+   "stop": 598.25,
+   "target": 605.6,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
+  },
+  "vwap|HDFCLIFE": {
+   "strategy": "vwap",
+   "symbol": "HDFCLIFE",
+   "side": 1,
+   "qty": 72,
+   "entry": 601.95,
+   "stop": 595.05,
+   "target": 615.65,
+   "entry_time": "10:20",
+   "note": "VWAP reclaim"
   }
  },
  "closed": [
@@ -218,18 +273,6 @@
  ],
  "today_net": 2.0,
  "log": [
-  "09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  MARUTI      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  RELIANCE    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  SBILIFE     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  SBIN        SHORT   87 @ 1143.80  stop 1148.00  target 1135.40  [gap_go: gap -1.5% and go]",
-  "09:30  SKIP  SUNPHARMA   gap_go    gap -1.2% and go: max 3 trades a day",
-  "09:30  SKIP  TATACONSUM  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TMPV        gap_go    gap +1.9% and go: max 3 trades a day",
-  "09:30  SKIP  TMPV        trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TECHM       gap_go    gap -2.0% and go: max 3 trades a day",
-  "09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TRENT       trap90    tiny target, wide stop: max 3 trades a day",
   "09:35  OPEN  ADANIENT    SHORT   16 @ 2631.10  stop 2662.00  target 2600.20  [orb15: ORB15 down]",
   "09:35  CLOSE ASIANPAINT  target     @ 2579.85  net Rs +1 [trap90] (charges 33)",
   "09:35  CLOSE AXISBANK    target     @ 1415.60  net Rs +1 [trap90] (charges 35)",
@@ -277,7 +320,19 @@
   "10:10  SKIP  BAJFINANCE  orb15     ORB15 down: max 3 trades a day",
   "10:10  SKIP  BAJFINANCE  orb30_2r  ORB30 down: max 3 trades a day",
   "10:10  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
-  "10:10  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day"
+  "10:10  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:15  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day",
+  "10:15  SKIP  APOLLOHOSP  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:15  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
+  "10:15  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:20  OPEN  APOLLOHOSP  SHORT   10 @ 9101.50  stop 9150.50  target 9052.50  [orb60: ORB60 down]",
+  "10:20  OPEN  BAJFINANCE  SHORT   80 @ 1089.60  stop 1095.80  target 1083.40  [orb60: ORB60 down]",
+  "10:20  OPEN  HCLTECH     SHORT   70 @ 1423.70  stop 1428.45  target 1414.30  [vwap: VWAP loss]",
+  "10:20  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day",
+  "10:20  OPEN  HDFCLIFE    BUY    135 @ 601.95  stop 598.25  target 605.60  [orb60: ORB60 up]",
+  "10:20  OPEN  HDFCLIFE    BUY     72 @ 601.95  stop 595.05  target 615.65  [vwap: VWAP reclaim]",
+  "10:20  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day",
+  "10:20  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 341,
  "all_wins": 189,
@@ -851,7 +906,7 @@
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 48,
    "all_wins": 25,
    "all_net": -4369
@@ -878,7 +933,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 2,
    "all_trades": 48,
    "all_wins": 22,
    "all_net": -2021
