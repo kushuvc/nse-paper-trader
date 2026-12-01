@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 12:36 IST",
- "updated_ts": 1796108767,
+ "updated": "2026-12-01 12:46 IST",
+ "updated_ts": 1796109368,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -415,10 +415,6 @@
  ],
  "today_net": -2181.0,
  "log": [
-  "10:55  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:55  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
-  "11:00  CLOSE APOLLOHOSP  target     @ 9052.50  net Rs +374 [orb60] (charges 79)",
-  "11:00  CLOSE HDFCLIFE    stop       @ 598.25  net Rs -608 [orb60] (charges 76)",
   "11:00  OPEN  INDIGO      SHORT    8 @ 5666.00  stop 5726.50  target 5545.00  [learner via orb30_2r, expects +0.12R: short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market]",
   "11:00  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day",
   "11:00  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
@@ -474,7 +470,11 @@
   "12:25  SKIP  JSWSTEEL    vwap      VWAP reclaim: max 3 trades a day",
   "12:25  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day",
   "12:25  SKIP  TCS         orb60     ORB60 up: max 3 trades a day",
-  "12:30  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day"
+  "12:30  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day",
+  "12:40  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day",
+  "12:40  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
+  "12:45  SKIP  ITC         vwap      VWAP loss: max 3 trades a day",
+  "12:45  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 354,
  "all_wins": 194,
