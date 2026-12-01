@@ -212,3 +212,10 @@ NSE's own daily file: latest saved is 2026-11-30
 13:40  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day
 13:45  SKIP  ITC         vwap      VWAP loss: max 3 trades a day
 14:00  SKIP  ASIANPAINT  vwap      VWAP reclaim: max 3 trades a day
+14:10  CLOSE INFY        stop       @ 1171.20  net Rs -547 [gap_go] (charges 82)
+14:15  SKIP  HCLTECH     orb15     ORB15 up: max 3 trades a day
+14:15  SKIP  HCLTECH     orb30_2r  ORB30 up: max 3 trades a day
+14:15  SKIP  HCLTECH     orb60     ORB60 up: max 3 trades a day
+14:15  SKIP  INFY        orb15     ORB15 up: max 3 trades a day
+14:15  SKIP  INFY        orb30_2r  ORB30 up: max 3 trades a day
+14:15  SKIP  INFY        orb60     ORB60 up: max 3 trades a day
