@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 09:50 IST",
- "updated_ts": 1796098858,
+ "updated": "2026-12-01 10:01 IST",
+ "updated_ts": 1796099460,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -218,12 +218,6 @@
  ],
  "today_net": 2.0,
  "log": [
-  "09:30  SKIP  BAJAJFINSV  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BEL         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  COALINDIA   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  DRREDDY     BUY     23 @ 1401.00  stop 1379.80  target 1443.40  [gap_go: gap +1.1% and go]",
-  "09:30  SKIP  DRREDDY     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  HINDALCO    trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  OPEN  ICICIBANK   BUY     28 @ 1657.70  stop 1639.95  target 1685.10  [learner via gap_fade, expects +0.08R: long, before 10:30, flat market, against gap, wide stop, after usual delivery, after a mixed market]",
   "09:30  OPEN  ICICIBANK   BUY     28 @ 1657.70  stop 1639.95  target 1685.10  [gap_fade: gap -2.4% fading]",
@@ -277,7 +271,13 @@
   "09:50  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
   "09:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
   "09:50  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day"
+  "09:50  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day",
+  "09:55  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  CIPLA       orb15     ORB15 up: max 3 trades a day",
+  "09:55  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day",
+  "09:55  SKIP  POWERGRID   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 341,
  "all_wins": 189,

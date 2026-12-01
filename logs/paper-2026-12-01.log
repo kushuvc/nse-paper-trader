@@ -81,3 +81,9 @@ NSE's own daily file: latest saved is 2026-11-30
 09:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day
 09:50  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day
 09:50  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day
+09:55  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  CIPLA       orb15     ORB15 up: max 3 trades a day
+09:55  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day
+09:55  SKIP  POWERGRID   orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day
