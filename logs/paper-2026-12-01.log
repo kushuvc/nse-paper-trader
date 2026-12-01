@@ -203,3 +203,5 @@ NSE's own daily file: latest saved is 2026-11-30
 12:55  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day
 13:00  SKIP  ADANIENT    vwap      VWAP loss: max 3 trades a day
 13:15  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day
+13:20  SKIP  TCS         vwap      VWAP loss: max 3 trades a day
+13:25  SKIP  ADANIENT    vwap      VWAP loss: max 3 trades a day
