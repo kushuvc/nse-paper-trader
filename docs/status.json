@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01 11:06 IST",
- "updated_ts": 1796103387,
- "in_session": false,
+ "updated": "2026-12-01 11:11 IST",
+ "updated_ts": 1796103672,
+ "in_session": true,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -379,8 +379,6 @@
  ],
  "today_net": -628.0,
  "log": [
-  "10:25  SKIP  CIPLA       orb30_2r  ORB30 up: max 3 trades a day",
-  "10:25  SKIP  CIPLA       orb60     ORB60 up: max 3 trades a day",
   "10:25  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day",
   "10:25  OPEN  LT          SHORT   23 @ 4172.00  stop 4185.40  target 4145.20  [vwap: VWAP loss]",
   "10:25  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day",
@@ -438,7 +436,9 @@
   "11:00  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
   "11:00  SKIP  LT          orb60     ORB60 down: max 3 trades a day",
   "11:00  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day",
-  "11:00  SKIP  MARUTI      orb60     ORB60 down: max 3 trades a day"
+  "11:00  SKIP  MARUTI      orb60     ORB60 down: max 3 trades a day",
+  "11:05  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
+  "11:05  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 350,
  "all_wins": 193,
