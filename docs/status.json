@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 14:26 IST",
- "updated_ts": 1796115385,
+ "updated": "2026-12-01 14:36 IST",
+ "updated_ts": 1796115986,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -442,8 +442,6 @@
  ],
  "today_net": -2790.0,
  "log": [
-  "11:45  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
-  "11:45  SKIP  ONGC        orb30_2r  ORB30 up: max 3 trades a day",
   "11:45  SKIP  ONGC        orb60     ORB60 up: max 3 trades a day",
   "11:50  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
   "12:00  CLOSE DRREDDY     stop       @ 1379.80  net Rs -534 [gap_go] (charges 34)",
@@ -501,7 +499,9 @@
   "14:15  SKIP  INFY        orb30_2r  ORB30 up: max 3 trades a day",
   "14:15  SKIP  INFY        orb60     ORB60 up: max 3 trades a day",
   "14:20  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day",
-  "14:20  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day"
+  "14:20  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day",
+  "14:30  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
+  "14:30  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 357,
  "all_wins": 195,
