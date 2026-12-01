@@ -138,3 +138,11 @@ NSE's own daily file: latest saved is 2026-11-30
 10:40  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day
 10:40  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day
 10:40  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day
+10:45  CLOSE BAJAJ-AUTO  stop       @ 10371.95  net Rs -334 [learner] (charges 80)
+10:45  CLOSE BAJAJ-AUTO  stop       @ 10371.95  net Rs -334 [gap_fade] (charges 80)
+10:50  CLOSE ADANIENT    target     @ 2600.20  net Rs +433 [orb15] (charges 44)
+10:50  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day
+10:50  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day
+10:50  CLOSE BAJFINANCE  target     @ 1083.40  net Rs +383 [orb60] (charges 78)
+10:50  SKIP  JSWSTEEL    vwap      VWAP reclaim: max 3 trades a day

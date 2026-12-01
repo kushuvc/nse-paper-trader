@@ -342,3 +342,7 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-01,AXISBANK,trap90,1,23,09:30,1413.5,1392.25,1415.6,09:35,1415.6,target,35.29,34.51,0.78,0.002,live,,
 2026-12-01,BAJAJFINSV,orb15,1,52,09:35,1887.8,1878.45,1897.15,10:25,1878.45,stop,-525.37,81.66,-607.03,-1.249,live,,
 2026-12-01,SBIN,gap_go,-1,87,09:30,1143.8,1148.0,1135.4,10:30,1135.4,target,691.14,82.22,608.92,1.666,live,,
+2026-12-01,BAJAJ-AUTO,learner,1,9,09:30,10396.0,10371.95,10550.0,10:45,10371.95,stop,-253.83,80.11,-333.94,-1.543,live,gap_fade,"long, before 10:30, flat market, against gap, tight stop, after usual delivery, after a mixed market"
+2026-12-01,BAJAJ-AUTO,gap_fade,1,9,09:30,10396.0,10371.95,10550.0,10:45,10371.95,stop,-253.83,80.11,-333.94,-1.543,live,,
+2026-12-01,ADANIENT,orb15,-1,16,09:35,2631.1,2662.0,2600.2,10:50,2600.2,target,477.66,44.43,433.23,0.876,live,,
+2026-12-01,BAJFINANCE,orb60,-1,80,10:20,1089.6,1095.8,1083.4,10:50,1083.4,target,461.23,77.89,383.34,0.773,live,,
