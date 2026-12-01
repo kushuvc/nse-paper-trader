@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 11:21 IST",
- "updated_ts": 1796104275,
+ "updated": "2026-12-01 11:31 IST",
+ "updated_ts": 1796104877,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -379,9 +379,6 @@
  ],
  "today_net": -628.0,
  "log": [
-  "10:30  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day",
-  "10:30  CLOSE SBIN        target     @ 1135.40  net Rs +609 [gap_go] (charges 82)",
-  "10:30  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day",
   "10:35  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day",
   "10:35  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day",
   "10:35  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day",
@@ -438,7 +435,10 @@
   "11:20  SKIP  ITC         orb60     ORB60 down: max 3 trades a day",
   "11:20  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day",
   "11:20  SKIP  M&M         learner   via orb60 (expects +0.09R): max 3 trades a day",
-  "11:20  SKIP  M&M         orb60     ORB60 down: max 3 trades a day"
+  "11:20  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
+  "11:25  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day",
+  "11:25  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day",
+  "11:25  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 350,
  "all_wins": 193,
