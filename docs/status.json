@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 10:01 IST",
- "updated_ts": 1796099460,
+ "updated": "2026-12-01 10:11 IST",
+ "updated_ts": 1796100061,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -218,14 +218,6 @@
  ],
  "today_net": 2.0,
  "log": [
-  "09:30  SKIP  HINDALCO    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  ICICIBANK   BUY     28 @ 1657.70  stop 1639.95  target 1685.10  [learner via gap_fade, expects +0.08R: long, before 10:30, flat market, against gap, wide stop, after usual delivery, after a mixed market]",
-  "09:30  OPEN  ICICIBANK   BUY     28 @ 1657.70  stop 1639.95  target 1685.10  [gap_fade: gap -2.4% fading]",
-  "09:30  SKIP  ICICIBANK   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  INFY        SHORT   85 @ 1166.20  stop 1171.20  target 1156.20  [gap_go: gap -1.1% and go]",
-  "09:30  SKIP  INDIGO      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  JSWSTEEL    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  JIOFIN      trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  MARUTI      trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  RELIANCE    trap90    tiny target, wide stop: max 3 trades a day",
@@ -277,7 +269,15 @@
   "09:55  SKIP  CIPLA       orb15     ORB15 up: max 3 trades a day",
   "09:55  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day",
   "09:55  SKIP  POWERGRID   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day"
+  "10:00  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day",
+  "10:05  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day",
+  "10:05  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  ASIANPAINT  orb15     ORB15 up: max 3 trades a day",
+  "10:10  SKIP  ASIANPAINT  orb30_2r  ORB30 up: max 3 trades a day",
+  "10:10  SKIP  BAJFINANCE  orb15     ORB15 down: max 3 trades a day",
+  "10:10  SKIP  BAJFINANCE  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:10  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
+  "10:10  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 341,
  "all_wins": 189,
