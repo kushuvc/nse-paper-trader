@@ -47,3 +47,22 @@ NSE's own daily file: latest saved is 2026-11-30
 09:30  SKIP  TECHM       gap_go    gap -2.0% and go: max 3 trades a day
 09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  TRENT       trap90    tiny target, wide stop: max 3 trades a day
+09:35  OPEN  ADANIENT    SHORT   16 @ 2631.10  stop 2662.00  target 2600.20  [orb15: ORB15 down]
+09:35  CLOSE ASIANPAINT  target     @ 2579.85  net Rs +1 [trap90] (charges 33)
+09:35  CLOSE AXISBANK    target     @ 1415.60  net Rs +1 [trap90] (charges 35)
+09:35  OPEN  BSE         BUY      5 @ 4137.00  stop 4050.05  target 4223.95  [orb15: ORB15 up]
+09:35  OPEN  BAJAJFINSV  BUY     52 @ 1887.80  stop 1878.45  target 1897.15  [orb15: ORB15 up]
+09:35  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  M&M         orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day
