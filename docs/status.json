@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01 12:11 IST",
- "updated_ts": 1796107284,
- "in_session": true,
+ "updated": "2026-12-01 12:15 IST",
+ "updated_ts": 1796107540,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -13,17 +13,6 @@
  ],
  "date": "2026-12-01",
  "open": {
-  "trap90|ADANIPORTS": {
-   "strategy": "trap90",
-   "symbol": "ADANIPORTS",
-   "side": 1,
-   "qty": 17,
-   "entry": 1866.0,
-   "stop": 1838.0,
-   "target": 1868.8,
-   "entry_time": "09:30",
-   "note": "tiny target, wide stop"
-  },
   "learner|ICICIBANK": {
    "strategy": "learner",
    "symbol": "ICICIBANK",
@@ -384,11 +373,30 @@
    "net": -534.25,
    "r": -1.096,
    "mode": "live"
+  },
+  {
+   "strategy": "trap90",
+   "symbol": "ADANIPORTS",
+   "side": 1,
+   "qty": 17,
+   "entry": 1866.0,
+   "stop": 1838.0,
+   "target": 1868.8,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop",
+   "date": "2026-12-01",
+   "exit": 1868.8,
+   "exit_time": "12:15",
+   "reason": "target",
+   "gross": 34.9,
+   "charges": 33.67,
+   "net": 1.23,
+   "r": 0.003,
+   "mode": "live"
   }
  ],
- "today_net": -1162.0,
+ "today_net": -1161.0,
  "log": [
-  "10:50  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day",
   "10:50  CLOSE BAJFINANCE  target     @ 1083.40  net Rs +383 [orb60] (charges 78)",
   "10:50  SKIP  JSWSTEEL    vwap      VWAP reclaim: max 3 trades a day",
   "10:55  CLOSE BAJAJFINSV  stop       @ 1869.90  net Rs -547 [orb30_2r] (charges 42)",
@@ -447,12 +455,34 @@
   "12:00  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day",
   "12:10  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
   "12:10  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day",
-  "12:10  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day"
+  "12:10  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day",
+  "12:15  CLOSE ADANIPORTS  target     @ 1868.80  net Rs +1 [trap90] (charges 34)"
  ],
- "all_trades": 351,
- "all_wins": 193,
- "all_net": -11040.0,
+ "all_trades": 352,
+ "all_wins": 194,
+ "all_net": -11039.0,
  "recent": [
+  {
+   "date": "2026-12-01",
+   "symbol": "ADANIPORTS",
+   "strategy": "trap90",
+   "side": "1",
+   "qty": "17",
+   "entry_time": "09:30",
+   "entry": "1866.0",
+   "stop": "1838.0",
+   "target": "1868.8",
+   "exit_time": "12:15",
+   "exit": "1868.8",
+   "reason": "target",
+   "gross": "34.9",
+   "charges": "33.67",
+   "net": "1.23",
+   "r": "0.003",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-01",
    "symbol": "DRREDDY",
@@ -956,27 +986,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-11-30",
-   "symbol": "CIPLA",
-   "strategy": "orb60",
-   "side": "1",
-   "qty": "61",
-   "entry_time": "10:25",
-   "entry": "1453.9",
-   "stop": "1445.8",
-   "target": "1462.0",
-   "exit_time": "10:55",
-   "exit": "1462.0",
-   "reason": "target",
-   "gross": "458.53",
-   "charges": "78.6",
-   "net": "379.93",
-   "r": "0.769",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -996,7 +1005,7 @@
   "2026-11-26": 3152.0,
   "2026-11-27": -525.0,
   "2026-11-30": 1847.0,
-  "2026-12-01": -1163.0
+  "2026-12-01": -1162.0
  },
  "by_strategy": {
   "orb15": {
@@ -1055,12 +1064,12 @@
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
-   "today_trades": 2,
-   "today_net": 2,
-   "open": 1,
-   "all_trades": 50,
-   "all_wins": 45,
-   "all_net": -2152
+   "today_trades": 3,
+   "today_net": 3,
+   "open": 0,
+   "all_trades": 51,
+   "all_wins": 46,
+   "all_net": -2151
   },
   "learner": {
    "desc": "takes only the signals last night's model expects to profit",
@@ -1418,9 +1427,9 @@
    },
    "trap90": {
     "days": 17,
-    "trades": 50,
-    "net": -2152,
-    "per_trade": -43,
+    "trades": 51,
+    "net": -2151,
+    "per_trade": -42,
     "t": -2.17,
     "drawdown": -2204,
     "passed": 1,
@@ -1437,13 +1446,13 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "50 of 150 trades"
+      "now": "51 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -43 a trade"
+      "now": "Rs -42 a trade"
      },
      {
       "id": "luck",
@@ -1455,7 +1464,7 @@
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1022 then Rs -1130"
+      "now": "Rs -1022 then Rs -1129"
      },
      {
       "id": "drawdown",
