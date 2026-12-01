@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 11:41 IST",
- "updated_ts": 1796105479,
+ "updated": "2026-12-01 11:51 IST",
+ "updated_ts": 1796106080,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -379,12 +379,6 @@
  ],
  "today_net": -628.0,
  "log": [
-  "10:35  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day",
-  "10:40  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:40  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
-  "10:40  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
   "10:40  SKIP  BEL         orb15     ORB15 up: max 3 trades a day",
   "10:40  SKIP  BEL         orb30_2r  ORB30 up: max 3 trades a day",
   "10:40  SKIP  BEL         orb60     ORB60 up: max 3 trades a day",
@@ -438,7 +432,13 @@
   "11:25  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day",
   "11:35  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day",
   "11:40  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
-  "11:40  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day"
+  "11:40  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
+  "11:45  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
+  "11:45  SKIP  INDIGO      vwap      VWAP reclaim: max 3 trades a day",
+  "11:45  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
+  "11:45  SKIP  ONGC        orb30_2r  ORB30 up: max 3 trades a day",
+  "11:45  SKIP  ONGC        orb60     ORB60 up: max 3 trades a day",
+  "11:50  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 350,
  "all_wins": 193,
