@@ -107,3 +107,18 @@ NSE's own daily file: latest saved is 2026-11-30
 10:20  OPEN  HDFCLIFE    BUY     72 @ 601.95  stop 595.05  target 615.65  [vwap: VWAP reclaim]
 10:20  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day
 10:20  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day
+10:25  CLOSE BAJAJFINSV  stop       @ 1878.45  net Rs -607 [orb15] (charges 82)
+10:25  SKIP  CIPLA       orb30_2r  ORB30 up: max 3 trades a day
+10:25  SKIP  CIPLA       orb60     ORB60 up: max 3 trades a day
+10:25  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day
+10:25  OPEN  LT          SHORT   23 @ 4172.00  stop 4185.40  target 4145.20  [vwap: VWAP loss]
+10:25  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day
+10:25  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day
+10:30  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day
+10:30  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day
+10:30  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day
+10:30  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day
+10:30  CLOSE SBIN        target     @ 1135.40  net Rs +609 [gap_go] (charges 82)
+10:30  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day
