@@ -66,3 +66,18 @@ NSE's own daily file: latest saved is 2026-11-30
 09:40  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  BAJAJ-AUTO  orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  LT          orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  TCS         orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  TMPV        orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  BAJAJFINSV  BUY     21 @ 1893.20  stop 1869.90  target 1939.80  [orb30_2r: ORB30 up]
+09:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  HDFCBANK    SHORT   57 @ 862.85  stop 871.50  target 845.65  [orb30_2r: ORB30 down]
+09:50  OPEN  HINDALCO    SHORT   71 @ 917.70  stop 924.70  target 903.80  [orb30_2r: ORB30 down]
+09:50  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day

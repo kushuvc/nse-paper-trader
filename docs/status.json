@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 09:40 IST",
- "updated_ts": 1796098256,
+ "updated": "2026-12-01 09:50 IST",
+ "updated_ts": 1796098858,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -139,6 +139,39 @@
    "target": 1897.15,
    "entry_time": "09:35",
    "note": "ORB15 up"
+  },
+  "orb30_2r|BAJAJFINSV": {
+   "strategy": "orb30_2r",
+   "symbol": "BAJAJFINSV",
+   "side": 1,
+   "qty": 21,
+   "entry": 1893.2,
+   "stop": 1869.9,
+   "target": 1939.8,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "orb30_2r|HDFCBANK": {
+   "strategy": "orb30_2r",
+   "symbol": "HDFCBANK",
+   "side": -1,
+   "qty": 57,
+   "entry": 862.85,
+   "stop": 871.5,
+   "target": 845.65,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
+  },
+  "orb30_2r|HINDALCO": {
+   "strategy": "orb30_2r",
+   "symbol": "HINDALCO",
+   "side": -1,
+   "qty": 71,
+   "entry": 917.7,
+   "stop": 924.7,
+   "target": 903.8,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
   }
  },
  "closed": [
@@ -185,13 +218,6 @@
  ],
  "today_net": 2.0,
  "log": [
-  "09:30  OPEN  ADANIPORTS  BUY     17 @ 1866.00  stop 1838.00  target 1868.80  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  ASIANPAINT  BUY     12 @ 2576.00  stop 2537.35  target 2579.85  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  AXISBANK    BUY     23 @ 1413.50  stop 1392.25  target 1415.60  [trap90: tiny target, wide stop]",
-  "09:30  SKIP  BSE         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  BAJAJ-AUTO  BUY      9 @ 10396.00  stop 10371.95  target 10550.00  [learner via gap_fade, expects +0.08R: long, before 10:30, flat market, against gap, tight stop, after usual delivery, after a mixed market]",
-  "09:30  OPEN  BAJAJ-AUTO  BUY      9 @ 10396.00  stop 10371.95  target 10550.00  [gap_fade: gap -1.5% fading]",
-  "09:30  SKIP  BAJAJ-AUTO  trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  BAJAJFINSV  trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  BEL         trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  COALINDIA   trap90    tiny target, wide stop: max 3 trades a day",
@@ -236,7 +262,22 @@
   "09:40  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day"
+  "09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  BAJAJ-AUTO  orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  TMPV        orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  BAJAJFINSV  BUY     21 @ 1893.20  stop 1869.90  target 1939.80  [orb30_2r: ORB30 up]",
+  "09:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
+  "09:50  OPEN  HDFCBANK    SHORT   57 @ 862.85  stop 871.50  target 845.65  [orb30_2r: ORB30 down]",
+  "09:50  OPEN  HINDALCO    SHORT   71 @ 917.70  stop 924.70  target 903.80  [orb30_2r: ORB30 down]",
+  "09:50  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day",
+  "09:50  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day",
+  "09:50  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 341,
  "all_wins": 189,
@@ -801,7 +842,7 @@
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 48,
    "all_wins": 23,
    "all_net": -3599
