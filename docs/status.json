@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 13:26 IST",
- "updated_ts": 1796198169,
+ "updated": "2026-12-02 13:36 IST",
+ "updated_ts": 1796198771,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -368,10 +368,6 @@
  ],
  "today_net": 265.0,
  "log": [
-  "10:55  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
-  "10:55  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
-  "10:55  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
-  "10:55  SKIP  LT          orb60     ORB60 down: max 3 trades a day",
   "11:00  SKIP  BAJFINANCE  orb15     ORB15 down: max 3 trades a day",
   "11:00  SKIP  BAJFINANCE  orb30_2r  ORB30 down: max 3 trades a day",
   "11:00  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day",
@@ -427,7 +423,11 @@
   "12:55  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day",
   "12:55  SKIP  LT          vwap      VWAP loss: max 3 trades a day",
   "13:15  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
-  "13:15  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day"
+  "13:15  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
+  "13:30  SKIP  BAJFINANCE  vwap      VWAP loss: max 3 trades a day",
+  "13:30  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
+  "13:30  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
+  "13:35  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 373,
  "all_wins": 203,
