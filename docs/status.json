@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 12:26 IST",
- "updated_ts": 1796194560,
+ "updated": "2026-12-02 12:36 IST",
+ "updated_ts": 1796195162,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -152,17 +152,6 @@
    "stop": 909.0,
    "target": 894.6,
    "entry_time": "10:35",
-   "note": "VWAP loss"
-  },
-  "vwap|HDFCLIFE": {
-   "strategy": "vwap",
-   "symbol": "HDFCLIFE",
-   "side": -1,
-   "qty": 170,
-   "entry": 586.3,
-   "stop": 587.5,
-   "target": 583.9,
-   "entry_time": "10:45",
    "note": "VWAP loss"
   }
  },
@@ -346,11 +335,30 @@
    "net": 839.56,
    "r": 1.794,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "HDFCLIFE",
+   "side": -1,
+   "qty": 170,
+   "entry": 586.3,
+   "stop": 587.5,
+   "target": 583.9,
+   "entry_time": "10:45",
+   "note": "VWAP loss",
+   "date": "2026-12-02",
+   "exit": 587.5,
+   "exit_time": "12:30",
+   "reason": "stop",
+   "gross": -243.91,
+   "charges": 82.34,
+   "net": -326.25,
+   "r": -1.599,
+   "mode": "live"
   }
  ],
- "today_net": 1179.0,
+ "today_net": 853.0,
  "log": [
-  "10:45  OPEN  HDFCLIFE    SHORT  170 @ 586.30  stop 587.50  target 583.90  [vwap: VWAP loss]",
   "10:45  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day",
   "10:45  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
   "10:45  SKIP  ONGC        learner   via orb60 (expects +0.05R): max 3 trades a day",
@@ -409,12 +417,34 @@
   "12:25  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day",
   "12:25  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day",
   "12:25  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day",
-  "12:25  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day"
+  "12:25  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day",
+  "12:30  CLOSE HDFCLIFE    stop       @ 587.50  net Rs -326 [vwap] (charges 82)"
  ],
- "all_trades": 371,
+ "all_trades": 372,
  "all_wins": 203,
- "all_net": -11976.0,
+ "all_net": -12302.0,
  "recent": [
+  {
+   "date": "2026-12-02",
+   "symbol": "HDFCLIFE",
+   "strategy": "vwap",
+   "side": "-1",
+   "qty": "170",
+   "entry_time": "10:45",
+   "entry": "586.3",
+   "stop": "587.5",
+   "target": "583.9",
+   "exit_time": "12:30",
+   "exit": "587.5",
+   "reason": "stop",
+   "gross": "-243.91",
+   "charges": "82.34",
+   "net": "-326.25",
+   "r": "-1.599",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-02",
    "symbol": "INDIGO",
@@ -918,27 +948,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-01",
-   "symbol": "BAJFINANCE",
-   "strategy": "orb60",
-   "side": "-1",
-   "qty": "80",
-   "entry_time": "10:20",
-   "entry": "1089.6",
-   "stop": "1095.8",
-   "target": "1083.4",
-   "exit_time": "10:50",
-   "exit": "1083.4",
-   "reason": "target",
-   "gross": "461.23",
-   "charges": "77.89",
-   "net": "383.34",
-   "r": "0.773",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -959,7 +968,7 @@
   "2026-11-27": -525.0,
   "2026-11-30": 1847.0,
   "2026-12-01": -3278.0,
-  "2026-12-02": 1180.0
+  "2026-12-02": 854.0
  },
  "by_strategy": {
   "orb15": {
@@ -1009,12 +1018,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 1,
-   "today_net": -245,
-   "open": 2,
-   "all_trades": 52,
+   "today_trades": 2,
+   "today_net": -572,
+   "open": 1,
+   "all_trades": 53,
    "all_wins": 23,
-   "all_net": -2784
+   "all_net": -3110
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1326,10 +1335,10 @@
    },
    "vwap": {
     "days": 18,
-    "trades": 52,
-    "net": -2784,
-    "per_trade": -54,
-    "t": -0.55,
+    "trades": 53,
+    "net": -3110,
+    "per_trade": -59,
+    "t": -0.7,
     "drawdown": -5077,
     "passed": 1,
     "of": 7,
@@ -1345,25 +1354,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "52 of 150 trades"
+      "now": "53 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -54 a trade"
+      "now": "Rs -59 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.55"
+      "now": "t = -0.70"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3361 then Rs +577"
+      "now": "Rs -3361 then Rs +251"
      },
      {
       "id": "drawdown",
