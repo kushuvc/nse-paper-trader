@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 11:34 IST",
- "updated_ts": 1796191481,
+ "updated": "2026-12-02 11:44 IST",
+ "updated_ts": 1796192082,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -332,11 +332,6 @@
  ],
  "today_net": 953.0,
  "log": [
-  "10:25  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:25  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
-  "10:25  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day",
-  "10:25  SKIP  BEL         orb60     ORB60 down: max 3 trades a day",
-  "10:25  SKIP  BHARTIARTL  learner   via orb30_2r (expects +0.08R): max 3 trades a day",
   "10:25  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
   "10:25  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
   "10:25  CLOSE HINDUNILVR  stop       @ 2142.20  net Rs -245 [vwap] (charges 82)",
@@ -391,7 +386,12 @@
   "11:30  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day",
   "11:30  SKIP  SHRIRAMFIN  orb15     ORB15 up: max 3 trades a day",
   "11:30  SKIP  SHRIRAMFIN  orb30_2r  ORB30 up: max 3 trades a day",
-  "11:30  SKIP  SHRIRAMFIN  orb60     ORB60 up: max 3 trades a day"
+  "11:30  SKIP  SHRIRAMFIN  orb60     ORB60 up: max 3 trades a day",
+  "11:35  SKIP  BSE         orb60     ORB60 down: max 3 trades a day",
+  "11:40  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day",
+  "11:40  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
+  "11:40  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
+  "11:40  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 369,
  "all_wins": 202,
