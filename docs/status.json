@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 11:44 IST",
- "updated_ts": 1796192082,
+ "updated": "2026-12-02 11:54 IST",
+ "updated_ts": 1796192684,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -332,7 +332,6 @@
  ],
  "today_net": 953.0,
  "log": [
-  "10:25  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
   "10:25  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
   "10:25  CLOSE HINDUNILVR  stop       @ 2142.20  net Rs -245 [vwap] (charges 82)",
   "10:25  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
@@ -391,7 +390,8 @@
   "11:40  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day",
   "11:40  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
   "11:40  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
-  "11:40  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day"
+  "11:40  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
+  "11:45  SKIP  BEL         vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 369,
  "all_wins": 202,
