@@ -129,3 +129,6 @@ NSE's own daily file: latest saved is 2026-12-01
 10:25  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day
 10:30  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day
 10:30  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day
+10:35  SKIP  INFY        orb60     ORB60 down: max 3 trades a day
+10:35  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day
+10:35  OPEN  TECHM       SHORT  104 @ 904.20  stop 909.00  target 894.60  [vwap: VWAP loss]

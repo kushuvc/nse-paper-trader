@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 10:34 IST",
- "updated_ts": 1796187872,
+ "updated": "2026-12-02 10:44 IST",
+ "updated_ts": 1796188473,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -175,6 +175,17 @@
    "target": 2519.45,
    "entry_time": "10:20",
    "note": "ORB60 down"
+  },
+  "vwap|TECHM": {
+   "strategy": "vwap",
+   "symbol": "TECHM",
+   "side": -1,
+   "qty": 104,
+   "entry": 904.2,
+   "stop": 909.0,
+   "target": 894.6,
+   "entry_time": "10:35",
+   "note": "VWAP loss"
   }
  },
  "closed": [
@@ -301,9 +312,6 @@
  ],
  "today_net": 532.0,
  "log": [
-  "09:55  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day",
-  "09:55  SKIP  COALINDIA   learner   via orb30_2r (expects +0.15R): max 3 trades a day",
-  "09:55  SKIP  COALINDIA   orb30_2r  ORB30 down: max 3 trades a day",
   "09:55  SKIP  INFY        learner   via orb30_2r (expects +0.07R): max 3 trades a day",
   "09:55  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day",
   "09:55  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day",
@@ -360,7 +368,10 @@
   "10:25  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day",
   "10:30  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
-  "10:30  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day"
+  "10:30  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
+  "10:35  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
+  "10:35  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
+  "10:35  OPEN  TECHM       SHORT  104 @ 904.20  stop 909.00  target 894.60  [vwap: VWAP loss]"
  ],
  "all_trades": 368,
  "all_wins": 201,
@@ -962,7 +973,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 1,
    "today_net": -245,
-   "open": 0,
+   "open": 1,
    "all_trades": 52,
    "all_wins": 23,
    "all_net": -2784
