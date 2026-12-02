@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 11:04 IST",
- "updated_ts": 1796189676,
+ "updated": "2026-12-02 11:14 IST",
+ "updated_ts": 1796190278,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -332,7 +332,6 @@
  ],
  "today_net": 953.0,
  "log": [
-  "10:15  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day",
   "10:15  SKIP  APOLLOHOSP  learner   via orb30_2r (expects +0.15R): max 3 trades a day",
   "10:15  SKIP  APOLLOHOSP  orb30_2r  ORB30 down: max 3 trades a day",
   "10:15  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
@@ -391,7 +390,8 @@
   "11:00  SKIP  BAJFINANCE  orb30_2r  ORB30 down: max 3 trades a day",
   "11:00  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day",
   "11:00  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day",
-  "11:00  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day"
+  "11:00  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day",
+  "11:05  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 369,
  "all_wins": 202,
