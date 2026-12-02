@@ -132,3 +132,21 @@ NSE's own daily file: latest saved is 2026-12-01
 10:35  SKIP  INFY        orb60     ORB60 down: max 3 trades a day
 10:35  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day
 10:35  OPEN  TECHM       SHORT  104 @ 904.20  stop 909.00  target 894.60  [vwap: VWAP loss]
+10:45  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day
+10:45  SKIP  HCLTECH     orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day
+10:45  OPEN  HDFCLIFE    SHORT  170 @ 586.30  stop 587.50  target 583.90  [vwap: VWAP loss]
+10:45  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  ONGC        learner   via orb60 (expects +0.05R): max 3 trades a day
+10:45  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day
+10:50  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day
+10:50  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  ITC         orb60     ORB60 down: max 3 trades a day
+10:50  CLOSE TCS         target     @ 2519.45  net Rs +421 [orb60] (charges 51)
+10:50  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day
+10:50  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day
+10:50  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day
