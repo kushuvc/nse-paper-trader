@@ -372,3 +372,14 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-02,INDIGO,gap_go,-1,12,09:30,5536.0,5575.0,5458.0,12:05,5458.0,target,909.61,70.05,839.56,1.794,live,,
 2026-12-02,HDFCLIFE,vwap,-1,170,10:45,586.3,587.5,583.9,12:30,587.5,stop,-243.91,82.34,-326.25,-1.599,live,,
 2026-12-02,ASIANPAINT,gap_go,-1,27,09:30,2536.8,2554.9,2500.6,12:40,2554.9,stop,-516.2,71.37,-587.57,-1.202,live,,
+2026-12-02,ADANIPORTS,orb30_2r,1,23,09:50,1893.3,1871.8,1936.3,15:15,1903.0,square-off,205.64,46.32,159.32,0.322,live,,
+2026-12-02,BSE,learner,-1,9,09:50,4033.0,4087.65,3923.8,15:15,3970.0,square-off,552.59,38.25,514.34,1.046,live,orb30_2r,"short, before 10:30, with market, no gap, wide stop, after usual delivery, against yesterday's market"
+2026-12-02,BSE,orb30_2r,-1,9,09:50,4033.0,4087.65,3923.8,15:15,3970.0,square-off,552.59,38.25,514.34,1.046,live,,
+2026-12-02,BAJAJFINSV,learner,-1,13,09:50,1815.8,1853.85,1739.8,15:15,1804.7,square-off,134.89,24.97,109.92,0.222,live,orb30_2r,"short, before 10:30, with market, against gap, wide stop, after usual delivery, against yesterday's market"
+2026-12-02,BAJAJFINSV,orb30_2r,-1,13,09:50,1815.8,1853.85,1739.8,15:15,1804.7,square-off,134.89,24.97,109.92,0.222,live,,
+2026-12-02,M&M,learner,1,14,09:30,3384.7,3350.6,3422.0,15:15,3416.1,square-off,420.56,50.53,370.03,0.775,live,gap_fade,"long, before 10:30, against market, against gap, wide stop, after usual delivery, with yesterday's market"
+2026-12-02,M&M,gap_fade,1,14,09:30,3384.7,3350.6,3422.0,15:15,3416.1,square-off,420.56,50.53,370.03,0.775,live,,
+2026-12-02,M&M,orb60,1,18,10:20,3400.5,3373.4,3427.6,15:15,3416.1,square-off,256.26,65.09,191.17,0.392,live,,
+2026-12-02,MARUTI,orb60,1,4,10:20,13603.0,13485.5,13720.5,15:15,13561.0,square-off,-189.73,57.59,-247.32,-0.526,live,,
+2026-12-02,TCS,gap_go,-1,12,09:30,2556.0,2595.5,2477.0,15:15,2523.6,square-off,376.61,32.36,344.25,0.726,live,,
+2026-12-02,TECHM,vwap,-1,104,10:35,904.2,909.0,894.6,15:15,906.45,square-off,-271.66,80.35,-352.01,-0.705,live,,

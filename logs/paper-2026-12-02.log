@@ -233,3 +233,20 @@ NSE's own daily file: latest saved is 2026-12-01
 15:00  SKIP  INFY        vwap      VWAP loss: after 14:30
 15:00  SKIP  TATASTEEL   vwap      VWAP loss: after 14:30
 15:05  SKIP  HDFCBANK    vwap      VWAP loss: after 14:30
+15:10  SKIP  ICICIBANK   vwap      VWAP loss: after 14:30
+15:10  SKIP  NTPC        orb30_2r  ORB30 down: after 14:30
+15:10  SKIP  NTPC        orb60     ORB60 down: after 14:30
+15:15  CLOSE ADANIPORTS  square-off @ 1903.00  net Rs +159 [orb30_2r] (charges 46)
+15:15  CLOSE BSE         square-off @ 3970.00  net Rs +514 [learner] (charges 38)
+15:15  CLOSE BSE         square-off @ 3970.00  net Rs +514 [orb30_2r] (charges 38)
+15:15  CLOSE BAJAJFINSV  square-off @ 1804.70  net Rs +110 [learner] (charges 25)
+15:15  CLOSE BAJAJFINSV  square-off @ 1804.70  net Rs +110 [orb30_2r] (charges 25)
+15:15  SKIP  EICHERMOT   vwap      VWAP reclaim: past square-off
+15:15  CLOSE M&M         square-off @ 3416.10  net Rs +370 [learner] (charges 51)
+15:15  CLOSE M&M         square-off @ 3416.10  net Rs +370 [gap_fade] (charges 51)
+15:15  CLOSE M&M         square-off @ 3416.10  net Rs +191 [orb60] (charges 65)
+15:15  CLOSE MARUTI      square-off @ 13561.00  net Rs -247 [orb60] (charges 58)
+15:15  SKIP  SHRIRAMFIN  vwap      VWAP reclaim: past square-off
+15:15  CLOSE TCS         square-off @ 2523.60  net Rs +344 [gap_go] (charges 32)
+15:15  CLOSE TECHM       square-off @ 906.45  net Rs -352 [vwap] (charges 80)
+15:15  SKIP  TITAN       vwap      VWAP loss: past square-off
