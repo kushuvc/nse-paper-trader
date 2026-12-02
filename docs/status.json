@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 14:26 IST",
- "updated_ts": 1796201779,
+ "updated": "2026-12-02 14:36 IST",
+ "updated_ts": 1796202381,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -368,8 +368,6 @@
  ],
  "today_net": 265.0,
  "log": [
-  "11:15  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
-  "11:15  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day",
   "11:15  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day",
   "11:20  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
   "11:25  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
@@ -427,7 +425,9 @@
   "14:05  SKIP  HINDALCO    vwap      VWAP reclaim: max 3 trades a day",
   "14:20  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day",
   "14:20  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day",
-  "14:25  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day"
+  "14:25  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
+  "14:35  SKIP  AXISBANK    vwap      VWAP reclaim: after 14:30",
+  "14:35  SKIP  EICHERMOT   vwap      VWAP reclaim: after 14:30"
  ],
  "all_trades": 373,
  "all_wins": 203,
