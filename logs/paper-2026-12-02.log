@@ -150,3 +150,14 @@ NSE's own daily file: latest saved is 2026-12-01
 10:50  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day
 10:50  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day
 10:50  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day
+10:55  SKIP  ADANIPORTS  orb60     ORB60 up: max 3 trades a day
+10:55  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day
+10:55  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day
+10:55  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day
+10:55  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day
+10:55  SKIP  LT          orb60     ORB60 down: max 3 trades a day
+11:00  SKIP  BAJFINANCE  orb15     ORB15 down: max 3 trades a day
+11:00  SKIP  BAJFINANCE  orb30_2r  ORB30 down: max 3 trades a day
+11:00  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day
+11:00  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day
+11:00  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day
