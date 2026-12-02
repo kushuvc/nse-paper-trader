@@ -101,3 +101,14 @@ NSE's own daily file: latest saved is 2026-12-01
 10:05  SKIP  TMPV        learner   via orb30_2r (expects +0.06R): max 3 trades a day
 10:05  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day
 10:10  CLOSE BSE         target     @ 4024.55  net Rs +373 [orb15] (charges 77)
+10:15  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  APOLLOHOSP  learner   via orb30_2r (expects +0.15R): max 3 trades a day
+10:15  SKIP  APOLLOHOSP  orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day
+10:20  OPEN  HINDUNILVR  SHORT   46 @ 2139.50  stop 2142.20  target 2134.10  [vwap: VWAP loss]
+10:20  OPEN  M&M         BUY     18 @ 3400.50  stop 3373.40  target 3427.60  [orb60: ORB60 up]
+10:20  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  MARUTI      orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  MARUTI      BUY      4 @ 13603.00  stop 13485.50  target 13720.50  [orb60: ORB60 up]
+10:20  OPEN  TCS         SHORT   19 @ 2545.30  stop 2571.20  target 2519.45  [orb60: ORB60 down]
