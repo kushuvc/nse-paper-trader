@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02 15:16 IST",
- "updated_ts": 1796204787,
- "in_session": true,
+ "updated": "2026-12-02 15:20 IST",
+ "updated_ts": 1796205041,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -466,9 +466,6 @@
  ],
  "today_net": 2349.0,
  "log": [
-  "12:20  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day",
-  "12:25  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day",
-  "12:25  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day",
   "12:25  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day",
   "12:25  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day",
   "12:25  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day",
@@ -525,7 +522,10 @@
   "15:15  SKIP  SHRIRAMFIN  vwap      VWAP reclaim: past square-off",
   "15:15  CLOSE TCS         square-off @ 2523.60  net Rs +344 [gap_go] (charges 32)",
   "15:15  CLOSE TECHM       square-off @ 906.45  net Rs -352 [vwap] (charges 80)",
-  "15:15  SKIP  TITAN       vwap      VWAP loss: past square-off"
+  "15:15  SKIP  TITAN       vwap      VWAP loss: past square-off",
+  "15:20  SKIP  HDFCLIFE    orb15     ORB15 down: past square-off",
+  "15:20  SKIP  HDFCLIFE    orb30_2r  ORB30 down: past square-off",
+  "15:20  SKIP  HDFCLIFE    orb60     ORB60 down: past square-off"
  ],
  "all_trades": 384,
  "all_wins": 212,

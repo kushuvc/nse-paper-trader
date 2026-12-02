@@ -250,3 +250,15 @@ NSE's own daily file: latest saved is 2026-12-01
 15:15  CLOSE TCS         square-off @ 2523.60  net Rs +344 [gap_go] (charges 32)
 15:15  CLOSE TECHM       square-off @ 906.45  net Rs -352 [vwap] (charges 80)
 15:15  SKIP  TITAN       vwap      VWAP loss: past square-off
+15:20  SKIP  HDFCLIFE    orb15     ORB15 down: past square-off
+15:20  SKIP  HDFCLIFE    orb30_2r  ORB30 down: past square-off
+15:20  SKIP  HDFCLIFE    orb60     ORB60 down: past square-off
+2026-12-02: 22 closed (16 won), 0 still open, net Rs +2349 after charges
+  orb15     3 trades, net Rs +161
+  orb30_2r  3 trades, net Rs +784
+  orb60     3 trades, net Rs +365
+  gap_go    3 trades, net Rs +596
+  gap_fade  1 trades, net Rs +370
+  vwap      3 trades, net Rs -924
+  trap90    3 trades, net Rs +3
+  learner   3 trades, net Rs +994
