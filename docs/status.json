@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 12:46 IST",
- "updated_ts": 1796195763,
+ "updated": "2026-12-02 12:56 IST",
+ "updated_ts": 1796196365,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -368,13 +368,6 @@
  ],
  "today_net": 265.0,
  "log": [
-  "10:50  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:50  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
-  "10:50  SKIP  ITC         orb60     ORB60 down: max 3 trades a day",
-  "10:50  CLOSE TCS         target     @ 2519.45  net Rs +421 [orb60] (charges 51)",
-  "10:50  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day",
-  "10:50  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:50  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
   "10:55  SKIP  ADANIPORTS  orb60     ORB60 up: max 3 trades a day",
   "10:55  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
   "10:55  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
@@ -427,7 +420,14 @@
   "12:40  SKIP  BAJAJ-AUTO  orb60     ORB60 up: max 3 trades a day",
   "12:45  SKIP  ASIANPAINT  orb15     ORB15 up: max 3 trades a day",
   "12:45  SKIP  ASIANPAINT  orb30_2r  ORB30 up: max 3 trades a day",
-  "12:45  SKIP  ASIANPAINT  orb60     ORB60 up: max 3 trades a day"
+  "12:45  SKIP  ASIANPAINT  orb60     ORB60 up: max 3 trades a day",
+  "12:50  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day",
+  "12:50  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
+  "12:50  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day",
+  "12:50  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day",
+  "12:55  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day",
+  "12:55  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day",
+  "12:55  SKIP  LT          vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 373,
  "all_wins": 203,
