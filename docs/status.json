@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 09:44 IST",
- "updated_ts": 1796184864,
+ "updated": "2026-12-02 09:54 IST",
+ "updated_ts": 1796185466,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -13,17 +13,6 @@
  ],
  "date": "2026-12-02",
  "open": {
-  "trap90|ADANIPORTS": {
-   "strategy": "trap90",
-   "symbol": "ADANIPORTS",
-   "side": 1,
-   "qty": 17,
-   "entry": 1881.9,
-   "stop": 1853.65,
-   "target": 1884.7,
-   "entry_time": "09:30",
-   "note": "tiny target, wide stop"
-  },
   "gap_go|ASIANPAINT": {
    "strategy": "gap_go",
    "symbol": "ASIANPAINT",
@@ -114,6 +103,67 @@
    "target": 323.45,
    "entry_time": "09:35",
    "note": "ORB15 down"
+  },
+  "orb30_2r|ADANIPORTS": {
+   "strategy": "orb30_2r",
+   "symbol": "ADANIPORTS",
+   "side": 1,
+   "qty": 23,
+   "entry": 1893.3,
+   "stop": 1871.8,
+   "target": 1936.3,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "learner|BSE": {
+   "strategy": "learner",
+   "symbol": "BSE",
+   "side": -1,
+   "qty": 9,
+   "entry": 4033.0,
+   "stop": 4087.65,
+   "target": 3923.8,
+   "entry_time": "09:50",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, before 10:30, with market, no gap, wide stop, after usual delivery, against yesterday's market",
+   "score": 0.084
+  },
+  "orb30_2r|BSE": {
+   "strategy": "orb30_2r",
+   "symbol": "BSE",
+   "side": -1,
+   "qty": 9,
+   "entry": 4033.0,
+   "stop": 4087.65,
+   "target": 3923.8,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
+  },
+  "learner|BAJAJFINSV": {
+   "strategy": "learner",
+   "symbol": "BAJAJFINSV",
+   "side": -1,
+   "qty": 13,
+   "entry": 1815.8,
+   "stop": 1853.85,
+   "target": 1739.8,
+   "entry_time": "09:50",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, before 10:30, with market, against gap, wide stop, after usual delivery, against yesterday's market",
+   "score": 0.149
+  },
+  "orb30_2r|BAJAJFINSV": {
+   "strategy": "orb30_2r",
+   "symbol": "BAJAJFINSV",
+   "side": -1,
+   "qty": 13,
+   "entry": 1815.8,
+   "stop": 1853.85,
+   "target": 1739.8,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
   }
  },
  "closed": [
@@ -156,9 +206,29 @@
    "net": 1.25,
    "r": 0.003,
    "mode": "live"
+  },
+  {
+   "strategy": "trap90",
+   "symbol": "ADANIPORTS",
+   "side": 1,
+   "qty": 17,
+   "entry": 1881.9,
+   "stop": 1853.65,
+   "target": 1884.7,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop",
+   "date": "2026-12-02",
+   "exit": 1884.7,
+   "exit_time": "09:45",
+   "reason": "target",
+   "gross": 34.79,
+   "charges": 33.96,
+   "net": 0.83,
+   "r": 0.002,
+   "mode": "live"
   }
  ],
- "today_net": 2.0,
+ "today_net": 3.0,
  "log": [
   "09:30  OPEN  ADANIPORTS  BUY     17 @ 1881.90  stop 1853.65  target 1884.70  [trap90: tiny target, wide stop]",
   "09:30  OPEN  ASIANPAINT  SHORT   27 @ 2536.80  stop 2554.90  target 2500.60  [gap_go: gap -1.2% and go]",
@@ -192,12 +262,55 @@
   "09:40  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day"
+  "09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day",
+  "09:45  CLOSE ADANIPORTS  target     @ 1884.70  net Rs +1 [trap90] (charges 34)",
+  "09:45  SKIP  ADANIPORTS  orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  TCS         orb15     ORB15 down: max 3 trades a day",
+  "09:50  OPEN  ADANIPORTS  BUY     23 @ 1893.30  stop 1871.80  target 1936.30  [orb30_2r: ORB30 up]",
+  "09:50  OPEN  BSE         SHORT    9 @ 4033.00  stop 4087.65  target 3923.80  [learner via orb30_2r, expects +0.08R: short, before 10:30, with market, no gap, wide stop, after usual delivery, against yesterday's market]",
+  "09:50  OPEN  BSE         SHORT    9 @ 4033.00  stop 4087.65  target 3923.80  [orb30_2r: ORB30 down]",
+  "09:50  OPEN  BAJAJFINSV  SHORT   13 @ 1815.80  stop 1853.85  target 1739.80  [learner via orb30_2r, expects +0.15R: short, before 10:30, with market, against gap, wide stop, after usual delivery, against yesterday's market]",
+  "09:50  OPEN  BAJAJFINSV  SHORT   13 @ 1815.80  stop 1853.85  target 1739.80  [orb30_2r: ORB30 down]",
+  "09:50  SKIP  COALINDIA   orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  ETERNAL     learner   via orb30_2r (expects +0.08R): max 3 trades a day",
+  "09:50  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  ITC         learner   via orb30_2r (expects +0.08R): max 3 trades a day",
+  "09:50  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
+  "09:50  SKIP  RELIANCE    learner   via orb30_2r (expects +0.08R): max 3 trades a day",
+  "09:50  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  TCS         learner   via orb30_2r (expects +0.07R): max 3 trades a day",
+  "09:50  SKIP  TCS         orb30_2r  ORB30 down: max 3 trades a day"
  ],
- "all_trades": 364,
- "all_wins": 198,
- "all_net": -13153.0,
+ "all_trades": 365,
+ "all_wins": 199,
+ "all_net": -13152.0,
  "recent": [
+  {
+   "date": "2026-12-02",
+   "symbol": "ADANIPORTS",
+   "strategy": "trap90",
+   "side": "1",
+   "qty": "17",
+   "entry_time": "09:30",
+   "entry": "1881.9",
+   "stop": "1853.65",
+   "target": "1884.7",
+   "exit_time": "09:45",
+   "exit": "1884.7",
+   "reason": "target",
+   "gross": "34.79",
+   "charges": "33.96",
+   "net": "0.83",
+   "r": "0.002",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-02",
    "symbol": "BAJAJ-AUTO",
@@ -701,27 +814,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-01",
-   "symbol": "ASIANPAINT",
-   "strategy": "trap90",
-   "side": "1",
-   "qty": "12",
-   "entry_time": "09:30",
-   "entry": "2576.0",
-   "stop": "2537.35",
-   "target": "2579.85",
-   "exit_time": "09:35",
-   "exit": "2579.85",
-   "reason": "target",
-   "gross": "33.83",
-   "charges": "32.81",
-   "net": "1.02",
-   "r": "0.002",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -742,7 +834,7 @@
   "2026-11-27": -525.0,
   "2026-11-30": 1847.0,
   "2026-12-01": -3278.0,
-  "2026-12-02": 2.0
+  "2026-12-02": 3.0
  },
  "by_strategy": {
   "orb15": {
@@ -758,7 +850,7 @@
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 51,
    "all_wins": 23,
    "all_net": -4725
@@ -801,12 +893,12 @@
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
-   "today_trades": 2,
-   "today_net": 2,
-   "open": 1,
-   "all_trades": 53,
-   "all_wins": 48,
-   "all_net": -2148
+   "today_trades": 3,
+   "today_net": 3,
+   "open": 0,
+   "all_trades": 54,
+   "all_wins": 49,
+   "all_net": -2147
   },
   "learner": {
    "desc": "takes only the signals last night's model expects to profit",
@@ -1164,9 +1256,9 @@
    },
    "trap90": {
     "days": 18,
-    "trades": 53,
-    "net": -2148,
-    "per_trade": -41,
+    "trades": 54,
+    "net": -2147,
+    "per_trade": -40,
     "t": -2.16,
     "drawdown": -2204,
     "passed": 1,
@@ -1183,13 +1275,13 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "53 of 150 trades"
+      "now": "54 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -41 a trade"
+      "now": "Rs -40 a trade"
      },
      {
       "id": "luck",
@@ -1201,7 +1293,7 @@
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1021 then Rs -1127"
+      "now": "Rs -1338 then Rs -810"
      },
      {
       "id": "drawdown",

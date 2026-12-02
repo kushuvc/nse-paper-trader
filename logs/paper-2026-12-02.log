@@ -46,3 +46,25 @@ NSE's own daily file: latest saved is 2026-12-01
 09:40  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
+09:45  CLOSE ADANIPORTS  target     @ 1884.70  net Rs +1 [trap90] (charges 34)
+09:45  SKIP  ADANIPORTS  orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  INFY        orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  TCS         orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  ADANIPORTS  BUY     23 @ 1893.30  stop 1871.80  target 1936.30  [orb30_2r: ORB30 up]
+09:50  OPEN  BSE         SHORT    9 @ 4033.00  stop 4087.65  target 3923.80  [learner via orb30_2r, expects +0.08R: short, before 10:30, with market, no gap, wide stop, after usual delivery, against yesterday's market]
+09:50  OPEN  BSE         SHORT    9 @ 4033.00  stop 4087.65  target 3923.80  [orb30_2r: ORB30 down]
+09:50  OPEN  BAJAJFINSV  SHORT   13 @ 1815.80  stop 1853.85  target 1739.80  [learner via orb30_2r, expects +0.15R: short, before 10:30, with market, against gap, wide stop, after usual delivery, against yesterday's market]
+09:50  OPEN  BAJAJFINSV  SHORT   13 @ 1815.80  stop 1853.85  target 1739.80  [orb30_2r: ORB30 down]
+09:50  SKIP  COALINDIA   orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  ETERNAL     learner   via orb30_2r (expects +0.08R): max 3 trades a day
+09:50  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  ITC         orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  ITC         learner   via orb30_2r (expects +0.08R): max 3 trades a day
+09:50  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  LT          orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  RELIANCE    learner   via orb30_2r (expects +0.08R): max 3 trades a day
+09:50  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  TCS         learner   via orb30_2r (expects +0.07R): max 3 trades a day
+09:50  SKIP  TCS         orb30_2r  ORB30 down: max 3 trades a day
