@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 11:14 IST",
- "updated_ts": 1796190278,
+ "updated": "2026-12-02 11:24 IST",
+ "updated_ts": 1796190879,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -332,11 +332,6 @@
  ],
  "today_net": 953.0,
  "log": [
-  "10:15  SKIP  APOLLOHOSP  learner   via orb30_2r (expects +0.15R): max 3 trades a day",
-  "10:15  SKIP  APOLLOHOSP  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:15  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
-  "10:15  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:20  OPEN  HINDUNILVR  SHORT   46 @ 2139.50  stop 2142.20  target 2134.10  [vwap: VWAP loss]",
   "10:20  OPEN  M&M         BUY     18 @ 3400.50  stop 3373.40  target 3427.60  [orb60: ORB60 up]",
   "10:20  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day",
   "10:20  SKIP  MARUTI      orb30_2r  ORB30 up: max 3 trades a day",
@@ -391,7 +386,12 @@
   "11:00  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day",
   "11:00  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day",
   "11:00  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day",
-  "11:05  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day"
+  "11:05  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day",
+  "11:15  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
+  "11:15  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
+  "11:15  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day",
+  "11:15  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day",
+  "11:20  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 369,
  "all_wins": 202,
