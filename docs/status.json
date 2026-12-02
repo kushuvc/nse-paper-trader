@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 12:15 IST",
- "updated_ts": 1796193959,
+ "updated": "2026-12-02 12:26 IST",
+ "updated_ts": 1796194560,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -350,12 +350,6 @@
  ],
  "today_net": 1179.0,
  "log": [
-  "10:35  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
-  "10:35  OPEN  TECHM       SHORT  104 @ 904.20  stop 909.00  target 894.60  [vwap: VWAP loss]",
-  "10:45  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day",
-  "10:45  SKIP  HCLTECH     orb30_2r  ORB30 down: max 3 trades a day",
-  "10:45  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day",
   "10:45  OPEN  HDFCLIFE    SHORT  170 @ 586.30  stop 587.50  target 583.90  [vwap: VWAP loss]",
   "10:45  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day",
   "10:45  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
@@ -409,7 +403,13 @@
   "12:05  CLOSE INDIGO      target     @ 5458.00  net Rs +840 [gap_go] (charges 70)",
   "12:10  SKIP  AXISBANK    orb30_2r  ORB30 down: max 3 trades a day",
   "12:10  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day",
-  "12:10  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day"
+  "12:10  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
+  "12:20  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day",
+  "12:25  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day",
+  "12:25  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day",
+  "12:25  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day",
+  "12:25  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day",
+  "12:25  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 371,
  "all_wins": 203,
