@@ -27,3 +27,22 @@ NSE's own daily file: latest saved is 2026-12-01
 09:30  OPEN  TCS         SHORT   12 @ 2556.00  stop 2595.50  target 2477.00  [gap_go: gap -1.2% and go]
 09:30  SKIP  TECHM       gap_go    gap -1.5% and go: max 3 trades a day
 09:30  SKIP  TITAN       gap_go    gap -1.1% and go: max 3 trades a day
+09:35  OPEN  BSE         SHORT   21 @ 4047.60  stop 4070.70  target 4024.55  [orb15: ORB15 down]
+09:35  OPEN  BAJAJFINSV  SHORT   36 @ 1827.40  stop 1841.25  target 1813.60  [orb15: ORB15 down]
+09:35  OPEN  NTPC        SHORT  270 @ 325.30  stop 327.15  target 323.45  [orb15: ORB15 down]
+09:35  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day
+09:40  CLOSE AXISBANK    target     @ 1407.20  net Rs +1 [trap90] (charges 34)
+09:40  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day
+09:40  CLOSE BAJAJ-AUTO  target     @ 10299.45  net Rs +1 [trap90] (charges 33)
+09:40  SKIP  BEL         orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  HINDALCO    orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
