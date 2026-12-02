@@ -197,3 +197,10 @@ NSE's own daily file: latest saved is 2026-12-01
 12:25  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day
 12:25  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day
 12:30  CLOSE HDFCLIFE    stop       @ 587.50  net Rs -326 [vwap] (charges 82)
+12:40  CLOSE ASIANPAINT  stop       @ 2554.90  net Rs -588 [gap_go] (charges 71)
+12:40  SKIP  BAJAJ-AUTO  orb15     ORB15 up: max 3 trades a day
+12:40  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 up: max 3 trades a day
+12:40  SKIP  BAJAJ-AUTO  orb60     ORB60 up: max 3 trades a day
+12:45  SKIP  ASIANPAINT  orb15     ORB15 up: max 3 trades a day
+12:45  SKIP  ASIANPAINT  orb30_2r  ORB30 up: max 3 trades a day
+12:45  SKIP  ASIANPAINT  orb60     ORB60 up: max 3 trades a day
