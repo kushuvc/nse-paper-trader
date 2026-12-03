@@ -268,3 +268,8 @@ NSE's own daily file: latest saved is 2026-12-02
 14:30  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day
 14:45  SKIP  BAJFINANCE  vwap      VWAP loss: after 14:30
 14:45  SKIP  ULTRACEMCO  vwap      VWAP loss: after 14:30
+14:50  SKIP  ADANIPORTS  vwap      VWAP loss: after 14:30
+14:55  SKIP  ADANIENT    vwap      VWAP loss: after 14:30
+14:55  SKIP  JSWSTEEL    vwap      VWAP loss: after 14:30
+14:55  SKIP  KOTAKBANK   vwap      VWAP loss: after 14:30
+14:55  SKIP  NESTLEIND   orb60     ORB60 up: after 14:30
