@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 14:56 IST",
- "updated_ts": 1796289986,
+ "updated": "2026-12-03 15:06 IST",
+ "updated_ts": 1796290588,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,7 +324,6 @@
  ],
  "today_net": -548.0,
  "log": [
-  "11:25  SKIP  LT          orb60     ORB60 up: max 3 trades a day",
   "11:30  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  BAJFINANCE  vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day",
@@ -383,7 +382,8 @@
   "14:55  SKIP  ADANIENT    vwap      VWAP loss: after 14:30",
   "14:55  SKIP  JSWSTEEL    vwap      VWAP loss: after 14:30",
   "14:55  SKIP  KOTAKBANK   vwap      VWAP loss: after 14:30",
-  "14:55  SKIP  NESTLEIND   orb60     ORB60 up: after 14:30"
+  "14:55  SKIP  NESTLEIND   orb60     ORB60 up: after 14:30",
+  "15:05  SKIP  ADANIPORTS  vwap      VWAP reclaim: after 14:30"
  ],
  "all_trades": 395,
  "all_wins": 219,
