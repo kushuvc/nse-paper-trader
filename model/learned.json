@@ -1,142 +1,132 @@
 {
- "asof": "2026-12-02",
- "built": "2026-12-02 18:29",
- "history_days": 78,
+ "asof": "2026-12-03",
+ "built": "2026-12-03 22:36",
+ "history_days": 79,
  "first_day": "2026-08-10",
  "strategies": {
   "orb15": {
-   "trades": 3647,
-   "avg_r": -0.223,
-   "shrunk_r": -0.218,
-   "setups_allowed": 32,
+   "trades": 3697,
+   "avg_r": -0.219,
+   "shrunk_r": -0.214,
+   "setups_allowed": 27,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 34
+   "setups_allowed_yesterday": 32
   },
   "orb30_2r": {
-   "trades": 3471,
-   "avg_r": -0.073,
-   "shrunk_r": -0.071,
-   "setups_allowed": 106,
+   "trades": 3520,
+   "avg_r": -0.075,
+   "shrunk_r": -0.073,
+   "setups_allowed": 80,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 108
+   "setups_allowed_yesterday": 106
   },
   "orb60": {
-   "trades": 3193,
-   "avg_r": -0.157,
-   "shrunk_r": -0.153,
-   "setups_allowed": 42,
+   "trades": 3236,
+   "avg_r": -0.159,
+   "shrunk_r": -0.155,
+   "setups_allowed": 24,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 54
+   "setups_allowed_yesterday": 42
   },
   "gap_go": {
    "trades": 268,
    "avg_r": -0.228,
-   "shrunk_r": -0.181,
+   "shrunk_r": -0.18,
    "setups_allowed": 28,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 36
+   "setups_allowed_yesterday": 28
   },
   "gap_fade": {
    "trades": 108,
    "avg_r": -0.064,
-   "shrunk_r": -0.039,
+   "shrunk_r": -0.038,
    "setups_allowed": 483,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 729
+   "setups_allowed_yesterday": 483
   },
   "vwap": {
-   "trades": 2477,
-   "avg_r": -0.352,
-   "shrunk_r": -0.342,
+   "trades": 2500,
+   "avg_r": -0.355,
+   "shrunk_r": -0.344,
    "setups_allowed": 0,
    "setups_total": 1458,
    "setups_allowed_yesterday": 0
   },
   "trap90": {
-   "trades": 1639,
-   "avg_r": -0.099,
-   "shrunk_r": -0.095,
+   "trades": 1661,
+   "avg_r": -0.106,
+   "shrunk_r": -0.101,
    "setups_allowed": 0,
    "setups_total": 1458,
    "setups_allowed_yesterday": 0
   }
  },
  "lessons": [
-  "orb15 tight stop: -0.40 R a trade over 902 trades (strategy average -0.22 R) -> avoid",
-  "vwap normal stop: -0.20 R a trade over 842 trades (strategy average -0.35 R) -> better than usual",
-  "orb30_2r with market: +0.03 R a trade over 1451 trades (strategy average -0.07 R) -> better than usual",
-  "vwap tight stop: -0.44 R a trade over 1612 trades (strategy average -0.35 R) -> avoid",
+  "orb15 tight stop: -0.40 R a trade over 914 trades (strategy average -0.22 R) -> avoid",
+  "vwap normal stop: -0.20 R a trade over 845 trades (strategy average -0.35 R) -> better than usual",
+  "vwap tight stop: -0.44 R a trade over 1632 trades (strategy average -0.35 R) -> avoid",
   "orb60 tight stop: -0.38 R a trade over 393 trades (strategy average -0.16 R) -> avoid",
-  "orb60 with market: -0.06 R a trade over 1441 trades (strategy average -0.16 R) -> better than usual",
-  "vwap against market: -0.50 R a trade over 456 trades (strategy average -0.35 R) -> avoid",
-  "orb30_2r against market: -0.25 R a trade over 355 trades (strategy average -0.07 R) -> avoid",
+  "orb30_2r with market: +0.02 R a trade over 1493 trades (strategy average -0.07 R) -> better than usual",
+  "orb60 with market: -0.07 R a trade over 1475 trades (strategy average -0.16 R) -> better than usual",
+  "vwap against market: -0.50 R a trade over 462 trades (strategy average -0.35 R) -> avoid",
+  "orb30_2r against market: -0.24 R a trade over 362 trades (strategy average -0.07 R) -> avoid",
   "orb60 flat market: -0.23 R a trade over 1389 trades (strategy average -0.16 R) -> avoid",
-  "orb60 wide stop: -0.03 R a trade over 549 trades (strategy average -0.16 R) -> better than usual",
-  "orb15 wide stop: -0.06 R a trade over 345 trades (strategy average -0.22 R) -> better than usual",
-  "orb30_2r flat market: -0.13 R a trade over 1665 trades (strategy average -0.07 R) -> avoid"
+  "orb30_2r normal stop: -0.14 R a trade over 1497 trades (strategy average -0.07 R) -> avoid",
+  "orb15 wide stop: -0.06 R a trade over 346 trades (strategy average -0.22 R) -> better than usual",
+  "orb60 wide stop: -0.04 R a trade over 559 trades (strategy average -0.16 R) -> better than usual"
  ],
  "changes": [
-  "orb15: now takes 32 of 1458 setups (was 34)",
-  "orb30_2r: now takes 106 of 1458 setups (was 108)",
-  "orb60: now takes 42 of 1458 setups (was 54)",
-  "gap_go: now takes 28 of 1458 setups (was 36)",
-  "gap_fade: now takes 483 of 1458 setups (was 729)"
+  "orb15: now takes 27 of 1458 setups (was 32)",
+  "orb30_2r: now takes 80 of 1458 setups (was 106)",
+  "orb60: now takes 24 of 1458 setups (was 42)"
  ],
  "last_day": {
-  "date": "2026-12-02",
-  "signals": 176,
-  "approved": 18,
+  "date": "2026-12-03",
+  "signals": 193,
+  "approved": 45,
   "learner_trades": 3,
-  "learner_net": 273,
-  "every_signal_net": -586
+  "learner_net": -373,
+  "every_signal_net": 3
  },
  "nse": {
   "facts": [
    "delivery",
    "breadth"
   ],
-  "trades_with_nse_facts": 14803,
-  "trades": 14803,
-  "last_file": "2026-12-02"
+  "trades_with_nse_facts": 14990,
+  "trades": 14990,
+  "last_file": "2026-12-03"
  },
  "walk_forward": {
-  "days": 58,
+  "days": 59,
   "learner": {
-   "trades": 109,
-   "win_rate": 45.0,
-   "expectancy_rs": -59.2,
-   "expectancy_r": -0.144,
-   "t_stat": -1.98,
-   "total_net": -6447.0,
-   "max_drawdown": -9233.0
+   "trades": 112,
+   "win_rate": 43.8,
+   "expectancy_rs": -62.9,
+   "expectancy_r": -0.152,
+   "t_stat": -2.12,
+   "total_net": -7050.0,
+   "max_drawdown": -9463.0
   },
   "every_signal": {
-   "trades": 174,
-   "win_rate": 71.3,
-   "expectancy_rs": -85.2,
-   "expectancy_r": -0.202,
-   "t_stat": -4.2,
-   "total_net": -14821.0,
+   "trades": 177,
+   "win_rate": 71.8,
+   "expectancy_rs": -83.7,
+   "expectancy_r": -0.199,
+   "t_stat": -4.19,
+   "total_net": -14817.0,
    "max_drawdown": -14823.0
   },
   "without_nse": {
-   "trades": 114,
-   "win_rate": 41.2,
-   "expectancy_rs": -62.1,
-   "expectancy_r": -0.146,
-   "t_stat": -2.08,
-   "total_net": -7083.0,
+   "trades": 117,
+   "win_rate": 40.2,
+   "expectancy_rs": -63.5,
+   "expectancy_r": -0.148,
+   "t_stat": -2.16,
+   "total_net": -7434.0,
    "max_drawdown": -10610.0
   },
   "by_day": [
-   {
-    "date": "2026-10-19",
-    "signals": 158,
-    "approved": 21,
-    "learner_trades": 3,
-    "learner_net": 173,
-    "every_signal_net": -162
-   },
    {
     "date": "2026-10-21",
     "signals": 205,
@@ -227,7 +217,7 @@
    },
    {
     "date": "2026-11-05",
-    "signals": 206,
+    "signals": 204,
     "approved": 23,
     "learner_trades": 3,
     "learner_net": 1070,
@@ -260,9 +250,9 @@
    {
     "date": "2026-11-12",
     "signals": 199,
-    "approved": 16,
+    "approved": 17,
     "learner_trades": 3,
-    "learner_net": -1124,
+    "learner_net": -1353,
     "every_signal_net": 4
    },
    {
@@ -368,6 +358,14 @@
     "learner_trades": 3,
     "learner_net": 273,
     "every_signal_net": -586
+   },
+   {
+    "date": "2026-12-03",
+    "signals": 193,
+    "approved": 45,
+    "learner_trades": 3,
+    "learner_net": -373,
+    "every_signal_net": 3
    }
   ]
  },
@@ -379,7 +377,7 @@
    "min_edge_r": 0.05,
    "warmup_days": 20
   },
-  "days": 77,
+  "days": 78,
   "facts": [
    "side",
    "time",
@@ -391,23 +389,23 @@
   ],
   "strategies": {
    "trap90": {
-    "n": 1639,
-    "raw_r": -0.099,
-    "r": -0.095,
+    "n": 1661,
+    "raw_r": -0.106,
+    "r": -0.101,
     "cells": {
      "side": {
       "long": {
-       "n": 1639,
-       "raw_r": -0.099,
-       "r": -0.099,
+       "n": 1661,
+       "raw_r": -0.106,
+       "r": -0.106,
        "delta": -0.004
       }
      },
      "time": {
       "before 10:30": {
-       "n": 1639,
-       "raw_r": -0.099,
-       "r": -0.099,
+       "n": 1661,
+       "raw_r": -0.106,
+       "r": -0.106,
        "delta": -0.004
       }
      },
@@ -415,209 +413,209 @@
       "against market": {
        "n": 151,
        "raw_r": -0.063,
-       "r": -0.074,
-       "delta": 0.021
+       "r": -0.076,
+       "delta": 0.025
       },
       "flat market": {
-       "n": 1105,
-       "raw_r": -0.104,
-       "r": -0.104,
-       "delta": -0.009
+       "n": 1127,
+       "raw_r": -0.114,
+       "r": -0.113,
+       "delta": -0.012
       },
       "with market": {
        "n": 383,
        "raw_r": -0.1,
-       "r": -0.099,
-       "delta": -0.004
+       "r": -0.1,
+       "delta": 0.001
       }
      },
      "gap": {
       "no gap": {
-       "n": 1000,
-       "raw_r": -0.115,
-       "r": -0.113,
+       "n": 1017,
+       "raw_r": -0.121,
+       "r": -0.12,
        "delta": -0.018
       },
       "with gap": {
-       "n": 339,
-       "raw_r": -0.076,
-       "r": -0.079,
-       "delta": 0.016
+       "n": 344,
+       "raw_r": -0.088,
+       "r": -0.09,
+       "delta": 0.011
       },
       "against gap": {
        "n": 300,
        "raw_r": -0.078,
-       "r": -0.082,
-       "delta": 0.013
+       "r": -0.083,
+       "delta": 0.018
       }
      },
      "stop": {
       "wide stop": {
-       "n": 1639,
-       "raw_r": -0.099,
-       "r": -0.099,
+       "n": 1661,
+       "raw_r": -0.106,
+       "r": -0.106,
        "delta": -0.004
       }
      },
      "delivery": {
       "after high delivery": {
-       "n": 144,
-       "raw_r": -0.084,
-       "r": -0.088,
-       "delta": 0.007
+       "n": 145,
+       "raw_r": -0.094,
+       "r": -0.097,
+       "delta": 0.005
       },
       "after usual delivery": {
-       "n": 1350,
-       "raw_r": -0.1,
-       "r": -0.1,
+       "n": 1371,
+       "raw_r": -0.107,
+       "r": -0.107,
        "delta": -0.005
       },
       "after low delivery": {
        "n": 145,
-       "raw_r": -0.106,
-       "r": -0.102,
-       "delta": -0.007
+       "raw_r": -0.107,
+       "r": -0.105,
+       "delta": -0.004
       }
      },
      "breadth": {
       "after a mixed market": {
        "n": 700,
        "raw_r": -0.079,
-       "r": -0.08,
-       "delta": 0.015
+       "r": -0.081,
+       "delta": 0.021
       },
       "against yesterday's market": {
-       "n": 566,
-       "raw_r": -0.116,
-       "r": -0.114,
-       "delta": -0.019
+       "n": 588,
+       "raw_r": -0.134,
+       "r": -0.13,
+       "delta": -0.029
       },
       "with yesterday's market": {
        "n": 373,
-       "raw_r": -0.112,
-       "r": -0.11,
-       "delta": -0.015
+       "raw_r": -0.113,
+       "r": -0.111,
+       "delta": -0.01
       }
      }
     }
    },
    "orb15": {
-    "n": 3647,
-    "raw_r": -0.223,
-    "r": -0.218,
+    "n": 3697,
+    "raw_r": -0.219,
+    "r": -0.214,
     "cells": {
      "side": {
       "short": {
-       "n": 1959,
-       "raw_r": -0.227,
-       "r": -0.226,
-       "delta": -0.008
+       "n": 1999,
+       "raw_r": -0.216,
+       "r": -0.216,
+       "delta": -0.001
       },
       "long": {
-       "n": 1688,
-       "raw_r": -0.218,
-       "r": -0.218,
-       "delta": -0.0
+       "n": 1698,
+       "raw_r": -0.222,
+       "r": -0.221,
+       "delta": -0.007
       }
      },
      "time": {
       "before 10:30": {
-       "n": 2773,
-       "raw_r": -0.229,
-       "r": -0.229,
-       "delta": -0.011
+       "n": 2819,
+       "raw_r": -0.225,
+       "r": -0.224,
+       "delta": -0.01
       },
       "10:30-13:00": {
-       "n": 742,
-       "raw_r": -0.214,
-       "r": -0.214,
-       "delta": 0.004
+       "n": 746,
+       "raw_r": -0.211,
+       "r": -0.212,
+       "delta": 0.003
       },
       "after 13:00": {
        "n": 132,
        "raw_r": -0.13,
-       "r": -0.162,
-       "delta": 0.056
+       "r": -0.161,
+       "delta": 0.054
       }
      },
      "market": {
       "with market": {
-       "n": 1390,
-       "raw_r": -0.161,
-       "r": -0.164,
-       "delta": 0.054
+       "n": 1415,
+       "raw_r": -0.16,
+       "r": -0.163,
+       "delta": 0.051
       },
       "against market": {
-       "n": 343,
-       "raw_r": -0.283,
-       "r": -0.272,
-       "delta": -0.054
+       "n": 348,
+       "raw_r": -0.295,
+       "r": -0.281,
+       "delta": -0.067
       },
       "flat market": {
-       "n": 1914,
-       "raw_r": -0.261,
-       "r": -0.259,
-       "delta": -0.041
+       "n": 1934,
+       "raw_r": -0.251,
+       "r": -0.25,
+       "delta": -0.036
       }
      },
      "gap": {
       "no gap": {
-       "n": 2331,
-       "raw_r": -0.237,
-       "r": -0.236,
-       "delta": -0.018
+       "n": 2367,
+       "raw_r": -0.234,
+       "r": -0.233,
+       "delta": -0.019
       },
       "against gap": {
-       "n": 680,
-       "raw_r": -0.188,
-       "r": -0.191,
-       "delta": 0.027
+       "n": 691,
+       "raw_r": -0.173,
+       "r": -0.177,
+       "delta": 0.037
       },
       "with gap": {
-       "n": 636,
-       "raw_r": -0.213,
-       "r": -0.214,
-       "delta": 0.005
+       "n": 639,
+       "raw_r": -0.216,
+       "r": -0.215,
+       "delta": -0.001
       }
      },
      "stop": {
       "normal stop": {
-       "n": 2400,
-       "raw_r": -0.191,
-       "r": -0.192,
-       "delta": 0.026
+       "n": 2437,
+       "raw_r": -0.185,
+       "r": -0.186,
+       "delta": 0.029
       },
       "tight stop": {
-       "n": 902,
-       "raw_r": -0.397,
-       "r": -0.381,
-       "delta": -0.163
+       "n": 914,
+       "raw_r": -0.398,
+       "r": -0.383,
+       "delta": -0.168
       },
       "wide stop": {
-       "n": 345,
-       "raw_r": -0.061,
-       "r": -0.087,
+       "n": 346,
+       "raw_r": -0.057,
+       "r": -0.083,
        "delta": 0.131
       }
      },
      "delivery": {
       "after high delivery": {
-       "n": 287,
-       "raw_r": -0.346,
-       "r": -0.32,
-       "delta": -0.102
+       "n": 290,
+       "raw_r": -0.344,
+       "r": -0.318,
+       "delta": -0.104
       },
       "after usual delivery": {
-       "n": 3075,
-       "raw_r": -0.217,
-       "r": -0.217,
-       "delta": 0.001
+       "n": 3119,
+       "raw_r": -0.212,
+       "r": -0.212,
+       "delta": 0.002
       },
       "after low delivery": {
-       "n": 285,
-       "raw_r": -0.154,
-       "r": -0.167,
-       "delta": 0.051
+       "n": 288,
+       "raw_r": -0.16,
+       "r": -0.171,
+       "delta": 0.043
       }
      },
      "breadth": {
@@ -625,140 +623,140 @@
        "n": 1522,
        "raw_r": -0.256,
        "r": -0.254,
-       "delta": -0.036
+       "delta": -0.039
       },
       "with yesterday's market": {
-       "n": 1149,
-       "raw_r": -0.235,
-       "r": -0.234,
-       "delta": -0.016
+       "n": 1189,
+       "raw_r": -0.217,
+       "r": -0.217,
+       "delta": -0.002
       },
       "against yesterday's market": {
-       "n": 976,
-       "raw_r": -0.16,
-       "r": -0.164,
-       "delta": 0.055
+       "n": 986,
+       "raw_r": -0.167,
+       "r": -0.17,
+       "delta": 0.044
       }
      }
     }
    },
    "orb30_2r": {
-    "n": 3471,
-    "raw_r": -0.073,
-    "r": -0.071,
+    "n": 3520,
+    "raw_r": -0.075,
+    "r": -0.073,
     "cells": {
      "side": {
       "short": {
-       "n": 1834,
-       "raw_r": -0.037,
-       "r": -0.038,
-       "delta": 0.033
+       "n": 1876,
+       "raw_r": -0.043,
+       "r": -0.044,
+       "delta": 0.029
       },
       "long": {
-       "n": 1637,
-       "raw_r": -0.111,
-       "r": -0.109,
-       "delta": -0.038
+       "n": 1644,
+       "raw_r": -0.11,
+       "r": -0.108,
+       "delta": -0.035
       }
      },
      "time": {
       "before 10:30": {
-       "n": 2077,
-       "raw_r": -0.056,
-       "r": -0.056,
-       "delta": 0.015
+       "n": 2118,
+       "raw_r": -0.059,
+       "r": -0.06,
+       "delta": 0.013
       },
       "10:30-13:00": {
-       "n": 1184,
+       "n": 1192,
        "raw_r": -0.104,
-       "r": -0.102,
-       "delta": -0.031
+       "r": -0.103,
+       "delta": -0.029
       },
       "after 13:00": {
        "n": 210,
        "raw_r": -0.063,
-       "r": -0.065,
-       "delta": 0.006
+       "r": -0.066,
+       "delta": 0.007
       }
      },
      "market": {
       "with market": {
-       "n": 1451,
-       "raw_r": 0.03,
-       "r": 0.026,
-       "delta": 0.097
+       "n": 1493,
+       "raw_r": 0.021,
+       "r": 0.017,
+       "delta": 0.09
       },
       "against market": {
-       "n": 355,
-       "raw_r": -0.249,
-       "r": -0.219,
-       "delta": -0.148
+       "n": 362,
+       "raw_r": -0.242,
+       "r": -0.214,
+       "delta": -0.141
       },
       "flat market": {
        "n": 1665,
        "raw_r": -0.133,
        "r": -0.13,
-       "delta": -0.059
+       "delta": -0.057
       }
      },
      "gap": {
       "no gap": {
-       "n": 2214,
-       "raw_r": -0.083,
-       "r": -0.082,
-       "delta": -0.011
+       "n": 2250,
+       "raw_r": -0.087,
+       "r": -0.086,
+       "delta": -0.013
       },
       "against gap": {
-       "n": 659,
-       "raw_r": -0.023,
-       "r": -0.028,
-       "delta": 0.043
+       "n": 669,
+       "raw_r": -0.019,
+       "r": -0.024,
+       "delta": 0.049
       },
       "with gap": {
-       "n": 598,
-       "raw_r": -0.092,
-       "r": -0.09,
-       "delta": -0.019
+       "n": 601,
+       "raw_r": -0.096,
+       "r": -0.094,
+       "delta": -0.02
       }
      },
      "stop": {
       "normal stop": {
-       "n": 1482,
-       "raw_r": -0.137,
-       "r": -0.133,
-       "delta": -0.062
+       "n": 1497,
+       "raw_r": -0.14,
+       "r": -0.137,
+       "delta": -0.064
       },
       "wide stop": {
-       "n": 1963,
-       "raw_r": -0.028,
-       "r": -0.029,
+       "n": 1997,
+       "raw_r": -0.029,
+       "r": -0.031,
        "delta": 0.042
       },
       "tight stop": {
        "n": 26,
        "raw_r": -0.435,
-       "r": -0.145,
+       "r": -0.146,
        "delta": 0.0
       }
      },
      "delivery": {
       "after high delivery": {
-       "n": 270,
-       "raw_r": -0.202,
+       "n": 273,
+       "raw_r": -0.201,
        "r": -0.174,
-       "delta": -0.103
+       "delta": -0.1
       },
       "after usual delivery": {
-       "n": 2926,
-       "raw_r": -0.057,
-       "r": -0.057,
+       "n": 2969,
+       "raw_r": -0.059,
+       "r": -0.059,
        "delta": 0.014
       },
       "after low delivery": {
-       "n": 275,
-       "raw_r": -0.11,
-       "r": -0.102,
-       "delta": -0.031
+       "n": 278,
+       "raw_r": -0.117,
+       "r": -0.108,
+       "delta": -0.035
       }
      },
      "breadth": {
@@ -766,140 +764,140 @@
        "n": 1452,
        "raw_r": -0.098,
        "r": -0.097,
-       "delta": -0.026
+       "delta": -0.024
       },
       "with yesterday's market": {
-       "n": 1045,
-       "raw_r": -0.021,
-       "r": -0.024,
-       "delta": 0.047
+       "n": 1087,
+       "raw_r": -0.032,
+       "r": -0.034,
+       "delta": 0.039
       },
       "against yesterday's market": {
-       "n": 974,
-       "raw_r": -0.091,
-       "r": -0.09,
-       "delta": -0.019
+       "n": 981,
+       "raw_r": -0.09,
+       "r": -0.089,
+       "delta": -0.016
       }
      }
     }
    },
    "orb60": {
-    "n": 3193,
-    "raw_r": -0.157,
-    "r": -0.153,
+    "n": 3236,
+    "raw_r": -0.159,
+    "r": -0.155,
     "cells": {
      "side": {
       "short": {
-       "n": 1738,
-       "raw_r": -0.115,
-       "r": -0.116,
-       "delta": 0.037
+       "n": 1772,
+       "raw_r": -0.122,
+       "r": -0.123,
+       "delta": 0.032
       },
       "long": {
-       "n": 1455,
-       "raw_r": -0.204,
-       "r": -0.202,
-       "delta": -0.049
+       "n": 1464,
+       "raw_r": -0.202,
+       "r": -0.2,
+       "delta": -0.045
       }
      },
      "time": {
       "before 10:30": {
-       "n": 831,
+       "n": 842,
        "raw_r": -0.162,
        "r": -0.161,
-       "delta": -0.008
+       "delta": -0.006
       },
       "10:30-13:00": {
-       "n": 2009,
-       "raw_r": -0.158,
-       "r": -0.157,
-       "delta": -0.005
+       "n": 2039,
+       "raw_r": -0.161,
+       "r": -0.161,
+       "delta": -0.006
       },
       "after 13:00": {
-       "n": 353,
-       "raw_r": -0.138,
-       "r": -0.141,
-       "delta": 0.012
+       "n": 355,
+       "raw_r": -0.137,
+       "r": -0.14,
+       "delta": 0.015
       }
      },
      "market": {
       "with market": {
-       "n": 1441,
-       "raw_r": -0.059,
-       "r": -0.063,
-       "delta": 0.09
+       "n": 1475,
+       "raw_r": -0.068,
+       "r": -0.072,
+       "delta": 0.083
       },
       "against market": {
-       "n": 363,
-       "raw_r": -0.302,
-       "r": -0.278,
-       "delta": -0.125
+       "n": 372,
+       "raw_r": -0.291,
+       "r": -0.269,
+       "delta": -0.114
       },
       "flat market": {
        "n": 1389,
        "raw_r": -0.229,
        "r": -0.225,
-       "delta": -0.072
+       "delta": -0.07
       }
      },
      "gap": {
       "no gap": {
-       "n": 2058,
-       "raw_r": -0.157,
-       "r": -0.157,
-       "delta": -0.004
+       "n": 2088,
+       "raw_r": -0.161,
+       "r": -0.16,
+       "delta": -0.005
       },
       "against gap": {
-       "n": 579,
-       "raw_r": -0.127,
-       "r": -0.13,
+       "n": 590,
+       "raw_r": -0.129,
+       "r": -0.132,
        "delta": 0.023
       },
       "with gap": {
-       "n": 556,
+       "n": 558,
        "raw_r": -0.183,
        "r": -0.18,
-       "delta": -0.027
+       "delta": -0.025
       }
      },
      "stop": {
       "normal stop": {
-       "n": 2251,
-       "raw_r": -0.157,
-       "r": -0.157,
-       "delta": -0.004
+       "n": 2284,
+       "raw_r": -0.159,
+       "r": -0.159,
+       "delta": -0.003
       },
       "wide stop": {
-       "n": 549,
-       "raw_r": -0.034,
-       "r": -0.047,
-       "delta": 0.106
+       "n": 559,
+       "raw_r": -0.042,
+       "r": -0.054,
+       "delta": 0.101
       },
       "tight stop": {
        "n": 393,
        "raw_r": -0.377,
        "r": -0.335,
-       "delta": -0.182
+       "delta": -0.18
       }
      },
      "delivery": {
       "after usual delivery": {
-       "n": 2698,
-       "raw_r": -0.144,
-       "r": -0.145,
+       "n": 2736,
+       "raw_r": -0.147,
+       "r": -0.147,
        "delta": 0.008
       },
       "after high delivery": {
-       "n": 248,
-       "raw_r": -0.251,
-       "r": -0.228,
-       "delta": -0.075
+       "n": 251,
+       "raw_r": -0.244,
+       "r": -0.224,
+       "delta": -0.069
       },
       "after low delivery": {
-       "n": 247,
-       "raw_r": -0.192,
-       "r": -0.183,
-       "delta": -0.03
+       "n": 249,
+       "raw_r": -0.199,
+       "r": -0.189,
+       "delta": -0.034
       }
      },
      "breadth": {
@@ -907,140 +905,140 @@
        "n": 1336,
        "raw_r": -0.152,
        "r": -0.152,
-       "delta": 0.0
+       "delta": 0.003
       },
       "with yesterday's market": {
-       "n": 942,
-       "raw_r": -0.109,
-       "r": -0.112,
-       "delta": 0.041
+       "n": 976,
+       "raw_r": -0.121,
+       "r": -0.123,
+       "delta": 0.032
       },
       "against yesterday's market": {
-       "n": 915,
-       "raw_r": -0.211,
-       "r": -0.207,
-       "delta": -0.054
+       "n": 924,
+       "raw_r": -0.207,
+       "r": -0.203,
+       "delta": -0.048
       }
      }
     }
    },
    "vwap": {
-    "n": 2477,
-    "raw_r": -0.352,
-    "r": -0.342,
+    "n": 2500,
+    "raw_r": -0.355,
+    "r": -0.344,
     "cells": {
      "side": {
       "long": {
-       "n": 1151,
-       "raw_r": -0.375,
-       "r": -0.373,
-       "delta": -0.031
+       "n": 1153,
+       "raw_r": -0.371,
+       "r": -0.369,
+       "delta": -0.025
       },
       "short": {
-       "n": 1326,
-       "raw_r": -0.332,
-       "r": -0.333,
-       "delta": 0.009
+       "n": 1347,
+       "raw_r": -0.341,
+       "r": -0.341,
+       "delta": 0.003
       }
      },
      "time": {
       "before 10:30": {
-       "n": 399,
-       "raw_r": -0.276,
-       "r": -0.286,
-       "delta": 0.056
+       "n": 400,
+       "raw_r": -0.281,
+       "r": -0.291,
+       "delta": 0.053
       },
       "10:30-13:00": {
-       "n": 1722,
-       "raw_r": -0.381,
-       "r": -0.379,
-       "delta": -0.037
+       "n": 1741,
+       "raw_r": -0.386,
+       "r": -0.384,
+       "delta": -0.04
       },
       "after 13:00": {
-       "n": 356,
-       "raw_r": -0.305,
-       "r": -0.312,
-       "delta": 0.03
+       "n": 359,
+       "raw_r": -0.293,
+       "r": -0.302,
+       "delta": 0.043
       }
      },
      "market": {
       "against market": {
-       "n": 456,
-       "raw_r": -0.504,
-       "r": -0.482,
-       "delta": -0.14
+       "n": 462,
+       "raw_r": -0.503,
+       "r": -0.481,
+       "delta": -0.137
       },
       "with market": {
-       "n": 929,
-       "raw_r": -0.291,
-       "r": -0.295,
+       "n": 953,
+       "raw_r": -0.293,
+       "r": -0.297,
        "delta": 0.047
       },
       "flat market": {
-       "n": 1092,
-       "raw_r": -0.339,
-       "r": -0.339,
-       "delta": 0.003
+       "n": 1085,
+       "raw_r": -0.344,
+       "r": -0.344,
+       "delta": 0.001
       }
      },
      "gap": {
       "no gap": {
-       "n": 1580,
-       "raw_r": -0.377,
-       "r": -0.375,
-       "delta": -0.033
+       "n": 1603,
+       "raw_r": -0.386,
+       "r": -0.384,
+       "delta": -0.04
       },
       "against gap": {
-       "n": 392,
-       "raw_r": -0.309,
-       "r": -0.314,
-       "delta": 0.028
+       "n": 396,
+       "raw_r": -0.291,
+       "r": -0.299,
+       "delta": 0.045
       },
       "with gap": {
-       "n": 505,
-       "raw_r": -0.316,
-       "r": -0.319,
-       "delta": 0.023
+       "n": 501,
+       "raw_r": -0.314,
+       "r": -0.318,
+       "delta": 0.027
       }
      },
      "stop": {
       "tight stop": {
-       "n": 1612,
-       "raw_r": -0.436,
-       "r": -0.432,
-       "delta": -0.09
+       "n": 1632,
+       "raw_r": -0.438,
+       "r": -0.433,
+       "delta": -0.089
       },
       "normal stop": {
-       "n": 842,
-       "raw_r": -0.2,
-       "r": -0.211,
+       "n": 845,
+       "raw_r": -0.202,
+       "r": -0.213,
        "delta": 0.131
       },
       "wide stop": {
        "n": 23,
        "raw_r": -0.586,
-       "r": -0.4,
+       "r": -0.401,
        "delta": 0.0
       }
      },
      "delivery": {
       "after high delivery": {
-       "n": 187,
-       "raw_r": -0.399,
-       "r": -0.383,
-       "delta": -0.041
+       "n": 188,
+       "raw_r": -0.41,
+       "r": -0.392,
+       "delta": -0.047
       },
       "after usual delivery": {
-       "n": 2089,
-       "raw_r": -0.333,
-       "r": -0.333,
-       "delta": 0.009
+       "n": 2109,
+       "raw_r": -0.336,
+       "r": -0.337,
+       "delta": 0.008
       },
       "after low delivery": {
-       "n": 201,
-       "raw_r": -0.508,
-       "r": -0.463,
-       "delta": -0.121
+       "n": 203,
+       "raw_r": -0.488,
+       "r": -0.449,
+       "delta": -0.105
       }
      },
      "breadth": {
@@ -1048,19 +1046,19 @@
        "n": 1038,
        "raw_r": -0.301,
        "r": -0.304,
-       "delta": 0.038
+       "delta": 0.04
       },
       "with yesterday's market": {
-       "n": 774,
-       "raw_r": -0.371,
-       "r": -0.368,
-       "delta": -0.026
+       "n": 792,
+       "raw_r": -0.376,
+       "r": -0.373,
+       "delta": -0.029
       },
       "against yesterday's market": {
-       "n": 665,
-       "raw_r": -0.407,
-       "r": -0.4,
-       "delta": -0.058
+       "n": 670,
+       "raw_r": -0.408,
+       "r": -0.401,
+       "delta": -0.057
       }
      }
     }
@@ -1068,20 +1066,20 @@
    "gap_go": {
     "n": 268,
     "raw_r": -0.228,
-    "r": -0.181,
+    "r": -0.18,
     "cells": {
      "side": {
       "long": {
        "n": 128,
        "raw_r": 0.007,
        "r": -0.058,
-       "delta": 0.123
+       "delta": 0.122
       },
       "short": {
        "n": 140,
        "raw_r": -0.46,
-       "r": -0.364,
-       "delta": -0.184
+       "r": -0.363,
+       "delta": -0.183
       }
      },
      "time": {
@@ -1089,7 +1087,7 @@
        "n": 268,
        "raw_r": -0.228,
        "r": -0.218,
-       "delta": -0.037
+       "delta": -0.038
       }
      },
      "market": {
@@ -1097,7 +1095,7 @@
        "n": 191,
        "raw_r": -0.22,
        "r": -0.209,
-       "delta": -0.028
+       "delta": -0.029
       },
       "with market": {
        "n": 52,
@@ -1108,7 +1106,7 @@
       "against market": {
        "n": 25,
        "raw_r": -0.591,
-       "r": -0.289,
+       "r": -0.288,
        "delta": 0.0
       }
      },
@@ -1117,7 +1115,7 @@
        "n": 268,
        "raw_r": -0.228,
        "r": -0.218,
-       "delta": -0.037
+       "delta": -0.038
       }
      },
      "stop": {
@@ -1125,7 +1123,7 @@
        "n": 112,
        "raw_r": -0.072,
        "r": -0.114,
-       "delta": 0.067
+       "delta": 0.066
       },
       "normal stop": {
        "n": 114,
@@ -1136,7 +1134,7 @@
       "tight stop": {
        "n": 42,
        "raw_r": -0.549,
-       "r": -0.316,
+       "r": -0.315,
        "delta": 0.0
       }
      },
@@ -1156,7 +1154,7 @@
       "after low delivery": {
        "n": 30,
        "raw_r": -0.362,
-       "r": -0.235,
+       "r": -0.234,
        "delta": 0.0
       }
      },
@@ -1165,7 +1163,7 @@
        "n": 76,
        "raw_r": -0.071,
        "r": -0.122,
-       "delta": 0.059
+       "delta": 0.058
       },
       "with yesterday's market": {
        "n": 92,
@@ -1176,7 +1174,7 @@
       "against yesterday's market": {
        "n": 100,
        "raw_r": -0.285,
-       "r": -0.242,
+       "r": -0.241,
        "delta": -0.061
       }
      }
@@ -1185,20 +1183,20 @@
    "gap_fade": {
     "n": 108,
     "raw_r": -0.064,
-    "r": -0.039,
+    "r": -0.038,
     "cells": {
      "side": {
       "short": {
        "n": 57,
        "raw_r": -0.273,
        "r": -0.145,
-       "delta": -0.107
+       "delta": -0.106
       },
       "long": {
        "n": 51,
        "raw_r": 0.194,
        "r": 0.055,
-       "delta": 0.094
+       "delta": 0.093
       }
      },
      "time": {
@@ -1219,7 +1217,7 @@
       "against market": {
        "n": 13,
        "raw_r": -0.583,
-       "r": -0.123,
+       "r": -0.122,
        "delta": 0.0
       },
       "with market": {
@@ -1241,14 +1239,14 @@
       "tight stop": {
        "n": 26,
        "raw_r": -0.9,
-       "r": -0.262,
+       "r": -0.26,
        "delta": 0.0
       },
       "normal stop": {
        "n": 67,
        "raw_r": 0.178,
        "r": 0.066,
-       "delta": 0.105
+       "delta": 0.104
       },
       "wide stop": {
        "n": 15,
@@ -1267,13 +1265,13 @@
       "after low delivery": {
        "n": 10,
        "raw_r": -0.456,
-       "r": -0.091,
+       "r": -0.09,
        "delta": 0.0
       },
       "after high delivery": {
        "n": 13,
        "raw_r": -0.146,
-       "r": -0.054,
+       "r": -0.053,
        "delta": 0.0
       }
      },
@@ -1281,7 +1279,7 @@
       "after a mixed market": {
        "n": 32,
        "raw_r": -0.109,
-       "r": -0.061,
+       "r": -0.06,
        "delta": 0.0
       },
       "with yesterday's market": {
@@ -1293,7 +1291,7 @@
       "against yesterday's market": {
        "n": 36,
        "raw_r": -0.319,
-       "r": -0.129,
+       "r": -0.128,
        "delta": 0.0
       }
      }

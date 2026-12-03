@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 15:21 IST",
- "updated_ts": 1796291490,
+ "updated": "2026-12-03 22:36 IST",
+ "updated_ts": 1796317561,
  "in_session": false,
  "strategies": [
   "orb15",
@@ -1137,7 +1137,7 @@
       "id": "history",
       "need": "Also profitable on saved history",
       "ok": false,
-      "now": "-0.22 R a trade over 3647 trades (backtest)"
+      "now": "-0.22 R a trade over 3697 trades (backtest)"
      }
     ]
    },
@@ -1192,7 +1192,7 @@
       "id": "history",
       "need": "Also profitable on saved history",
       "ok": false,
-      "now": "-0.07 R a trade over 3471 trades (backtest)"
+      "now": "-0.07 R a trade over 3520 trades (backtest)"
      }
     ]
    },
@@ -1247,7 +1247,7 @@
       "id": "history",
       "need": "Also profitable on saved history",
       "ok": false,
-      "now": "-0.16 R a trade over 3193 trades (backtest)"
+      "now": "-0.16 R a trade over 3236 trades (backtest)"
      }
     ]
    },
@@ -1412,7 +1412,7 @@
       "id": "history",
       "need": "Also profitable on saved history",
       "ok": false,
-      "now": "-0.35 R a trade over 2477 trades (backtest)"
+      "now": "-0.35 R a trade over 2500 trades (backtest)"
      }
     ]
    },
@@ -1467,7 +1467,7 @@
       "id": "history",
       "need": "Also profitable on saved history",
       "ok": false,
-      "now": "-0.10 R a trade over 1639 trades (backtest)"
+      "now": "-0.11 R a trade over 1661 trades (backtest)"
      }
     ]
    },
@@ -1522,7 +1522,7 @@
       "id": "history",
       "need": "Also profitable on saved history",
       "ok": false,
-      "now": "-0.14 R a trade over 109 trades (fair test on days it had not seen)"
+      "now": "-0.15 R a trade over 112 trades (fair test on days it had not seen)"
      }
     ]
    }
@@ -1570,147 +1570,137 @@
   }
  },
  "nse": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "first": "2026-07-08",
-  "days": 102,
+  "days": 103,
   "market": {
-   "stocks": 2790.0,
-   "advances": 898.0,
-   "declines": 1855.0,
-   "unchanged": 37.0,
-   "adv_pct": 32.6,
-   "median_move_pct": -0.66,
-   "turnover_cr": 112235.0,
-   "deliv_pct": 43.2,
-   "nifty": 25670.0,
-   "nifty_chg_pct": -0.86,
-   "nifty_pe": 20.91,
-   "vix": 16.1,
-   "vix_chg_pct": 2.04,
-   "date": "2026-12-02"
+   "stocks": 2792.0,
+   "advances": 1245.0,
+   "declines": 1495.0,
+   "unchanged": 52.0,
+   "adv_pct": 45.4,
+   "median_move_pct": -0.13,
+   "turnover_cr": 111501.0,
+   "deliv_pct": 42.3,
+   "nifty": 25648.5,
+   "nifty_chg_pct": -0.08,
+   "nifty_pe": 20.89,
+   "vix": 15.31,
+   "vix_chg_pct": -4.86,
+   "date": "2026-12-03"
   },
-  "text": "898 of 2790 shares rose (32.6%), Nifty 50 25,670 (-0.86%), 43.2% of the money traded was taken for delivery, India VIX 16.1."
+  "text": "1245 of 2792 shares rose (45.4%), Nifty 50 25,648 (-0.08%), 42.3% of the money traded was taken for delivery, India VIX 15.31."
  },
  "learning": {
-  "asof": "2026-12-02",
-  "history_days": 78,
+  "asof": "2026-12-03",
+  "history_days": 79,
   "lessons": [
-   "orb15 tight stop: -0.40 R a trade over 902 trades (strategy average -0.22 R) -> avoid",
-   "vwap normal stop: -0.20 R a trade over 842 trades (strategy average -0.35 R) -> better than usual",
-   "orb30_2r with market: +0.03 R a trade over 1451 trades (strategy average -0.07 R) -> better than usual",
-   "vwap tight stop: -0.44 R a trade over 1612 trades (strategy average -0.35 R) -> avoid",
+   "orb15 tight stop: -0.40 R a trade over 914 trades (strategy average -0.22 R) -> avoid",
+   "vwap normal stop: -0.20 R a trade over 845 trades (strategy average -0.35 R) -> better than usual",
+   "vwap tight stop: -0.44 R a trade over 1632 trades (strategy average -0.35 R) -> avoid",
    "orb60 tight stop: -0.38 R a trade over 393 trades (strategy average -0.16 R) -> avoid",
-   "orb60 with market: -0.06 R a trade over 1441 trades (strategy average -0.16 R) -> better than usual",
-   "vwap against market: -0.50 R a trade over 456 trades (strategy average -0.35 R) -> avoid",
-   "orb30_2r against market: -0.25 R a trade over 355 trades (strategy average -0.07 R) -> avoid",
+   "orb30_2r with market: +0.02 R a trade over 1493 trades (strategy average -0.07 R) -> better than usual",
+   "orb60 with market: -0.07 R a trade over 1475 trades (strategy average -0.16 R) -> better than usual",
+   "vwap against market: -0.50 R a trade over 462 trades (strategy average -0.35 R) -> avoid",
+   "orb30_2r against market: -0.24 R a trade over 362 trades (strategy average -0.07 R) -> avoid",
    "orb60 flat market: -0.23 R a trade over 1389 trades (strategy average -0.16 R) -> avoid",
-   "orb60 wide stop: -0.03 R a trade over 549 trades (strategy average -0.16 R) -> better than usual",
-   "orb15 wide stop: -0.06 R a trade over 345 trades (strategy average -0.22 R) -> better than usual",
-   "orb30_2r flat market: -0.13 R a trade over 1665 trades (strategy average -0.07 R) -> avoid"
+   "orb30_2r normal stop: -0.14 R a trade over 1497 trades (strategy average -0.07 R) -> avoid",
+   "orb15 wide stop: -0.06 R a trade over 346 trades (strategy average -0.22 R) -> better than usual",
+   "orb60 wide stop: -0.04 R a trade over 559 trades (strategy average -0.16 R) -> better than usual"
   ],
   "changes": [
-   "orb15: now takes 32 of 1458 setups (was 34)",
-   "orb30_2r: now takes 106 of 1458 setups (was 108)",
-   "orb60: now takes 42 of 1458 setups (was 54)",
-   "gap_go: now takes 28 of 1458 setups (was 36)",
-   "gap_fade: now takes 483 of 1458 setups (was 729)"
+   "orb15: now takes 27 of 1458 setups (was 32)",
+   "orb30_2r: now takes 80 of 1458 setups (was 106)",
+   "orb60: now takes 24 of 1458 setups (was 42)"
   ],
   "strategies": {
    "orb15": {
-    "trades": 3647,
-    "avg_r": -0.223,
-    "shrunk_r": -0.218,
-    "setups_allowed": 32,
+    "trades": 3697,
+    "avg_r": -0.219,
+    "shrunk_r": -0.214,
+    "setups_allowed": 27,
     "setups_total": 1458,
-    "setups_allowed_yesterday": 34
+    "setups_allowed_yesterday": 32
    },
    "orb30_2r": {
-    "trades": 3471,
-    "avg_r": -0.073,
-    "shrunk_r": -0.071,
-    "setups_allowed": 106,
+    "trades": 3520,
+    "avg_r": -0.075,
+    "shrunk_r": -0.073,
+    "setups_allowed": 80,
     "setups_total": 1458,
-    "setups_allowed_yesterday": 108
+    "setups_allowed_yesterday": 106
    },
    "orb60": {
-    "trades": 3193,
-    "avg_r": -0.157,
-    "shrunk_r": -0.153,
-    "setups_allowed": 42,
+    "trades": 3236,
+    "avg_r": -0.159,
+    "shrunk_r": -0.155,
+    "setups_allowed": 24,
     "setups_total": 1458,
-    "setups_allowed_yesterday": 54
+    "setups_allowed_yesterday": 42
    },
    "gap_go": {
     "trades": 268,
     "avg_r": -0.228,
-    "shrunk_r": -0.181,
+    "shrunk_r": -0.18,
     "setups_allowed": 28,
     "setups_total": 1458,
-    "setups_allowed_yesterday": 36
+    "setups_allowed_yesterday": 28
    },
    "gap_fade": {
     "trades": 108,
     "avg_r": -0.064,
-    "shrunk_r": -0.039,
+    "shrunk_r": -0.038,
     "setups_allowed": 483,
     "setups_total": 1458,
-    "setups_allowed_yesterday": 729
+    "setups_allowed_yesterday": 483
    },
    "vwap": {
-    "trades": 2477,
-    "avg_r": -0.352,
-    "shrunk_r": -0.342,
+    "trades": 2500,
+    "avg_r": -0.355,
+    "shrunk_r": -0.344,
     "setups_allowed": 0,
     "setups_total": 1458,
     "setups_allowed_yesterday": 0
    },
    "trap90": {
-    "trades": 1639,
-    "avg_r": -0.099,
-    "shrunk_r": -0.095,
+    "trades": 1661,
+    "avg_r": -0.106,
+    "shrunk_r": -0.101,
     "setups_allowed": 0,
     "setups_total": 1458,
     "setups_allowed_yesterday": 0
    }
   },
   "walk_forward": {
-   "days": 58,
+   "days": 59,
    "learner": {
-    "trades": 109,
-    "win_rate": 45.0,
-    "expectancy_rs": -59.2,
-    "expectancy_r": -0.144,
-    "t_stat": -1.98,
-    "total_net": -6447.0,
-    "max_drawdown": -9233.0
+    "trades": 112,
+    "win_rate": 43.8,
+    "expectancy_rs": -62.9,
+    "expectancy_r": -0.152,
+    "t_stat": -2.12,
+    "total_net": -7050.0,
+    "max_drawdown": -9463.0
    },
    "every_signal": {
-    "trades": 174,
-    "win_rate": 71.3,
-    "expectancy_rs": -85.2,
-    "expectancy_r": -0.202,
-    "t_stat": -4.2,
-    "total_net": -14821.0,
+    "trades": 177,
+    "win_rate": 71.8,
+    "expectancy_rs": -83.7,
+    "expectancy_r": -0.199,
+    "t_stat": -4.19,
+    "total_net": -14817.0,
     "max_drawdown": -14823.0
    },
    "without_nse": {
-    "trades": 114,
-    "win_rate": 41.2,
-    "expectancy_rs": -62.1,
-    "expectancy_r": -0.146,
-    "t_stat": -2.08,
-    "total_net": -7083.0,
+    "trades": 117,
+    "win_rate": 40.2,
+    "expectancy_rs": -63.5,
+    "expectancy_r": -0.148,
+    "t_stat": -2.16,
+    "total_net": -7434.0,
     "max_drawdown": -10610.0
    },
    "by_day": [
-    {
-     "date": "2026-11-18",
-     "signals": 191,
-     "approved": 7,
-     "learner_trades": 3,
-     "learner_net": -664,
-     "every_signal_net": 212
-    },
     {
      "date": "2026-11-19",
      "signals": 186,
@@ -1782,25 +1772,33 @@
      "learner_trades": 3,
      "learner_net": 273,
      "every_signal_net": -586
+    },
+    {
+     "date": "2026-12-03",
+     "signals": 193,
+     "approved": 45,
+     "learner_trades": 3,
+     "learner_net": -373,
+     "every_signal_net": 3
     }
    ]
   },
   "last_day": {
-   "date": "2026-12-02",
-   "signals": 176,
-   "approved": 18,
+   "date": "2026-12-03",
+   "signals": 193,
+   "approved": 45,
    "learner_trades": 3,
-   "learner_net": 273,
-   "every_signal_net": -586
+   "learner_net": -373,
+   "every_signal_net": 3
   },
   "nse": {
    "facts": [
     "delivery",
     "breadth"
    ],
-   "trades_with_nse_facts": 14803,
-   "trades": 14803,
-   "last_file": "2026-12-02"
+   "trades_with_nse_facts": 14990,
+   "trades": 14990,
+   "last_file": "2026-12-03"
   }
  }
 }
