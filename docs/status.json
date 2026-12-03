@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 13:46 IST",
- "updated_ts": 1796285774,
+ "updated": "2026-12-03 13:56 IST",
+ "updated_ts": 1796286376,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,10 +324,6 @@
  ],
  "today_net": -548.0,
  "log": [
-  "10:50  SKIP  M&M         learner   via orb60 (expects +0.12R): max 3 trades a day",
-  "10:50  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
-  "10:50  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
-  "10:50  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
   "10:50  SKIP  TMPV        learner   via orb60 (expects +0.15R): max 3 trades a day",
   "10:50  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day",
   "10:55  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
@@ -383,7 +379,11 @@
   "13:10  SKIP  DRREDDY     orb60     ORB60 up: max 3 trades a day",
   "13:15  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
   "13:25  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day",
-  "13:35  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day"
+  "13:35  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
+  "13:50  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day",
+  "13:50  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
+  "13:50  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
+  "13:55  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 395,
  "all_wins": 219,
