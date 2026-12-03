@@ -200,3 +200,7 @@ NSE's own daily file: latest saved is 2026-12-02
 10:50  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
 10:50  SKIP  TMPV        learner   via orb60 (expects +0.15R): max 3 trades a day
 10:50  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day
+10:55  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day
+11:00  CLOSE ASIANPAINT  stop       @ 2571.70  net Rs -536 [orb60] (charges 82)
+11:00  OPEN  LT          BUY     24 @ 4126.80  stop 4114.10  target 4152.20  [vwap: VWAP reclaim]
+11:00  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day
