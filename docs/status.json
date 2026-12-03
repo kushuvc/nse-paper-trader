@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 10:10 IST",
- "updated_ts": 1796272841,
+ "updated": "2026-12-03 10:20 IST",
+ "updated_ts": 1796273456,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -87,6 +87,39 @@
    "target": 1973.9,
    "entry_time": "09:50",
    "note": "ORB30 down"
+  },
+  "orb60|ASIANPAINT": {
+   "strategy": "orb60",
+   "symbol": "ASIANPAINT",
+   "side": -1,
+   "qty": 39,
+   "entry": 2561.1,
+   "stop": 2571.7,
+   "target": 2550.55,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
+  },
+  "orb60|BEL": {
+   "strategy": "orb60",
+   "symbol": "BEL",
+   "side": 1,
+   "qty": 156,
+   "entry": 427.8,
+   "stop": 424.6,
+   "target": 431.0,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
+  },
+  "orb60|HCLTECH": {
+   "strategy": "orb60",
+   "symbol": "HCLTECH",
+   "side": -1,
+   "qty": 38,
+   "entry": 1387.9,
+   "stop": 1401.0,
+   "target": 1374.8,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
   }
  },
  "closed": [
@@ -213,15 +246,6 @@
  ],
  "today_net": 180.0,
  "log": [
-  "09:50  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
-  "09:50  SKIP  KOTAKBANK   learner   via orb30_2r (expects +0.17R): max 3 trades a day",
-  "09:50  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day",
-  "09:50  SKIP  LT          orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  LT          learner   via orb30_2r (expects +0.06R): max 3 trades a day",
-  "09:50  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
-  "09:50  SKIP  M&M         learner   via orb30_2r (expects +0.17R): max 3 trades a day",
-  "09:50  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day",
-  "09:50  SKIP  MARUTI      learner   via orb30_2r (expects +0.17R): max 3 trades a day",
   "09:50  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day",
   "09:50  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day",
   "09:50  SKIP  NTPC        learner   via orb30_2r (expects +0.17R): max 3 trades a day",
@@ -272,7 +296,16 @@
   "10:05  SKIP  ICICIBANK   learner   via orb30_2r (expects +0.22R): max 3 trades a day",
   "10:05  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day",
   "10:05  SKIP  TRENT       learner   via orb30_2r (expects +0.12R): max 3 trades a day",
-  "10:05  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day"
+  "10:05  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day",
+  "10:20  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day",
+  "10:20  SKIP  ASIANPAINT  learner   via orb30_2r (expects +0.06R): max 3 trades a day",
+  "10:20  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:20  OPEN  ASIANPAINT  SHORT   39 @ 2561.10  stop 2571.70  target 2550.55  [orb60: ORB60 down]",
+  "10:20  OPEN  BEL         BUY    156 @ 427.80  stop 424.60  target 431.00  [orb60: ORB60 up]",
+  "10:20  OPEN  HCLTECH     SHORT   38 @ 1387.90  stop 1401.00  target 1374.80  [orb60: ORB60 down]",
+  "10:20  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
+  "10:20  SKIP  TECHM       learner   via orb60 (expects +0.12R): max 3 trades a day",
+  "10:20  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 390,
  "all_wins": 217,
@@ -848,7 +881,7 @@
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 54,
    "all_wins": 29,
    "all_net": -3854

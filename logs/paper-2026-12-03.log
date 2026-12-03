@@ -152,3 +152,12 @@ NSE's own daily file: latest saved is 2026-12-02
 10:05  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day
 10:05  SKIP  TRENT       learner   via orb30_2r (expects +0.12R): max 3 trades a day
 10:05  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day
+10:20  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day
+10:20  SKIP  ASIANPAINT  learner   via orb30_2r (expects +0.06R): max 3 trades a day
+10:20  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day
+10:20  OPEN  ASIANPAINT  SHORT   39 @ 2561.10  stop 2571.70  target 2550.55  [orb60: ORB60 down]
+10:20  OPEN  BEL         BUY    156 @ 427.80  stop 424.60  target 431.00  [orb60: ORB60 up]
+10:20  OPEN  HCLTECH     SHORT   38 @ 1387.90  stop 1401.00  target 1374.80  [orb60: ORB60 down]
+10:20  SKIP  INFY        orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  TECHM       learner   via orb60 (expects +0.12R): max 3 trades a day
+10:20  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day
