@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 10:20 IST",
- "updated_ts": 1796273456,
+ "updated": "2026-12-03 10:30 IST",
+ "updated_ts": 1796274058,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -120,6 +120,17 @@
    "target": 1374.8,
    "entry_time": "10:20",
    "note": "ORB60 down"
+  },
+  "vwap|APOLLOHOSP": {
+   "strategy": "vwap",
+   "symbol": "APOLLOHOSP",
+   "side": 1,
+   "qty": 10,
+   "entry": 9157.0,
+   "stop": 9133.0,
+   "target": 9205.0,
+   "entry_time": "10:30",
+   "note": "VWAP reclaim"
   }
  },
  "closed": [
@@ -246,14 +257,6 @@
  ],
  "today_net": 180.0,
  "log": [
-  "09:50  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day",
-  "09:50  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  NTPC        learner   via orb30_2r (expects +0.17R): max 3 trades a day",
-  "09:50  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day",
-  "09:50  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  NESTLEIND   learner   via orb30_2r (expects +0.06R): max 3 trades a day",
-  "09:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
-  "09:50  SKIP  RELIANCE    learner   via orb30_2r (expects +0.22R): max 3 trades a day",
   "09:50  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
   "09:50  SKIP  SBIN        learner   via orb30_2r (expects +0.17R): max 3 trades a day",
   "09:50  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day",
@@ -305,7 +308,15 @@
   "10:20  OPEN  HCLTECH     SHORT   38 @ 1387.90  stop 1401.00  target 1374.80  [orb60: ORB60 down]",
   "10:20  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  TECHM       learner   via orb60 (expects +0.12R): max 3 trades a day",
-  "10:20  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day"
+  "10:20  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  TCS         learner   via orb60 (expects +0.14R): max 3 trades a day",
+  "10:25  SKIP  TCS         orb60     ORB60 down: max 3 trades a day",
+  "10:30  OPEN  APOLLOHOSP  BUY     10 @ 9157.00  stop 9133.00  target 9205.00  [vwap: VWAP reclaim]",
+  "10:30  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
+  "10:30  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day",
+  "10:30  SKIP  MAXHEALTH   orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 390,
  "all_wins": 217,
@@ -908,7 +919,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 1,
    "all_trades": 54,
    "all_wins": 23,
    "all_net": -3462
