@@ -204,3 +204,8 @@ NSE's own daily file: latest saved is 2026-12-02
 11:00  CLOSE ASIANPAINT  stop       @ 2571.70  net Rs -536 [orb60] (charges 82)
 11:00  OPEN  LT          BUY     24 @ 4126.80  stop 4114.10  target 4152.20  [vwap: VWAP reclaim]
 11:00  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day
+11:05  CLOSE BAJAJFINSV  stop       @ 1818.00  net Rs -381 [vwap] (charges 82)
+11:05  SKIP  CIPLA       vwap      VWAP reclaim: max 3 trades a day
+11:10  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day
+11:10  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day
+11:10  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day

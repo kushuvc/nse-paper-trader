@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 11:01 IST",
- "updated_ts": 1796275863,
+ "updated": "2026-12-03 11:11 IST",
+ "updated_ts": 1796276465,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -109,17 +109,6 @@
    "target": 1374.8,
    "entry_time": "10:20",
    "note": "ORB60 down"
-  },
-  "vwap|BAJAJFINSV": {
-   "strategy": "vwap",
-   "symbol": "BAJAJFINSV",
-   "side": -1,
-   "qty": 55,
-   "entry": 1813.3,
-   "stop": 1818.0,
-   "target": 1803.9,
-   "entry_time": "10:40",
-   "note": "VWAP loss"
   },
   "vwap|LT": {
    "strategy": "vwap",
@@ -293,15 +282,30 @@
    "net": -535.87,
    "r": -1.296,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "BAJAJFINSV",
+   "side": -1,
+   "qty": 55,
+   "entry": 1813.3,
+   "stop": 1818.0,
+   "target": 1803.9,
+   "entry_time": "10:40",
+   "note": "VWAP loss",
+   "date": "2026-12-03",
+   "exit": 1818.0,
+   "exit_time": "11:05",
+   "reason": "stop",
+   "gross": -298.44,
+   "charges": 82.36,
+   "net": -380.8,
+   "r": -1.473,
+   "mode": "live"
   }
  ],
- "today_net": 8.0,
+ "today_net": -373.0,
  "log": [
-  "10:00  SKIP  TECHM       learner   via orb30_2r (expects +0.17R): max 3 trades a day",
-  "10:00  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  SKIP  BEL         orb15     ORB15 up: max 3 trades a day",
-  "10:05  SKIP  BEL         orb30_2r  ORB30 up: max 3 trades a day",
-  "10:05  SKIP  ICICIBANK   learner   via orb30_2r (expects +0.22R): max 3 trades a day",
   "10:05  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day",
   "10:05  SKIP  TRENT       learner   via orb30_2r (expects +0.12R): max 3 trades a day",
   "10:05  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day",
@@ -356,12 +360,38 @@
   "10:55  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
   "11:00  CLOSE ASIANPAINT  stop       @ 2571.70  net Rs -536 [orb60] (charges 82)",
   "11:00  OPEN  LT          BUY     24 @ 4126.80  stop 4114.10  target 4152.20  [vwap: VWAP reclaim]",
-  "11:00  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day"
+  "11:00  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
+  "11:05  CLOSE BAJAJFINSV  stop       @ 1818.00  net Rs -381 [vwap] (charges 82)",
+  "11:05  SKIP  CIPLA       vwap      VWAP reclaim: max 3 trades a day",
+  "11:10  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day",
+  "11:10  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day",
+  "11:10  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day"
  ],
- "all_trades": 392,
+ "all_trades": 393,
  "all_wins": 218,
- "all_net": -10798.0,
+ "all_net": -11179.0,
  "recent": [
+  {
+   "date": "2026-12-03",
+   "symbol": "BAJAJFINSV",
+   "strategy": "vwap",
+   "side": "-1",
+   "qty": "55",
+   "entry_time": "10:40",
+   "entry": "1813.3",
+   "stop": "1818.0",
+   "target": "1803.9",
+   "exit_time": "11:05",
+   "exit": "1818.0",
+   "reason": "stop",
+   "gross": "-298.44",
+   "charges": "82.36",
+   "net": "-380.8",
+   "r": "-1.473",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-03",
    "symbol": "ASIANPAINT",
@@ -865,27 +895,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-02",
-   "symbol": "HINDUNILVR",
-   "strategy": "vwap",
-   "side": "-1",
-   "qty": "46",
-   "entry_time": "10:20",
-   "entry": "2139.5",
-   "stop": "2142.2",
-   "target": "2134.1",
-   "exit_time": "10:25",
-   "exit": "2142.2",
-   "reason": "stop",
-   "gross": "-163.59",
-   "charges": "81.89",
-   "net": "-245.48",
-   "r": "-1.976",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -907,7 +916,7 @@
   "2026-11-30": 1847.0,
   "2026-12-01": -3278.0,
   "2026-12-02": 2349.0,
-  "2026-12-03": 8.0
+  "2026-12-03": -373.0
  },
  "by_strategy": {
   "orb15": {
@@ -957,12 +966,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 1,
-   "today_net": 364,
-   "open": 2,
-   "all_trades": 55,
+   "today_trades": 2,
+   "today_net": -17,
+   "open": 1,
+   "all_trades": 56,
    "all_wins": 24,
-   "all_net": -3099
+   "all_net": -3480
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1274,10 +1283,10 @@
    },
    "vwap": {
     "days": 19,
-    "trades": 55,
-    "net": -3099,
-    "per_trade": -56,
-    "t": -0.61,
+    "trades": 56,
+    "net": -3480,
+    "per_trade": -62,
+    "t": -0.75,
     "drawdown": -5077,
     "passed": 1,
     "of": 7,
@@ -1293,25 +1302,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "55 of 150 trades"
+      "now": "56 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -56 a trade"
+      "now": "Rs -62 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.61"
+      "now": "t = -0.75"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3060 then Rs -39"
+      "now": "Rs -2674 then Rs -806"
      },
      {
       "id": "drawdown",
