@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 11:21 IST",
- "updated_ts": 1796277068,
+ "updated": "2026-12-03 11:31 IST",
+ "updated_ts": 1796277670,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -306,13 +306,6 @@
  ],
  "today_net": -373.0,
  "log": [
-  "10:05  SKIP  TRENT       learner   via orb30_2r (expects +0.12R): max 3 trades a day",
-  "10:05  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day",
-  "10:20  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day",
-  "10:20  SKIP  ASIANPAINT  learner   via orb30_2r (expects +0.06R): max 3 trades a day",
-  "10:20  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:20  OPEN  ASIANPAINT  SHORT   39 @ 2561.10  stop 2571.70  target 2550.55  [orb60: ORB60 down]",
-  "10:20  OPEN  BEL         BUY    156 @ 427.80  stop 424.60  target 431.00  [orb60: ORB60 up]",
   "10:20  OPEN  HCLTECH     SHORT   38 @ 1387.90  stop 1401.00  target 1374.80  [orb60: ORB60 down]",
   "10:20  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  TECHM       learner   via orb60 (expects +0.12R): max 3 trades a day",
@@ -365,7 +358,14 @@
   "11:10  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
-  "11:15  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day"
+  "11:15  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day",
+  "11:25  SKIP  LT          orb60     ORB60 up: max 3 trades a day",
+  "11:30  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  BAJFINANCE  vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day",
+  "11:30  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 393,
  "all_wins": 218,
