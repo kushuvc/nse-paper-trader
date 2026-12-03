@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 12:46 IST",
- "updated_ts": 1796282163,
+ "updated": "2026-12-03 12:56 IST",
+ "updated_ts": 1796282765,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,9 +324,6 @@
  ],
  "today_net": -548.0,
  "log": [
-  "10:45  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
-  "10:45  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
-  "10:45  SKIP  SHRIRAMFIN  learner   via orb30_2r (expects +0.12R): max 3 trades a day",
   "10:45  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day",
   "10:45  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day",
   "10:45  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
@@ -383,7 +380,10 @@
   "12:45  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
   "12:45  SKIP  BSE         vwap      VWAP loss: max 3 trades a day",
   "12:45  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
-  "12:45  SKIP  HDFCLIFE    orb60     ORB60 down: max 3 trades a day"
+  "12:45  SKIP  HDFCLIFE    orb60     ORB60 down: max 3 trades a day",
+  "12:50  SKIP  BAJAJ-AUTO  learner   via orb60 (expects +0.08R): already holding this stock",
+  "12:50  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day",
+  "12:50  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 395,
  "all_wins": 219,

@@ -248,3 +248,6 @@ NSE's own daily file: latest saved is 2026-12-02
 12:45  SKIP  BSE         vwap      VWAP loss: max 3 trades a day
 12:45  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day
 12:45  SKIP  HDFCLIFE    orb60     ORB60 down: max 3 trades a day
+12:50  SKIP  BAJAJ-AUTO  learner   via orb60 (expects +0.08R): already holding this stock
+12:50  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day
+12:50  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day
