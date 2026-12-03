@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 14:36 IST",
- "updated_ts": 1796288782,
+ "updated": "2026-12-03 14:46 IST",
+ "updated_ts": 1796289384,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,8 +324,6 @@
  ],
  "today_net": -548.0,
  "log": [
-  "11:00  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
-  "11:05  CLOSE BAJAJFINSV  stop       @ 1818.00  net Rs -381 [vwap] (charges 82)",
   "11:05  SKIP  CIPLA       vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day",
@@ -383,7 +381,9 @@
   "14:10  SKIP  BSE         vwap      VWAP loss: max 3 trades a day",
   "14:20  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day",
   "14:30  SKIP  BSE         vwap      VWAP reclaim: max 3 trades a day",
-  "14:30  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day"
+  "14:30  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day",
+  "14:45  SKIP  BAJFINANCE  vwap      VWAP loss: after 14:30",
+  "14:45  SKIP  ULTRACEMCO  vwap      VWAP loss: after 14:30"
  ],
  "all_trades": 395,
  "all_wins": 219,
