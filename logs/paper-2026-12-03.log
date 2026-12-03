@@ -235,16 +235,7 @@ NSE's own daily file: latest saved is 2026-12-02
 12:00  SKIP  BAJAJFINSV  orb30_2r  ORB30 down: max 3 trades a day
 12:00  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day
 12:00  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day
-12:05  SKIP  ASIANPAINT  vwap      VWAP loss: max 3 trades a day
-12:05  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day
-12:05  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day
-12:10  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day
-2026-12-03: 11 closed (7 won), 7 still open, net Rs -548 after charges
-  orb15     3 trades, net Rs +176
-  orb30_2r  0 trades, net Rs +0
-  orb60     3 trades, net Rs -711
-  gap_go    0 trades, net Rs +0
-  gap_fade  0 trades, net Rs +0
-  vwap      2 trades, net Rs -17
-  trap90    3 trades, net Rs +3
-  learner   0 trades, net Rs +0
+Shift until 15:20 IST (started 12:15)
+NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
+0 new. 102 days saved, 2026-07-08 to 2026-12-02.
+Latest day, 2026-12-02: 898 of 2790 shares rose (32.6%), Nifty 50 25,670 (-0.86%), 43.2% of the money traded was taken for delivery, India VIX 16.1.
