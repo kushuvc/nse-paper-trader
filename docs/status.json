@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 11:31 IST",
- "updated_ts": 1796277670,
+ "updated": "2026-12-03 11:41 IST",
+ "updated_ts": 1796278272,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -306,10 +306,6 @@
  ],
  "today_net": -373.0,
  "log": [
-  "10:20  OPEN  HCLTECH     SHORT   38 @ 1387.90  stop 1401.00  target 1374.80  [orb60: ORB60 down]",
-  "10:20  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
-  "10:20  SKIP  TECHM       learner   via orb60 (expects +0.12R): max 3 trades a day",
-  "10:20  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  TCS         learner   via orb60 (expects +0.14R): max 3 trades a day",
@@ -365,7 +361,11 @@
   "11:30  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day",
   "11:30  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day",
-  "11:30  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day"
+  "11:30  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day",
+  "11:35  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
+  "11:35  SKIP  ITC         orb60     ORB60 down: max 3 trades a day",
+  "11:40  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day",
+  "11:40  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 393,
  "all_wins": 218,
