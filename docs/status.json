@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 12:25 IST",
- "updated_ts": 1796280959,
+ "updated": "2026-12-03 12:36 IST",
+ "updated_ts": 1796281561,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,7 +324,6 @@
  ],
  "today_net": -548.0,
  "log": [
-  "10:35  SKIP  TITAN       learner   via orb60 (expects +0.12R): max 3 trades a day",
   "10:35  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day",
   "10:40  CLOSE APOLLOHOSP  target     @ 9205.00  net Rs +364 [vwap] (charges 80)",
   "10:40  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day",
@@ -383,7 +382,8 @@
   "12:05  SKIP  ASIANPAINT  vwap      VWAP loss: max 3 trades a day",
   "12:05  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day",
   "12:05  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day",
-  "12:10  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day"
+  "12:10  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day",
+  "12:35  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 395,
  "all_wins": 219,

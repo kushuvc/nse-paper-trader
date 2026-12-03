@@ -242,3 +242,4 @@ Latest day, 2026-12-02: 898 of 2790 shares rose (32.6%), Nifty 50 25,670 (-0.86%
 PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
 Learner: model from 77 days of history
 NSE's own daily file: latest saved is 2026-12-02
+12:35  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day
