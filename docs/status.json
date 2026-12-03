@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 12:01 IST",
- "updated_ts": 1796279476,
+ "updated": "2026-12-03 12:11 IST",
+ "updated_ts": 1796280077,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,10 +324,6 @@
  ],
  "today_net": -548.0,
  "log": [
-  "10:35  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
-  "10:35  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:35  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
   "10:35  SKIP  TITAN       learner   via orb60 (expects +0.12R): max 3 trades a day",
   "10:35  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day",
   "10:40  CLOSE APOLLOHOSP  target     @ 9205.00  net Rs +364 [vwap] (charges 80)",
@@ -383,7 +379,11 @@
   "11:55  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day",
   "12:00  SKIP  BAJAJFINSV  orb30_2r  ORB30 down: max 3 trades a day",
   "12:00  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day",
-  "12:00  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day"
+  "12:00  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
+  "12:05  SKIP  ASIANPAINT  vwap      VWAP loss: max 3 trades a day",
+  "12:05  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day",
+  "12:05  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day",
+  "12:10  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 395,
  "all_wins": 219,
