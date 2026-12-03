@@ -264,3 +264,5 @@ NSE's own daily file: latest saved is 2026-12-02
 14:05  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day
 14:10  SKIP  BSE         vwap      VWAP loss: max 3 trades a day
 14:20  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day
+14:30  SKIP  BSE         vwap      VWAP reclaim: max 3 trades a day
+14:30  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day
