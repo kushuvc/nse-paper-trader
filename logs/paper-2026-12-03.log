@@ -221,3 +221,11 @@ NSE's own daily file: latest saved is 2026-12-02
 11:35  SKIP  ITC         orb60     ORB60 down: max 3 trades a day
 11:40  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day
 11:40  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day
+11:45  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day
+11:45  SKIP  CIPLA       learner   via orb30_2r (expects +0.12R): max 3 trades a day
+11:45  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day
+11:45  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day
+11:45  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day
+11:45  SKIP  KOTAKBANK   vwap      VWAP loss: max 3 trades a day
+11:45  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day
+11:50  CLOSE BEL         stop       @ 424.60  net Rs -596 [orb60] (charges 70)
