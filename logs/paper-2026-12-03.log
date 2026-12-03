@@ -36,3 +36,27 @@ NSE's own daily file: latest saved is 2026-12-02
 09:35  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day
 09:35  SKIP  SHRIRAMFIN  orb15     ORB15 up: max 3 trades a day
 09:35  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day
+09:40  CLOSE APOLLOHOSP  target     @ 9158.70  net Rs +1 [trap90] (charges 29)
+09:40  SKIP  BAJAJ-AUTO  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  COALINDIA   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ITC         orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  INFY        orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  M&M         orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TCS         orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day
+09:45  CLOSE ADANIPORTS  stop       @ 1909.75  net Rs -473 [orb15] (charges 82)
+09:45  SKIP  APOLLOHOSP  orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  ETERNAL     orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day
