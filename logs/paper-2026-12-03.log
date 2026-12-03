@@ -5,3 +5,34 @@ Latest day, 2026-12-02: 898 of 2790 shares rose (32.6%), Nifty 50 25,670 (-0.86%
 PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
 Learner: model from 77 days of history
 NSE's own daily file: latest saved is 2026-12-02
+09:30  OPEN  APOLLOHOSP  BUY      3 @ 9145.00  stop 9007.80  target 9158.70  [trap90: tiny target, wide stop]
+09:30  OPEN  AXISBANK    BUY     23 @ 1413.70  stop 1392.45  target 1415.80  [trap90: tiny target, wide stop]
+09:30  OPEN  BAJFINANCE  BUY     30 @ 1090.40  stop 1074.00  target 1092.05  [trap90: tiny target, wide stop]
+09:30  SKIP  BEL         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  CIPLA       trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  COALINDIA   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  DRREDDY     trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HDFCBANK    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HINDALCO    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  INFY        trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  INDIGO      trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  JSWSTEEL    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  JIOFIN      trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  LT          trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  MAXHEALTH   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  NTPC        trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  POWERGRID   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  RELIANCE    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  SUNPHARMA   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  TATASTEEL   trap90    tiny target, wide stop: max 3 trades a day
+09:35  OPEN  ADANIPORTS  BUY     52 @ 1916.50  stop 1909.75  target 1923.20  [orb15: ORB15 up]
+09:35  CLOSE AXISBANK    target     @ 1415.80  net Rs +1 [trap90] (charges 35)
+09:35  CLOSE BAJFINANCE  target     @ 1092.05  net Rs +2 [trap90] (charges 35)
+09:35  OPEN  DRREDDY     BUY     72 @ 1380.50  stop 1375.20  target 1385.80  [orb15: ORB15 up]
+09:35  OPEN  HDFCLIFE    SHORT  136 @ 579.80  stop 583.45  target 576.15  [orb15: ORB15 down]
+09:35  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  SHRIRAMFIN  orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day
