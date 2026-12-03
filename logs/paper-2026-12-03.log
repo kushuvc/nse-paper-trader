@@ -256,3 +256,4 @@ NSE's own daily file: latest saved is 2026-12-02
 13:10  SKIP  DRREDDY     orb60     ORB60 up: max 3 trades a day
 13:15  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day
 13:25  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day
+13:35  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 13:26 IST",
- "updated_ts": 1796284570,
+ "updated": "2026-12-03 13:36 IST",
+ "updated_ts": 1796285172,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,7 +324,6 @@
  ],
  "today_net": -548.0,
  "log": [
-  "10:50  SKIP  BSE         orb60     ORB60 up: max 3 trades a day",
   "10:50  SKIP  M&M         learner   via orb60 (expects +0.12R): max 3 trades a day",
   "10:50  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
   "10:50  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
@@ -383,7 +382,8 @@
   "13:10  SKIP  CIPLA       vwap      VWAP reclaim: max 3 trades a day",
   "13:10  SKIP  DRREDDY     orb60     ORB60 up: max 3 trades a day",
   "13:15  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
-  "13:25  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day"
+  "13:25  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day",
+  "13:35  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 395,
  "all_wins": 219,
