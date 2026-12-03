@@ -185,3 +185,18 @@ NSE's own daily file: latest saved is 2026-12-02
 10:40  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day
 10:40  SKIP  APOLLOHOSP  orb60     ORB60 up: max 3 trades a day
 10:40  OPEN  BAJAJFINSV  SHORT   55 @ 1813.30  stop 1818.00  target 1803.90  [vwap: VWAP loss]
+10:45  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  SHRIRAMFIN  learner   via orb30_2r (expects +0.12R): max 3 trades a day
+10:45  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  BSE         orb15     ORB15 up: max 3 trades a day
+10:50  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day
+10:50  SKIP  BSE         orb60     ORB60 up: max 3 trades a day
+10:50  SKIP  M&M         learner   via orb60 (expects +0.12R): max 3 trades a day
+10:50  SKIP  M&M         orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  TMPV        learner   via orb60 (expects +0.15R): max 3 trades a day
+10:50  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day
