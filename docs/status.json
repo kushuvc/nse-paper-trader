@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 13:56 IST",
- "updated_ts": 1796286376,
+ "updated": "2026-12-03 14:06 IST",
+ "updated_ts": 1796286977,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,7 +324,6 @@
  ],
  "today_net": -548.0,
  "log": [
-  "10:50  SKIP  TMPV        learner   via orb60 (expects +0.15R): max 3 trades a day",
   "10:50  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day",
   "10:55  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
   "11:00  CLOSE ASIANPAINT  stop       @ 2571.70  net Rs -536 [orb60] (charges 82)",
@@ -383,7 +382,8 @@
   "13:50  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day",
   "13:50  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
   "13:50  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
-  "13:55  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day"
+  "13:55  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
+  "14:05  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 395,
  "all_wins": 219,
