@@ -274,3 +274,10 @@ NSE's own daily file: latest saved is 2026-12-02
 14:55  SKIP  KOTAKBANK   vwap      VWAP loss: after 14:30
 14:55  SKIP  NESTLEIND   orb60     ORB60 up: after 14:30
 15:05  SKIP  ADANIPORTS  vwap      VWAP reclaim: after 14:30
+15:15  CLOSE AXISBANK    square-off @ 1407.60  net Rs -29 [learner] (charges 74)
+15:15  CLOSE AXISBANK    square-off @ 1407.60  net Rs -29 [orb30_2r] (charges 74)
+15:15  CLOSE BAJAJ-AUTO  square-off @ 10162.00  net Rs -32 [learner] (charges 22)
+15:15  CLOSE BAJAJ-AUTO  square-off @ 10162.00  net Rs -32 [orb30_2r] (charges 22)
+15:15  CLOSE BHARTIARTL  square-off @ 2046.30  net Rs -312 [learner] (charges 37)
+15:15  CLOSE BHARTIARTL  square-off @ 2046.30  net Rs -312 [orb30_2r] (charges 37)
+15:15  CLOSE LT          square-off @ 4129.90  net Rs -47 [vwap] (charges 82)

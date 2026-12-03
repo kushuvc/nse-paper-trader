@@ -394,3 +394,10 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-03,BAJAJFINSV,vwap,-1,55,10:40,1813.3,1818.0,1803.9,11:05,1818.0,stop,-298.44,82.36,-380.8,-1.473,live,,
 2026-12-03,BEL,orb60,1,156,10:20,427.8,424.6,431.0,11:50,424.6,stop,-525.79,70.42,-596.21,-1.194,live,,
 2026-12-03,HCLTECH,orb60,-1,38,10:20,1387.9,1401.0,1374.8,11:55,1374.8,target,476.8,55.72,421.08,0.846,live,,
+2026-12-03,AXISBANK,learner,-1,54,09:50,1409.0,1418.2,1390.6,15:15,1407.6,square-off,45.18,74.01,-28.83,-0.058,live,orb30_2r,"short, before 10:30, with market, no gap, normal stop, after usual delivery, with yesterday's market"
+2026-12-03,AXISBANK,orb30_2r,-1,54,09:50,1409.0,1418.2,1390.6,15:15,1407.6,square-off,45.18,74.01,-28.83,-0.058,live,,
+2026-12-03,BAJAJ-AUTO,learner,-1,2,09:50,10161.0,10342.0,9799.0,15:15,10162.0,square-off,-10.13,21.55,-31.68,-0.088,live,orb30_2r,"short, before 10:30, with market, no gap, wide stop, after low delivery, with yesterday's market"
+2026-12-03,BAJAJ-AUTO,orb30_2r,-1,2,09:50,10161.0,10342.0,9799.0,15:15,10162.0,square-off,-10.13,21.55,-31.68,-0.088,live,,
+2026-12-03,BHARTIARTL,learner,-1,17,09:50,2030.9,2059.4,1973.9,15:15,2046.3,square-off,-275.66,36.72,-312.38,-0.645,live,orb30_2r,"short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market"
+2026-12-03,BHARTIARTL,orb30_2r,-1,17,09:50,2030.9,2059.4,1973.9,15:15,2046.3,square-off,-275.66,36.72,-312.38,-0.645,live,,
+2026-12-03,LT,vwap,1,24,11:00,4126.8,4114.1,4152.2,15:15,4129.9,square-off,34.77,82.12,-47.35,-0.155,live,,
