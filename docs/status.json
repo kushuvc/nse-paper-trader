@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 14:36 IST",
- "updated_ts": 1796375188,
+ "updated": "2026-12-04 14:46 IST",
+ "updated_ts": 1796375790,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -368,7 +368,6 @@
  ],
  "today_net": 818.0,
  "log": [
-  "11:20  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day",
   "11:20  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day",
   "11:25  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day",
   "11:25  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
@@ -427,7 +426,8 @@
   "13:50  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day",
   "13:55  SKIP  ADANIENT    vwap      VWAP reclaim: max 3 trades a day",
   "14:15  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
-  "14:20  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day"
+  "14:20  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day",
+  "14:40  SKIP  TATASTEEL   orb60     ORB60 up: after 14:30"
  ],
  "all_trades": 413,
  "all_wins": 225,
