@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 13:26 IST",
- "updated_ts": 1796370976,
+ "updated": "2026-12-04 13:36 IST",
+ "updated_ts": 1796371578,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -368,15 +368,6 @@
  ],
  "today_net": 818.0,
  "log": [
-  "11:00  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
-  "11:00  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day",
-  "11:00  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
-  "11:00  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
-  "11:05  SKIP  APOLLOHOSP  orb60     ORB60 down: max 3 trades a day",
-  "11:05  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
-  "11:05  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
-  "11:05  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
-  "11:05  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day",
   "11:10  SKIP  MARUTI      orb60     ORB60 up: max 3 trades a day",
   "11:15  SKIP  SHRIRAMFIN  orb60     ORB60 up: max 3 trades a day",
   "11:20  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day",
@@ -427,7 +418,16 @@
   "13:15  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
   "13:15  SKIP  RELIANCE    vwap      VWAP reclaim: max 3 trades a day",
   "13:20  SKIP  ITC         orb60     ORB60 up: max 3 trades a day",
-  "13:25  CLOSE ITC         target     @ 303.35  net Rs +854 [vwap] (charges 80)"
+  "13:25  CLOSE ITC         target     @ 303.35  net Rs +854 [vwap] (charges 80)",
+  "13:30  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day",
+  "13:30  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
+  "13:35  SKIP  HCLTECH     vwap      VWAP reclaim: max 3 trades a day",
+  "13:35  SKIP  INDIGO      learner   via orb30_2r (expects +0.13R): max 3 trades a day",
+  "13:35  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day",
+  "13:35  SKIP  INDIGO      learner   via orb60 (expects +0.11R): max 3 trades a day",
+  "13:35  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
+  "13:35  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
+  "13:35  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 413,
  "all_wins": 225,
