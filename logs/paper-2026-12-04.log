@@ -163,3 +163,14 @@ NSE's own daily file: latest saved is 2026-12-03
 10:50  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day
 10:50  SKIP  M&M         vwap      VWAP loss: max 3 trades a day
 10:50  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day
+10:55  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day
+10:55  SKIP  BAJFINANCE  vwap      VWAP loss: max 3 trades a day
+10:55  SKIP  BEL         vwap      VWAP loss: max 3 trades a day
+10:55  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day
+10:55  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day
+10:55  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day
+10:55  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day
+11:00  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day
+11:00  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day
+11:00  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day
+11:00  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day
