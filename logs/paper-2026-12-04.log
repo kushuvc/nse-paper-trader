@@ -243,3 +243,19 @@ NSE's own daily file: latest saved is 2026-12-03
 14:40  SKIP  TATASTEEL   orb60     ORB60 up: after 14:30
 14:50  SKIP  DRREDDY     vwap      VWAP loss: after 14:30
 14:50  SKIP  KOTAKBANK   vwap      VWAP reclaim: after 14:30
+15:10  SKIP  ASIANPAINT  vwap      VWAP loss: after 14:30
+15:10  SKIP  INFY        vwap      VWAP reclaim: after 14:30
+15:10  SKIP  TMPV        orb60     ORB60 up: after 14:30
+15:15  CLOSE ADANIPORTS  square-off @ 1908.30  net Rs -321 [trap90] (charges 35)
+15:15  CLOSE ADANIPORTS  square-off @ 1908.30  net Rs -21 [orb30_2r] (charges 36)
+15:15  CLOSE ASIANPAINT  square-off @ 2589.50  net Rs -99 [learner] (charges 38)
+15:15  CLOSE AXISBANK    square-off @ 1448.00  net Rs -45 [orb60] (charges 28)
+15:15  CLOSE BAJFINANCE  square-off @ 1065.90  net Rs -132 [learner] (charges 19)
+15:15  CLOSE DRREDDY     square-off @ 1387.00  net Rs -25 [orb30_2r] (charges 40)
+15:15  CLOSE HCLTECH     square-off @ 1440.80  net Rs +550 [gap_go] (charges 35)
+15:15  CLOSE HCLTECH     square-off @ 1440.80  net Rs +80 [orb60] (charges 32)
+15:15  CLOSE HINDUNILVR  square-off @ 2208.80  net Rs +316 [vwap] (charges 68)
+15:15  CLOSE INDIGO      square-off @ 5556.50  net Rs +17 [gap_fade] (charges 41)
+15:15  SKIP  JIOFIN      vwap      VWAP loss: past square-off
+15:15  SKIP  NESTLEIND   vwap      VWAP reclaim: past square-off
+15:15  CLOSE TECHM       square-off @ 914.20  net Rs -21 [gap_go] (charges 61)
