@@ -401,3 +401,5 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-03,BHARTIARTL,learner,-1,17,09:50,2030.9,2059.4,1973.9,15:15,2046.3,square-off,-275.66,36.72,-312.38,-0.645,live,orb30_2r,"short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market"
 2026-12-03,BHARTIARTL,orb30_2r,-1,17,09:50,2030.9,2059.4,1973.9,15:15,2046.3,square-off,-275.66,36.72,-312.38,-0.645,live,,
 2026-12-03,LT,vwap,1,24,11:00,4126.8,4114.1,4152.2,15:15,4129.9,square-off,34.77,82.12,-47.35,-0.155,live,,
+2026-12-04,BAJAJ-AUTO,orb15,-1,9,09:35,10080.0,10114.0,10046.0,09:50,10114.0,stop,-342.35,79.19,-421.54,-1.378,live,,
+2026-12-04,TCS,gap_go,1,39,09:30,2536.5,2525.0,2559.5,09:50,2559.5,target,857.25,82.32,774.93,1.728,live,,

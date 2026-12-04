@@ -51,3 +51,19 @@ NSE's own daily file: latest saved is 2026-12-03
 09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  ADANIPORTS  SHORT   18 @ 1909.90  stop 1936.85  target 1856.10  [orb30_2r: ORB30 down]
+09:50  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  AXISBANK    BUY     34 @ 1414.60  stop 1400.05  target 1443.60  [orb30_2r: ORB30 up]
+09:50  CLOSE BAJAJ-AUTO  stop       @ 10114.00  net Rs -422 [orb15] (charges 79)
+09:50  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  DRREDDY     SHORT   27 @ 1388.10  stop 1406.20  target 1351.90  [orb30_2r: ORB30 down]
+09:50  CLOSE TCS         target     @ 2559.50  net Rs +775 [gap_go] (charges 82)
+09:50  SKIP  TCS         orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day
