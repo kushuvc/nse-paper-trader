@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-04 20:51 IST",
- "updated_ts": 1796397693,
+ "updated_ts": 1796397717,
  "in_session": false,
  "strategies": [
   "orb15",
@@ -466,12 +466,6 @@
  ],
  "today_net": 1115.0,
  "log": [
-  "12:00  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day",
-  "12:05  SKIP  BSE         orb60     ORB60 up: max 3 trades a day",
-  "12:10  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
-  "12:10  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
-  "12:10  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
-  "12:10  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
   "12:15  CLOSE GRASIM      target     @ 3018.40  net Rs +533 [vwap] (charges 81)",
   "12:15  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
   "12:15  SKIP  INFY        learner   via orb30_2r (expects +0.10R): max 3 trades a day",
@@ -525,7 +519,13 @@
   "15:15  CLOSE INDIGO      square-off @ 5556.50  net Rs +17 [gap_fade] (charges 41)",
   "15:15  SKIP  JIOFIN      vwap      VWAP loss: past square-off",
   "15:15  SKIP  NESTLEIND   vwap      VWAP reclaim: past square-off",
-  "15:15  CLOSE TECHM       square-off @ 914.20  net Rs -21 [gap_go] (charges 61)"
+  "15:15  CLOSE TECHM       square-off @ 914.20  net Rs -21 [gap_go] (charges 61)",
+  "20:51  SKIP  DRREDDY     vwap      VWAP loss: past square-off",
+  "20:51  SKIP  ETERNAL     vwap      VWAP loss: past square-off",
+  "20:51  SKIP  HINDALCO    vwap      VWAP loss: past square-off",
+  "20:51  SKIP  JSWSTEEL    vwap      VWAP loss: past square-off",
+  "20:51  SKIP  LT          vwap      VWAP loss: past square-off",
+  "20:51  SKIP  SBILIFE     vwap      VWAP loss: past square-off"
  ],
  "all_trades": 424,
  "all_wins": 229,
