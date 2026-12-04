@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 12:46 IST",
- "updated_ts": 1796368570,
+ "updated": "2026-12-04 12:56 IST",
+ "updated_ts": 1796369171,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -350,10 +350,6 @@
  ],
  "today_net": 480.0,
  "log": [
-  "10:50  SKIP  M&M         vwap      VWAP loss: max 3 trades a day",
-  "10:50  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day",
-  "10:55  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day",
-  "10:55  SKIP  BAJFINANCE  vwap      VWAP loss: max 3 trades a day",
   "10:55  SKIP  BEL         vwap      VWAP loss: max 3 trades a day",
   "10:55  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day",
   "10:55  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day",
@@ -409,7 +405,11 @@
   "12:35  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
   "12:35  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day",
   "12:45  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
-  "12:45  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day"
+  "12:45  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
+  "12:50  SKIP  LT          vwap      VWAP loss: max 3 trades a day",
+  "12:50  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
+  "12:50  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
+  "12:55  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 411,
  "all_wins": 224,
