@@ -154,3 +154,12 @@ NSE's own daily file: latest saved is 2026-12-03
 10:35  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day
 10:35  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day
 10:40  SKIP  ADANIENT    vwap      VWAP reclaim: max 3 trades a day
+10:45  CLOSE ADANIENT    target     @ 2636.95  net Rs +1 [trap90] (charges 34)
+10:45  CLOSE ADANIENT    stop       @ 2639.40  net Rs -542 [learner] (charges 36)
+10:45  SKIP  RELIANCE    orb15     ORB15 up: max 3 trades a day
+10:45  SKIP  RELIANCE    orb30_2r  ORB30 up: max 3 trades a day
+10:45  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day
+10:50  SKIP  ADANIENT    orb60     ORB60 up: max 3 trades a day
+10:50  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day
+10:50  SKIP  M&M         vwap      VWAP loss: max 3 trades a day
+10:50  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day
