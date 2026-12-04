@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 11:31 IST",
- "updated_ts": 1796364072,
+ "updated": "2026-12-04 11:41 IST",
+ "updated_ts": 1796364674,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -332,10 +332,6 @@
  ],
  "today_net": 516.0,
  "log": [
-  "10:15  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day",
-  "10:15  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  CLOSE AXISBANK    target     @ 1443.60  net Rs +915 [orb30_2r] (charges 52)",
-  "10:20  OPEN  AXISBANK    BUY     18 @ 1448.40  stop 1421.75  target 1475.05  [orb60: ORB60 up]",
   "10:20  SKIP  HCLTECH     orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  OPEN  HCLTECH     BUY     21 @ 1434.90  stop 1411.75  target 1458.00  [orb60: ORB60 up]",
   "10:20  OPEN  HDFCLIFE    BUY     83 @ 582.00  stop 576.00  target 588.00  [orb60: ORB60 up]",
@@ -391,7 +387,11 @@
   "11:25  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
   "11:30  SKIP  ASIANPAINT  vwap      VWAP reclaim: max 3 trades a day",
   "11:30  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day",
-  "11:30  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day"
+  "11:30  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day",
+  "11:35  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
+  "11:40  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
+  "11:40  SKIP  LT          vwap      VWAP loss: max 3 trades a day",
+  "11:40  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 409,
  "all_wins": 223,
