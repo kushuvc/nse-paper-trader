@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 09:30 IST",
- "updated_ts": 1796356852,
+ "updated": "2026-12-04 09:40 IST",
+ "updated_ts": 1796357454,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -89,6 +89,39 @@
    "target": 928.9,
    "entry_time": "09:30",
    "note": "gap +1.0% and go"
+  },
+  "orb15|ADANIPORTS": {
+   "strategy": "orb15",
+   "symbol": "ADANIPORTS",
+   "side": -1,
+   "qty": 50,
+   "entry": 1917.3,
+   "stop": 1927.2,
+   "target": 1907.45,
+   "entry_time": "09:35",
+   "note": "ORB15 down"
+  },
+  "orb15|BAJAJ-AUTO": {
+   "strategy": "orb15",
+   "symbol": "BAJAJ-AUTO",
+   "side": -1,
+   "qty": 9,
+   "entry": 10080.0,
+   "stop": 10114.0,
+   "target": 10046.0,
+   "entry_time": "09:35",
+   "note": "ORB15 down"
+  },
+  "orb15|CIPLA": {
+   "strategy": "orb15",
+   "symbol": "CIPLA",
+   "side": 1,
+   "qty": 68,
+   "entry": 1468.9,
+   "stop": 1462.1,
+   "target": 1475.65,
+   "entry_time": "09:35",
+   "note": "ORB15 up"
   }
  },
  "closed": [],
@@ -120,7 +153,26 @@
   "09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  TATACONSUM  trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  OPEN  TECHM       BUY     63 @ 913.20  stop 905.30  target 928.90  [gap_go: gap +1.0% and go]",
-  "09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day"
+  "09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day",
+  "09:35  OPEN  ADANIPORTS  SHORT   50 @ 1917.30  stop 1927.20  target 1907.45  [orb15: ORB15 down]",
+  "09:35  OPEN  BAJAJ-AUTO  SHORT    9 @ 10080.00  stop 10114.00  target 10046.00  [orb15: ORB15 down]",
+  "09:35  OPEN  CIPLA       BUY     68 @ 1468.90  stop 1462.10  target 1475.65  [orb15: ORB15 up]",
+  "09:35  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day",
+  "09:35  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day",
+  "09:35  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day",
+  "09:35  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day",
+  "09:35  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day",
+  "09:35  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  BAJFINANCE  orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  HCLTECH     orb15     ORB15 up: max 3 trades a day",
+  "09:40  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  LT          orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day"
  ],
  "all_trades": 402,
  "all_wins": 219,
@@ -678,7 +730,7 @@
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 57,
    "all_wins": 32,
    "all_net": -1298
