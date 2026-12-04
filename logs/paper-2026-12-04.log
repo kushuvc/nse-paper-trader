@@ -259,3 +259,12 @@ NSE's own daily file: latest saved is 2026-12-03
 15:15  SKIP  JIOFIN      vwap      VWAP loss: past square-off
 15:15  SKIP  NESTLEIND   vwap      VWAP reclaim: past square-off
 15:15  CLOSE TECHM       square-off @ 914.20  net Rs -21 [gap_go] (charges 61)
+2026-12-04: 22 closed (10 won), 0 still open, net Rs +1115 after charges
+  orb15     3 trades, net Rs -633
+  orb30_2r  3 trades, net Rs +869
+  orb60     3 trades, net Rs -534
+  gap_go    3 trades, net Rs +1304
+  gap_fade  1 trades, net Rs +17
+  vwap      3 trades, net Rs +1702
+  trap90    3 trades, net Rs -836
+  learner   3 trades, net Rs -773
