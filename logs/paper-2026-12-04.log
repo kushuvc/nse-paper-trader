@@ -194,3 +194,8 @@ NSE's own daily file: latest saved is 2026-12-03
 11:40  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day
 11:40  SKIP  LT          vwap      VWAP loss: max 3 trades a day
 11:40  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day
+11:45  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day
+11:50  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day
+11:50  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day
+11:50  CLOSE HDFCLIFE    stop       @ 576.00  net Rs -568 [orb60] (charges 51)
+11:50  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day
