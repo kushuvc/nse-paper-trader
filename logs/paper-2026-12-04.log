@@ -5,3 +5,30 @@ Latest day, 2026-12-03: 1245 of 2792 shares rose (45.4%), Nifty 50 25,648 (-0.08
 PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
 Learner: model from 78 days of history
 NSE's own daily file: latest saved is 2026-12-03
+09:30  OPEN  ADANIENT    BUY     12 @ 2633.00  stop 2593.50  target 2636.95  [trap90: tiny target, wide stop]
+09:30  OPEN  ADANIPORTS  BUY     17 @ 1924.40  stop 1895.50  target 1927.30  [trap90: tiny target, wide stop]
+09:30  OPEN  ASIANPAINT  BUY     12 @ 2612.90  stop 2573.70  target 2616.80  [trap90: tiny target, wide stop]
+09:30  SKIP  BSE         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  BAJAJFINSV  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  BHARTIARTL  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  HCLTECH     BUY     23 @ 1414.80  stop 1393.90  target 1456.60  [gap_go: gap +1.1% and go]
+09:30  SKIP  HCLTECH     trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HDFCLIFE    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HINDUNILVR  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  ITC         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  INFY        trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  INDIGO      SHORT    7 @ 5567.00  stop 5634.05  target 5499.00  [gap_fade: gap +2.1% fading]
+09:30  SKIP  JSWSTEEL    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  JIOFIN      trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  KOTAKBANK   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  MAXHEALTH   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  NESTLEIND   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  SUNPHARMA   trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  TCS         BUY     39 @ 2536.50  stop 2525.00  target 2559.50  [gap_go: gap +1.0% and go]
+09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  TATACONSUM  trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  TECHM       BUY     63 @ 913.20  stop 905.30  target 928.90  [gap_go: gap +1.0% and go]
+09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day
