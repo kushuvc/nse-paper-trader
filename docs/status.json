@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 12:01 IST",
- "updated_ts": 1796365877,
+ "updated": "2026-12-04 12:11 IST",
+ "updated_ts": 1796366479,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -341,11 +341,6 @@
  ],
  "today_net": -52.0,
  "log": [
-  "10:30  OPEN  ITC         BUY    303 @ 300.15  stop 298.50  target 303.35  [vwap: VWAP reclaim]",
-  "10:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
-  "10:30  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day",
-  "10:35  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day",
-  "10:35  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day",
   "10:35  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day",
   "10:35  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day",
   "10:35  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
@@ -400,7 +395,12 @@
   "11:55  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
   "12:00  SKIP  BEL         orb60     ORB60 down: max 3 trades a day",
   "12:00  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
-  "12:00  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day"
+  "12:00  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day",
+  "12:05  SKIP  BSE         orb60     ORB60 up: max 3 trades a day",
+  "12:10  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
+  "12:10  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
+  "12:10  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
+  "12:10  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 410,
  "all_wins": 223,
