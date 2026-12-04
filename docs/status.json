@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 09:50 IST",
- "updated_ts": 1796358056,
+ "updated": "2026-12-04 10:00 IST",
+ "updated_ts": 1796358657,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -90,17 +90,6 @@
    "entry_time": "09:35",
    "note": "ORB15 down"
   },
-  "orb15|CIPLA": {
-   "strategy": "orb15",
-   "symbol": "CIPLA",
-   "side": 1,
-   "qty": 68,
-   "entry": 1468.9,
-   "stop": 1462.1,
-   "target": 1475.65,
-   "entry_time": "09:35",
-   "note": "ORB15 up"
-  },
   "orb30_2r|ADANIPORTS": {
    "strategy": "orb30_2r",
    "symbol": "ADANIPORTS",
@@ -175,15 +164,30 @@
    "net": 774.93,
    "r": 1.728,
    "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "CIPLA",
+   "side": 1,
+   "qty": 68,
+   "entry": 1468.9,
+   "stop": 1462.1,
+   "target": 1475.65,
+   "entry_time": "09:35",
+   "note": "ORB15 up",
+   "date": "2026-12-04",
+   "exit": 1462.1,
+   "exit_time": "09:55",
+   "reason": "stop",
+   "gross": -502.26,
+   "charges": 82.27,
+   "net": -584.53,
+   "r": -1.264,
+   "mode": "live"
   }
  ],
- "today_net": 353.0,
+ "today_net": -231.0,
  "log": [
-  "09:30  OPEN  ASIANPAINT  BUY     12 @ 2612.90  stop 2573.70  target 2616.80  [trap90: tiny target, wide stop]",
-  "09:30  SKIP  BSE         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BAJAJFINSV  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BHARTIARTL  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  OPEN  HCLTECH     BUY     23 @ 1414.80  stop 1393.90  target 1456.60  [gap_go: gap +1.1% and go]",
   "09:30  SKIP  HCLTECH     trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  HDFCLIFE    trap90    tiny target, wide stop: max 3 trades a day",
@@ -238,12 +242,38 @@
   "09:50  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
   "09:50  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day",
   "09:50  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
-  "09:50  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day"
+  "09:50  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  CLOSE CIPLA       stop       @ 1462.10  net Rs -585 [orb15] (charges 82)",
+  "09:55  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
+  "09:55  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day"
  ],
- "all_trades": 404,
+ "all_trades": 405,
  "all_wins": 220,
- "all_net": -11794.0,
+ "all_net": -12378.0,
  "recent": [
+  {
+   "date": "2026-12-04",
+   "symbol": "CIPLA",
+   "strategy": "orb15",
+   "side": "1",
+   "qty": "68",
+   "entry_time": "09:35",
+   "entry": "1468.9",
+   "stop": "1462.1",
+   "target": "1475.65",
+   "exit_time": "09:55",
+   "exit": "1462.1",
+   "reason": "stop",
+   "gross": "-502.26",
+   "charges": "82.27",
+   "net": "-584.53",
+   "r": "-1.264",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-04",
    "symbol": "TCS",
@@ -747,27 +777,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-02",
-   "symbol": "M&M",
-   "strategy": "gap_fade",
-   "side": "1",
-   "qty": "14",
-   "entry_time": "09:30",
-   "entry": "3384.7",
-   "stop": "3350.6",
-   "target": "3422.0",
-   "exit_time": "15:15",
-   "exit": "3416.1",
-   "reason": "square-off",
-   "gross": "420.56",
-   "charges": "50.53",
-   "net": "370.03",
-   "r": "0.775",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -790,17 +799,17 @@
   "2026-12-01": -3278.0,
   "2026-12-02": 2349.0,
   "2026-12-03": -1341.0,
-  "2026-12-04": 353.0
+  "2026-12-04": -232.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 1,
-   "today_net": -422,
-   "open": 2,
-   "all_trades": 58,
+   "today_trades": 2,
+   "today_net": -1006,
+   "open": 1,
+   "all_trades": 59,
    "all_wins": 32,
-   "all_net": -1720
+   "all_net": -2304
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
@@ -882,10 +891,10 @@
   "accounts": {
    "orb15": {
     "days": 20,
-    "trades": 58,
-    "net": -1720,
-    "per_trade": -30,
-    "t": -0.64,
+    "trades": 59,
+    "net": -2304,
+    "per_trade": -39,
+    "t": -0.8,
     "drawdown": -3580,
     "passed": 1,
     "of": 7,
@@ -901,25 +910,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "58 of 150 trades"
+      "now": "59 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -30 a trade"
+      "now": "Rs -39 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.64"
+      "now": "t = -0.80"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1336 then Rs -384"
+      "now": "Rs -1336 then Rs -969"
      },
      {
       "id": "drawdown",
