@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04 12:11 IST",
- "updated_ts": 1796366479,
- "in_session": true,
+ "updated": "2026-12-04 12:15 IST",
+ "updated_ts": 1796366746,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -139,17 +139,6 @@
    "target": 1458.0,
    "entry_time": "10:20",
    "note": "ORB60 up"
-  },
-  "vwap|GRASIM": {
-   "strategy": "vwap",
-   "symbol": "GRASIM",
-   "side": -1,
-   "qty": 32,
-   "entry": 3038.8,
-   "stop": 3049.0,
-   "target": 3018.4,
-   "entry_time": "10:30",
-   "note": "VWAP loss"
   },
   "vwap|HINDUNILVR": {
    "strategy": "vwap",
@@ -337,15 +326,30 @@
    "net": -568.13,
    "r": -1.141,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "GRASIM",
+   "side": -1,
+   "qty": 32,
+   "entry": 3038.8,
+   "stop": 3049.0,
+   "target": 3018.4,
+   "entry_time": "10:30",
+   "note": "VWAP loss",
+   "date": "2026-12-04",
+   "exit": 3018.4,
+   "exit_time": "12:15",
+   "reason": "target",
+   "gross": 614.03,
+   "charges": 81.43,
+   "net": 532.6,
+   "r": 1.632,
+   "mode": "live"
   }
  ],
- "today_net": -52.0,
+ "today_net": 480.0,
  "log": [
-  "10:35  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
-  "10:35  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day",
-  "10:35  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day",
   "10:40  SKIP  ADANIENT    vwap      VWAP reclaim: max 3 trades a day",
   "10:45  CLOSE ADANIENT    target     @ 2636.95  net Rs +1 [trap90] (charges 34)",
   "10:45  CLOSE ADANIENT    stop       @ 2639.40  net Rs -542 [learner] (charges 36)",
@@ -400,12 +404,38 @@
   "12:10  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
   "12:10  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
   "12:10  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
-  "12:10  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day"
+  "12:10  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
+  "12:15  CLOSE GRASIM      target     @ 3018.40  net Rs +533 [vwap] (charges 81)",
+  "12:15  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
+  "12:15  SKIP  INFY        learner   via orb30_2r (expects +0.10R): max 3 trades a day",
+  "12:15  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day",
+  "12:15  SKIP  INFY        orb60     ORB60 down: max 3 trades a day"
  ],
- "all_trades": 410,
- "all_wins": 223,
- "all_net": -12199.0,
+ "all_trades": 411,
+ "all_wins": 224,
+ "all_net": -11667.0,
  "recent": [
+  {
+   "date": "2026-12-04",
+   "symbol": "GRASIM",
+   "strategy": "vwap",
+   "side": "-1",
+   "qty": "32",
+   "entry_time": "10:30",
+   "entry": "3038.8",
+   "stop": "3049.0",
+   "target": "3018.4",
+   "exit_time": "12:15",
+   "exit": "3018.4",
+   "reason": "target",
+   "gross": "614.03",
+   "charges": "81.43",
+   "net": "532.6",
+   "r": "1.632",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-04",
    "symbol": "HDFCLIFE",
@@ -909,27 +939,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-03",
-   "symbol": "BAJFINANCE",
-   "strategy": "trap90",
-   "side": "1",
-   "qty": "30",
-   "entry_time": "09:30",
-   "entry": "1090.4",
-   "stop": "1074.0",
-   "target": "1092.05",
-   "exit_time": "09:35",
-   "exit": "1092.05",
-   "reason": "target",
-   "gross": "36.41",
-   "charges": "34.72",
-   "net": "1.69",
-   "r": "0.003",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -952,7 +961,7 @@
   "2026-12-01": -3278.0,
   "2026-12-02": 2349.0,
   "2026-12-03": -1341.0,
-  "2026-12-04": -53.0
+  "2026-12-04": 480.0
  },
  "by_strategy": {
   "orb15": {
@@ -1002,12 +1011,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 57,
-   "all_wins": 24,
-   "all_net": -3527
+   "today_trades": 1,
+   "today_net": 533,
+   "open": 2,
+   "all_trades": 58,
+   "all_wins": 25,
+   "all_net": -2994
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1318,11 +1327,11 @@
     ]
    },
    "vwap": {
-    "days": 19,
-    "trades": 57,
-    "net": -3527,
-    "per_trade": -62,
-    "t": -0.76,
+    "days": 20,
+    "trades": 58,
+    "net": -2994,
+    "per_trade": -52,
+    "t": -0.6,
     "drawdown": -5077,
     "passed": 1,
     "of": 7,
@@ -1332,31 +1341,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "19 of 60 days"
+      "now": "20 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "57 of 150 trades"
+      "now": "58 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -62 a trade"
+      "now": "Rs -52 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.76"
+      "now": "t = -0.60"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -2674 then Rs -853"
+      "now": "Rs -3252 then Rs +258"
      },
      {
       "id": "drawdown",

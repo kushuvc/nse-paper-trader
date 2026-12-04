@@ -208,3 +208,17 @@ NSE's own daily file: latest saved is 2026-12-03
 12:10  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day
 12:10  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day
 12:10  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day
+12:15  CLOSE GRASIM      target     @ 3018.40  net Rs +533 [vwap] (charges 81)
+12:15  SKIP  INFY        orb15     ORB15 down: max 3 trades a day
+12:15  SKIP  INFY        learner   via orb30_2r (expects +0.10R): max 3 trades a day
+12:15  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day
+12:15  SKIP  INFY        orb60     ORB60 down: max 3 trades a day
+2026-12-04: 9 closed (5 won), 13 still open, net Rs +480 after charges
+  orb15     3 trades, net Rs -633
+  orb30_2r  1 trades, net Rs +915
+  orb60     1 trades, net Rs -568
+  gap_go    1 trades, net Rs +775
+  gap_fade  0 trades, net Rs +0
+  vwap      1 trades, net Rs +533
+  trap90    1 trades, net Rs +1
+  learner   1 trades, net Rs -542
