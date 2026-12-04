@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 10:31 IST",
- "updated_ts": 1796360462,
+ "updated": "2026-12-04 10:41 IST",
+ "updated_ts": 1796361064,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -314,14 +314,6 @@
  ],
  "today_net": 1057.0,
  "log": [
-  "10:05  SKIP  BEL         orb15     ORB15 down: max 3 trades a day",
-  "10:05  SKIP  BEL         learner   via orb30_2r (expects +0.08R): max 3 trades a day",
-  "10:05  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day",
-  "10:05  SKIP  BHARTIARTL  learner   via orb30_2r (expects +0.08R): max 3 trades a day",
-  "10:05  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  SKIP  EICHERMOT   learner   via orb30_2r (expects +0.08R): max 3 trades a day",
-  "10:05  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day",
   "10:05  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day",
   "10:05  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day",
   "10:05  SKIP  HINDALCO    learner   via orb30_2r (expects +0.08R): max 3 trades a day",
@@ -373,7 +365,15 @@
   "10:30  OPEN  HINDUNILVR  BUY     29 @ 2194.70  stop 2177.80  target 2228.50  [vwap: VWAP reclaim]",
   "10:30  OPEN  ITC         BUY    303 @ 300.15  stop 298.50  target 303.35  [vwap: VWAP reclaim]",
   "10:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
-  "10:30  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day"
+  "10:30  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day",
+  "10:35  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day",
+  "10:35  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day",
+  "10:35  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day",
+  "10:35  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day",
+  "10:35  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
+  "10:35  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day",
+  "10:35  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day",
+  "10:40  SKIP  ADANIENT    vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 407,
  "all_wins": 222,

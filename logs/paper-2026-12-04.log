@@ -146,3 +146,11 @@ NSE's own daily file: latest saved is 2026-12-03
 10:30  OPEN  ITC         BUY    303 @ 300.15  stop 298.50  target 303.35  [vwap: VWAP reclaim]
 10:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day
 10:30  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day
+10:35  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day
+10:35  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day
+10:35  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day
+10:35  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day
+10:35  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day
+10:35  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day
+10:35  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day
+10:40  SKIP  ADANIENT    vwap      VWAP reclaim: max 3 trades a day
