@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 10:10 IST",
- "updated_ts": 1796359259,
+ "updated": "2026-12-04 10:21 IST",
+ "updated_ts": 1796359860,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -90,17 +90,6 @@
    "entry_time": "09:50",
    "note": "ORB30 down"
   },
-  "orb30_2r|AXISBANK": {
-   "strategy": "orb30_2r",
-   "symbol": "AXISBANK",
-   "side": 1,
-   "qty": 34,
-   "entry": 1414.6,
-   "stop": 1400.05,
-   "target": 1443.6,
-   "entry_time": "09:50",
-   "note": "ORB30 up"
-  },
   "orb30_2r|DRREDDY": {
    "strategy": "orb30_2r",
    "symbol": "DRREDDY",
@@ -153,6 +142,39 @@
    "via": "orb30_2r",
    "setup": "short, before 10:30, with market, no gap, wide stop, after usual delivery, after a mixed market",
    "score": 0.078
+  },
+  "orb60|AXISBANK": {
+   "strategy": "orb60",
+   "symbol": "AXISBANK",
+   "side": 1,
+   "qty": 18,
+   "entry": 1448.4,
+   "stop": 1421.75,
+   "target": 1475.05,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
+  },
+  "orb60|HCLTECH": {
+   "strategy": "orb60",
+   "symbol": "HCLTECH",
+   "side": 1,
+   "qty": 21,
+   "entry": 1434.9,
+   "stop": 1411.75,
+   "target": 1458.0,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
+  },
+  "orb60|HDFCLIFE": {
+   "strategy": "orb60",
+   "symbol": "HDFCLIFE",
+   "side": 1,
+   "qty": 83,
+   "entry": 582.0,
+   "stop": 576.0,
+   "target": 588.0,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
   }
  },
  "closed": [
@@ -235,20 +257,30 @@
    "net": 373.3,
    "r": 0.754,
    "mode": "live"
+  },
+  {
+   "strategy": "orb30_2r",
+   "symbol": "AXISBANK",
+   "side": 1,
+   "qty": 34,
+   "entry": 1414.6,
+   "stop": 1400.05,
+   "target": 1443.6,
+   "entry_time": "09:50",
+   "note": "ORB30 up",
+   "date": "2026-12-04",
+   "exit": 1443.6,
+   "exit_time": "10:20",
+   "reason": "target",
+   "gross": 966.56,
+   "charges": 51.63,
+   "net": 914.93,
+   "r": 1.849,
+   "mode": "live"
   }
  ],
- "today_net": 142.0,
+ "today_net": 1057.0,
  "log": [
-  "10:00  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  OPEN  ADANIENT    SHORT   13 @ 2601.50  stop 2639.40  target 2525.70  [learner via orb30_2r, expects +0.09R: short, before 10:30, with market, against gap, wide stop, after low delivery, after a mixed market]",
-  "10:05  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  CLOSE ADANIPORTS  target     @ 1907.45  net Rs +373 [orb15] (charges 81)",
-  "10:05  SKIP  APOLLOHOSP  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day",
-  "10:05  OPEN  ASIANPAINT  SHORT   14 @ 2586.20  stop 2620.20  target 2518.20  [learner via orb30_2r, expects +0.14R: short, before 10:30, with market, against gap, wide stop, after usual delivery, after a mixed market]",
-  "10:05  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  SKIP  BSE         orb15     ORB15 down: max 3 trades a day",
   "10:05  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
   "10:05  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day",
   "10:05  OPEN  BAJFINANCE  SHORT   17 @ 1059.70  stop 1089.00  target 1001.10  [learner via orb30_2r, expects +0.08R: short, before 10:30, with market, no gap, wide stop, after usual delivery, after a mixed market]",
@@ -298,12 +330,43 @@
   "10:10  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day",
   "10:10  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day",
   "10:10  SKIP  SBIN        orb15     ORB15 up: max 3 trades a day",
-  "10:10  SKIP  SBIN        orb30_2r  ORB30 up: max 3 trades a day"
+  "10:10  SKIP  SBIN        orb30_2r  ORB30 up: max 3 trades a day",
+  "10:15  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day",
+  "10:15  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day",
+  "10:20  CLOSE AXISBANK    target     @ 1443.60  net Rs +915 [orb30_2r] (charges 52)",
+  "10:20  OPEN  AXISBANK    BUY     18 @ 1448.40  stop 1421.75  target 1475.05  [orb60: ORB60 up]",
+  "10:20  SKIP  HCLTECH     orb30_2r  ORB30 up: max 3 trades a day",
+  "10:20  OPEN  HCLTECH     BUY     21 @ 1434.90  stop 1411.75  target 1458.00  [orb60: ORB60 up]",
+  "10:20  OPEN  HDFCLIFE    BUY     83 @ 582.00  stop 576.00  target 588.00  [orb60: ORB60 up]",
+  "10:20  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day",
+  "10:20  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day",
+  "10:20  SKIP  SBIN        orb60     ORB60 up: max 3 trades a day"
  ],
- "all_trades": 406,
- "all_wins": 221,
- "all_net": -12005.0,
+ "all_trades": 407,
+ "all_wins": 222,
+ "all_net": -11090.0,
  "recent": [
+  {
+   "date": "2026-12-04",
+   "symbol": "AXISBANK",
+   "strategy": "orb30_2r",
+   "side": "1",
+   "qty": "34",
+   "entry_time": "09:50",
+   "entry": "1414.6",
+   "stop": "1400.05",
+   "target": "1443.6",
+   "exit_time": "10:20",
+   "exit": "1443.6",
+   "reason": "target",
+   "gross": "966.56",
+   "charges": "51.63",
+   "net": "914.93",
+   "r": "1.849",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-04",
    "symbol": "ADANIPORTS",
@@ -807,27 +870,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-02",
-   "symbol": "MARUTI",
-   "strategy": "orb60",
-   "side": "1",
-   "qty": "4",
-   "entry_time": "10:20",
-   "entry": "13603.0",
-   "stop": "13485.5",
-   "target": "13720.5",
-   "exit_time": "15:15",
-   "exit": "13561.0",
-   "reason": "square-off",
-   "gross": "-189.73",
-   "charges": "57.59",
-   "net": "-247.32",
-   "r": "-0.526",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -850,7 +892,7 @@
   "2026-12-01": -3278.0,
   "2026-12-02": 2349.0,
   "2026-12-03": -1341.0,
-  "2026-12-04": 141.0
+  "2026-12-04": 1056.0
  },
  "by_strategy": {
   "orb15": {
@@ -864,18 +906,18 @@
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 57,
-   "all_wins": 26,
-   "all_net": -4314
+   "today_trades": 1,
+   "today_net": 915,
+   "open": 2,
+   "all_trades": 58,
+   "all_wins": 27,
+   "all_net": -3399
   },
   "orb60": {
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 57,
    "all_wins": 30,
    "all_net": -4565
@@ -996,11 +1038,11 @@
     ]
    },
    "orb30_2r": {
-    "days": 19,
-    "trades": 57,
-    "net": -4314,
-    "per_trade": -76,
-    "t": -1.53,
+    "days": 20,
+    "trades": 58,
+    "net": -3399,
+    "per_trade": -59,
+    "t": -1.16,
     "drawdown": -5911,
     "passed": 1,
     "of": 7,
@@ -1010,31 +1052,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "19 of 60 days"
+      "now": "20 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "57 of 150 trades"
+      "now": "58 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -76 a trade"
+      "now": "Rs -59 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.53"
+      "now": "t = -1.16"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3339 then Rs -975"
+      "now": "Rs -3221 then Rs -178"
      },
      {
       "id": "drawdown",
