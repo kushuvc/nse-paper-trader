@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 11:51 IST",
- "updated_ts": 1796365276,
+ "updated": "2026-12-04 12:01 IST",
+ "updated_ts": 1796365877,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -341,10 +341,6 @@
  ],
  "today_net": -52.0,
  "log": [
-  "10:20  SKIP  SBIN        orb60     ORB60 up: max 3 trades a day",
-  "10:25  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day",
-  "10:30  OPEN  GRASIM      SHORT   32 @ 3038.80  stop 3049.00  target 3018.40  [vwap: VWAP loss]",
-  "10:30  OPEN  HINDUNILVR  BUY     29 @ 2194.70  stop 2177.80  target 2228.50  [vwap: VWAP reclaim]",
   "10:30  OPEN  ITC         BUY    303 @ 300.15  stop 298.50  target 303.35  [vwap: VWAP reclaim]",
   "10:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
   "10:30  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day",
@@ -400,7 +396,11 @@
   "11:50  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
   "11:50  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
   "11:50  CLOSE HDFCLIFE    stop       @ 576.00  net Rs -568 [orb60] (charges 51)",
-  "11:50  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day"
+  "11:50  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day",
+  "11:55  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
+  "12:00  SKIP  BEL         orb60     ORB60 down: max 3 trades a day",
+  "12:00  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
+  "12:00  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 410,
  "all_wins": 223,
