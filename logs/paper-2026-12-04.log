@@ -140,3 +140,9 @@ NSE's own daily file: latest saved is 2026-12-03
 10:20  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day
 10:20  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day
 10:20  SKIP  SBIN        orb60     ORB60 up: max 3 trades a day
+10:25  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day
+10:30  OPEN  GRASIM      SHORT   32 @ 3038.80  stop 3049.00  target 3018.40  [vwap: VWAP loss]
+10:30  OPEN  HINDUNILVR  BUY     29 @ 2194.70  stop 2177.80  target 2228.50  [vwap: VWAP reclaim]
+10:30  OPEN  ITC         BUY    303 @ 300.15  stop 298.50  target 303.35  [vwap: VWAP reclaim]
+10:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day
+10:30  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day
