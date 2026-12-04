@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 12:16 IST",
- "updated_ts": 1796366765,
+ "updated": "2026-12-04 12:26 IST",
+ "updated_ts": 1796367367,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -350,7 +350,6 @@
  ],
  "today_net": 480.0,
  "log": [
-  "10:40  SKIP  ADANIENT    vwap      VWAP reclaim: max 3 trades a day",
   "10:45  CLOSE ADANIENT    target     @ 2636.95  net Rs +1 [trap90] (charges 34)",
   "10:45  CLOSE ADANIENT    stop       @ 2639.40  net Rs -542 [learner] (charges 36)",
   "10:45  SKIP  RELIANCE    orb15     ORB15 up: max 3 trades a day",
@@ -409,7 +408,8 @@
   "12:15  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
   "12:15  SKIP  INFY        learner   via orb30_2r (expects +0.10R): max 3 trades a day",
   "12:15  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day",
-  "12:15  SKIP  INFY        orb60     ORB60 down: max 3 trades a day"
+  "12:15  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
+  "12:20  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 411,
  "all_wins": 224,
