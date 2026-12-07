@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 11:41 IST",
- "updated_ts": 1796623881,
+ "updated": "2026-12-07 11:51 IST",
+ "updated_ts": 1796624483,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -277,13 +277,6 @@
  ],
  "today_net": -331.0,
  "log": [
-  "10:35  OPEN  ONGC        BUY    448 @ 222.96  stop 222.55  target 223.80  [vwap: VWAP reclaim]",
-  "10:35  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day",
-  "10:35  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day",
-  "10:35  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day",
-  "10:40  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day",
-  "10:45  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
-  "10:45  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
   "10:45  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day",
   "10:45  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day",
   "10:45  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
@@ -336,7 +329,14 @@
   "11:40  CLOSE BSE         target     @ 4047.40  net Rs +401 [orb15] (charges 65)",
   "11:40  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day",
   "11:40  SKIP  JIOFIN      orb30_2r  ORB30 up: max 3 trades a day",
-  "11:40  SKIP  JIOFIN      orb60     ORB60 up: max 3 trades a day"
+  "11:40  SKIP  JIOFIN      orb60     ORB60 up: max 3 trades a day",
+  "11:45  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day",
+  "11:50  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day",
+  "11:50  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
+  "11:50  SKIP  LT          orb60     ORB60 down: max 3 trades a day",
+  "11:50  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
+  "11:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
+  "11:50  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 432,
  "all_wins": 234,
