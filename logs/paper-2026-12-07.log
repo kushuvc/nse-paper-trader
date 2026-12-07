@@ -115,3 +115,10 @@ NSE's own daily file: latest saved is 2026-12-04
 10:30  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day
 10:30  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day
 10:30  OPEN  M&M         BUY     22 @ 3374.00  stop 3352.00  target 3418.00  [vwap: VWAP reclaim]
+10:35  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day
+10:35  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day
+10:35  OPEN  ONGC        BUY    448 @ 222.96  stop 222.55  target 223.80  [vwap: VWAP reclaim]
+10:35  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day
+10:35  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day
+10:35  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day
+10:40  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day

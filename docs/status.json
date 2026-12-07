@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 10:31 IST",
- "updated_ts": 1796619669,
+ "updated": "2026-12-07 10:41 IST",
+ "updated_ts": 1796620271,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -144,6 +144,17 @@
    "target": 3418.0,
    "entry_time": "10:30",
    "note": "VWAP reclaim"
+  },
+  "vwap|ONGC": {
+   "strategy": "vwap",
+   "symbol": "ONGC",
+   "side": 1,
+   "qty": 448,
+   "entry": 222.96,
+   "stop": 222.55,
+   "target": 223.8,
+   "entry_time": "10:35",
+   "note": "VWAP reclaim"
   }
  },
  "closed": [
@@ -230,13 +241,6 @@
  ],
  "today_net": -13.0,
  "log": [
-  "09:45  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
-  "09:45  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day",
-  "09:50  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day",
-  "09:50  CLOSE GRASIM      target     @ 3067.50  net Rs +400 [orb15] (charges 68)",
-  "09:50  OPEN  GRASIM      BUY      8 @ 3065.80  stop 3008.00  target 3181.40  [orb30_2r: ORB30 up]",
-  "09:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
-  "09:50  OPEN  MARUTI      BUY      3 @ 13648.00  stop 13500.00  target 13944.00  [orb30_2r: ORB30 up]",
   "09:50  OPEN  TECHM       BUY     15 @ 952.85  stop 921.50  target 1015.55  [orb30_2r: ORB30 up]",
   "09:55  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
   "09:55  SKIP  DRREDDY     orb15     ORB15 up: max 3 trades a day",
@@ -289,7 +293,14 @@
   "10:25  OPEN  TATASTEEL   BUY    617 @ 161.90  stop 161.50  target 162.70  [vwap: VWAP reclaim]",
   "10:30  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day",
   "10:30  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day",
-  "10:30  OPEN  M&M         BUY     22 @ 3374.00  stop 3352.00  target 3418.00  [vwap: VWAP reclaim]"
+  "10:30  OPEN  M&M         BUY     22 @ 3374.00  stop 3352.00  target 3418.00  [vwap: VWAP reclaim]",
+  "10:35  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:35  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
+  "10:35  OPEN  ONGC        BUY    448 @ 222.96  stop 222.55  target 223.80  [vwap: VWAP reclaim]",
+  "10:35  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day",
+  "10:35  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day",
+  "10:35  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day",
+  "10:40  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 428,
  "all_wins": 232,
@@ -894,7 +905,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 2,
+   "open": 3,
    "all_trades": 60,
    "all_wins": 27,
    "all_net": -1825
