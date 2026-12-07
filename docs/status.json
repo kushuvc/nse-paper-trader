@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 14:06 IST",
- "updated_ts": 1796632578,
+ "updated": "2026-12-07 14:16 IST",
+ "updated_ts": 1796633179,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -313,9 +313,6 @@
  ],
  "today_net": -1041.0,
  "log": [
-  "11:30  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day",
-  "11:40  CLOSE BSE         target     @ 4047.40  net Rs +401 [orb15] (charges 65)",
-  "11:40  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day",
   "11:40  SKIP  JIOFIN      orb30_2r  ORB30 up: max 3 trades a day",
   "11:40  SKIP  JIOFIN      orb60     ORB60 up: max 3 trades a day",
   "11:45  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day",
@@ -372,7 +369,10 @@
   "13:35  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
   "13:55  SKIP  CIPLA       vwap      VWAP reclaim: max 3 trades a day",
   "14:00  SKIP  KOTAKBANK   vwap      VWAP loss: max 3 trades a day",
-  "14:05  SKIP  LT          vwap      VWAP reclaim: max 3 trades a day"
+  "14:05  SKIP  LT          vwap      VWAP reclaim: max 3 trades a day",
+  "14:10  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
+  "14:10  SKIP  HINDALCO    vwap      VWAP reclaim: max 3 trades a day",
+  "14:10  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 436,
  "all_wins": 235,
