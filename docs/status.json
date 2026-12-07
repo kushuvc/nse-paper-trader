@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 13:26 IST",
- "updated_ts": 1796630171,
+ "updated": "2026-12-07 13:36 IST",
+ "updated_ts": 1796630773,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -313,9 +313,6 @@
  ],
  "today_net": -1041.0,
  "log": [
-  "11:15  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
-  "11:20  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
-  "11:20  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day",
   "11:25  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
   "11:25  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  BSE         orb60     ORB60 down: max 3 trades a day",
@@ -372,7 +369,10 @@
   "13:15  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
   "13:15  SKIP  LT          vwap      VWAP reclaim: max 3 trades a day",
   "13:20  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day",
-  "13:25  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day"
+  "13:25  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
+  "13:30  SKIP  BEL         orb60     ORB60 down: max 3 trades a day",
+  "13:35  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
+  "13:35  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 436,
  "all_wins": 235,
