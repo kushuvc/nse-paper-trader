@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 11:21 IST",
- "updated_ts": 1796622678,
+ "updated": "2026-12-07 11:31 IST",
+ "updated_ts": 1796623280,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -268,10 +268,6 @@
  ],
  "today_net": -733.0,
  "log": [
-  "10:25  SKIP  HINDALCO    orb30_2r  ORB30 up: max 3 trades a day",
-  "10:25  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day",
-  "10:25  OPEN  TATASTEEL   BUY    617 @ 161.90  stop 161.50  target 162.70  [vwap: VWAP reclaim]",
-  "10:30  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day",
   "10:30  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day",
   "10:30  OPEN  M&M         BUY     22 @ 3374.00  stop 3352.00  target 3418.00  [vwap: VWAP reclaim]",
   "10:35  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day",
@@ -327,7 +323,11 @@
   "11:15  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day",
   "11:15  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
   "11:20  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
-  "11:20  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day"
+  "11:20  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day",
+  "11:25  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
+  "11:25  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  BSE         orb60     ORB60 down: max 3 trades a day",
+  "11:30  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 431,
  "all_wins": 233,
