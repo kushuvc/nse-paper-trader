@@ -34,3 +34,21 @@ NSE's own daily file: latest saved is 2026-12-04
 09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day
+09:35  CLOSE AXISBANK    target     @ 1442.35  net Rs +1 [trap90] (charges 35)
+09:35  OPEN  AXISBANK    BUY     69 @ 1444.70  stop 1440.45  target 1448.95  [orb15: ORB15 up]
+09:35  OPEN  BSE         SHORT   15 @ 4080.10  stop 4112.80  target 4047.40  [orb15: ORB15 down]
+09:35  CLOSE BAJAJ-AUTO  target     @ 10145.20  net Rs +1 [trap90] (charges 32)
+09:35  OPEN  GRASIM      BUY     21 @ 3044.00  stop 3020.50  target 3067.50  [orb15: ORB15 up]
+09:35  SKIP  JSWSTEEL    orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  BAJAJ-AUTO  orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  BAJFINANCE  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  LT          orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day
