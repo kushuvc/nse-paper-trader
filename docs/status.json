@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 14:36 IST",
- "updated_ts": 1796634383,
+ "updated": "2026-12-07 14:46 IST",
+ "updated_ts": 1796634984,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -313,9 +313,6 @@
  ],
  "today_net": -1041.0,
  "log": [
-  "11:50  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
-  "11:50  SKIP  LT          orb60     ORB60 down: max 3 trades a day",
-  "11:50  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
   "11:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
   "11:50  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
   "12:00  CLOSE BAJAJFINSV  stop       @ 1746.40  net Rs -525 [trap90] (charges 34)",
@@ -372,7 +369,10 @@
   "14:25  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day",
   "14:25  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day",
   "14:25  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day",
-  "14:30  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day"
+  "14:30  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day",
+  "14:40  SKIP  GRASIM      vwap      VWAP reclaim: after 14:30",
+  "14:45  SKIP  HDFCLIFE    vwap      VWAP reclaim: after 14:30",
+  "14:45  SKIP  JIOFIN      vwap      VWAP reclaim: after 14:30"
  ],
  "all_trades": 436,
  "all_wins": 235,
