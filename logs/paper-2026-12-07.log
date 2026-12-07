@@ -122,3 +122,12 @@ NSE's own daily file: latest saved is 2026-12-04
 10:35  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day
 10:35  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day
 10:40  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day
+10:45  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day
+10:45  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day
+10:50  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  MARUTI      vwap      VWAP reclaim: max 3 trades a day

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 10:41 IST",
- "updated_ts": 1796620271,
+ "updated": "2026-12-07 10:51 IST",
+ "updated_ts": 1796620873,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -241,15 +241,6 @@
  ],
  "today_net": -13.0,
  "log": [
-  "09:50  OPEN  TECHM       BUY     15 @ 952.85  stop 921.50  target 1015.55  [orb30_2r: ORB30 up]",
-  "09:55  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
-  "09:55  SKIP  DRREDDY     orb15     ORB15 up: max 3 trades a day",
-  "09:55  SKIP  DRREDDY     orb30_2r  ORB30 up: max 3 trades a day",
-  "09:55  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day",
-  "09:55  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day",
-  "09:55  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day",
-  "09:55  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day",
-  "09:55  SKIP  JSWSTEEL    orb30_2r  ORB30 up: max 3 trades a day",
   "09:55  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day",
   "09:55  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day",
   "09:55  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day",
@@ -300,7 +291,16 @@
   "10:35  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day",
   "10:35  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day",
   "10:35  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day",
-  "10:40  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day"
+  "10:40  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day",
+  "10:45  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
+  "10:45  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:45  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day",
+  "10:45  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day",
+  "10:45  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:45  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
+  "10:50  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day",
+  "10:50  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day",
+  "10:50  SKIP  MARUTI      vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 428,
  "all_wins": 232,
