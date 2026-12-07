@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 12:46 IST",
- "updated_ts": 1796627766,
+ "updated": "2026-12-07 12:56 IST",
+ "updated_ts": 1796628367,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -313,9 +313,6 @@
  ],
  "today_net": -1041.0,
  "log": [
-  "11:10  CLOSE M&M         stop       @ 3375.60  net Rs -604 [orb60] (charges 79)",
-  "11:10  SKIP  MARUTI      vwap      VWAP reclaim: max 3 trades a day",
-  "11:10  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
   "11:10  SKIP  TATASTEEL   orb15     ORB15 up: max 3 trades a day",
   "11:10  SKIP  TATASTEEL   orb30_2r  ORB30 up: max 3 trades a day",
@@ -372,7 +369,10 @@
   "12:35  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day",
   "12:40  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
   "12:45  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
-  "12:45  SKIP  ULTRACEMCO  vwap      VWAP reclaim: max 3 trades a day"
+  "12:45  SKIP  ULTRACEMCO  vwap      VWAP reclaim: max 3 trades a day",
+  "12:50  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
+  "12:50  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
+  "12:50  SKIP  INFY        orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 436,
  "all_wins": 235,
