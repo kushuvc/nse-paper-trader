@@ -192,3 +192,15 @@ NSE's own daily file: latest saved is 2026-12-04
 12:10  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day
 12:10  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day
 12:10  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day
+12:15  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day
+12:15  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day
+12:15  CLOSE M&M         stop       @ 3352.00  net Rs -587 [vwap] (charges 73)
+2026-12-07: 10 closed (5 won), 7 still open, net Rs -1443 after charges
+  orb15     3 trades, net Rs +386
+  orb30_2r  0 trades, net Rs +0
+  orb60     1 trades, net Rs -604
+  gap_go    0 trades, net Rs +0
+  gap_fade  0 trades, net Rs +0
+  vwap      3 trades, net Rs -702
+  trap90    3 trades, net Rs -523
+  learner   0 trades, net Rs +0
