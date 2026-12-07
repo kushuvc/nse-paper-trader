@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 15:20 IST",
- "updated_ts": 1796637040,
+ "updated": "2026-12-07 19:37 IST",
+ "updated_ts": 1796652447,
  "in_session": false,
  "strategies": [
   "orb15",
@@ -1543,26 +1543,26 @@
   }
  },
  "nse": {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "first": "2026-07-08",
-  "days": 104,
+  "days": 105,
   "market": {
-   "stocks": 2787.0,
-   "advances": 1190.0,
-   "declines": 1559.0,
-   "unchanged": 38.0,
-   "adv_pct": 43.3,
-   "median_move_pct": -0.2,
-   "turnover_cr": 114064.0,
-   "deliv_pct": 39.9,
-   "nifty": 25698.9,
-   "nifty_chg_pct": 0.2,
-   "nifty_pe": 20.93,
-   "vix": 15.06,
-   "vix_chg_pct": -1.65,
-   "date": "2026-12-04"
+   "stocks": 2803.0,
+   "advances": 1423.0,
+   "declines": 1344.0,
+   "unchanged": 36.0,
+   "adv_pct": 51.4,
+   "median_move_pct": 0.02,
+   "turnover_cr": 105253.0,
+   "deliv_pct": 41.7,
+   "nifty": 25921.2,
+   "nifty_chg_pct": 0.87,
+   "nifty_pe": 21.11,
+   "vix": 14.96,
+   "vix_chg_pct": -0.66,
+   "date": "2026-12-07"
   },
-  "text": "1190 of 2787 shares rose (43.3%), Nifty 50 25,699 (+0.20%), 39.9% of the money traded was taken for delivery, India VIX 15.06."
+  "text": "1423 of 2803 shares rose (51.4%), Nifty 50 25,921 (+0.87%), 41.7% of the money traded was taken for delivery, India VIX 14.96."
  },
  "learning": {
   "asof": "2026-12-04",
