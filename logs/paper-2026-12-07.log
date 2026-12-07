@@ -145,3 +145,18 @@ NSE's own daily file: latest saved is 2026-12-04
 11:00  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day
 11:00  SKIP  ONGC        orb30_2r  ORB30 up: max 3 trades a day
 11:00  SKIP  ONGC        orb60     ORB60 up: max 3 trades a day
+11:05  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day
+11:05  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day
+11:05  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day
+11:05  SKIP  BAJAJ-AUTO  orb60     ORB60 up: max 3 trades a day
+11:05  SKIP  JSWSTEEL    orb60     ORB60 up: max 3 trades a day
+11:05  CLOSE ONGC        target     @ 223.80  net Rs +254 [vwap] (charges 83)
+11:10  SKIP  HCLTECH     orb60     ORB60 up: max 3 trades a day
+11:10  SKIP  LT          vwap      VWAP reclaim: max 3 trades a day
+11:10  CLOSE M&M         stop       @ 3375.60  net Rs -604 [orb60] (charges 79)
+11:10  SKIP  MARUTI      vwap      VWAP reclaim: max 3 trades a day
+11:10  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day
+11:10  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day
+11:10  SKIP  TATASTEEL   orb15     ORB15 up: max 3 trades a day
+11:10  SKIP  TATASTEEL   orb30_2r  ORB30 up: max 3 trades a day
+11:10  SKIP  TATASTEEL   orb60     ORB60 up: max 3 trades a day
