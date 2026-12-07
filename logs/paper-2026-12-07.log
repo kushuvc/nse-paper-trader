@@ -52,3 +52,14 @@ NSE's own daily file: latest saved is 2026-12-04
 09:40  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day
+09:45  CLOSE AXISBANK    stop       @ 1440.45  net Rs -415 [orb15] (charges 82)
+09:45  SKIP  INFY        orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  M&M         orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day
+09:50  CLOSE GRASIM      target     @ 3067.50  net Rs +400 [orb15] (charges 68)
+09:50  OPEN  GRASIM      BUY      8 @ 3065.80  stop 3008.00  target 3181.40  [orb30_2r: ORB30 up]
+09:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  MARUTI      BUY      3 @ 13648.00  stop 13500.00  target 13944.00  [orb30_2r: ORB30 up]
+09:50  OPEN  TECHM       BUY     15 @ 952.85  stop 921.50  target 1015.55  [orb30_2r: ORB30 up]

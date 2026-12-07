@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 09:41 IST",
- "updated_ts": 1796616662,
+ "updated": "2026-12-07 09:51 IST",
+ "updated_ts": 1796617263,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -46,17 +46,6 @@
    "entry_time": "09:30",
    "note": "gap +1.4% and go"
   },
-  "orb15|AXISBANK": {
-   "strategy": "orb15",
-   "symbol": "AXISBANK",
-   "side": 1,
-   "qty": 69,
-   "entry": 1444.7,
-   "stop": 1440.45,
-   "target": 1448.95,
-   "entry_time": "09:35",
-   "note": "ORB15 up"
-  },
   "orb15|BSE": {
    "strategy": "orb15",
    "symbol": "BSE",
@@ -68,16 +57,38 @@
    "entry_time": "09:35",
    "note": "ORB15 down"
   },
-  "orb15|GRASIM": {
-   "strategy": "orb15",
+  "orb30_2r|GRASIM": {
+   "strategy": "orb30_2r",
    "symbol": "GRASIM",
    "side": 1,
-   "qty": 21,
-   "entry": 3044.0,
-   "stop": 3020.5,
-   "target": 3067.5,
-   "entry_time": "09:35",
-   "note": "ORB15 up"
+   "qty": 8,
+   "entry": 3065.8,
+   "stop": 3008.0,
+   "target": 3181.4,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "orb30_2r|MARUTI": {
+   "strategy": "orb30_2r",
+   "symbol": "MARUTI",
+   "side": 1,
+   "qty": 3,
+   "entry": 13648.0,
+   "stop": 13500.0,
+   "target": 13944.0,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "orb30_2r|TECHM": {
+   "strategy": "orb30_2r",
+   "symbol": "TECHM",
+   "side": 1,
+   "qty": 15,
+   "entry": 952.85,
+   "stop": 921.5,
+   "target": 1015.55,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
   }
  },
  "closed": [
@@ -120,9 +131,49 @@
    "net": 1.18,
    "r": 0.003,
    "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "AXISBANK",
+   "side": 1,
+   "qty": 69,
+   "entry": 1444.7,
+   "stop": 1440.45,
+   "target": 1448.95,
+   "entry_time": "09:35",
+   "note": "ORB15 up",
+   "date": "2026-12-07",
+   "exit": 1440.45,
+   "exit_time": "09:45",
+   "reason": "stop",
+   "gross": -333.07,
+   "charges": 82.25,
+   "net": -415.32,
+   "r": -1.416,
+   "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "GRASIM",
+   "side": 1,
+   "qty": 21,
+   "entry": 3044.0,
+   "stop": 3020.5,
+   "target": 3067.5,
+   "entry_time": "09:35",
+   "note": "ORB15 up",
+   "date": "2026-12-07",
+   "exit": 3067.5,
+   "exit_time": "09:50",
+   "reason": "target",
+   "gross": 467.83,
+   "charges": 68.1,
+   "net": 399.73,
+   "r": 0.81,
+   "mode": "live"
   }
  ],
- "today_net": 2.0,
+ "today_net": -13.0,
  "log": [
   "09:30  OPEN  AXISBANK    BUY     23 @ 1440.20  stop 1418.55  target 1442.35  [trap90: tiny target, wide stop]",
   "09:30  OPEN  BAJAJ-AUTO  BUY      3 @ 10130.00  stop 9978.00  target 10145.20  [trap90: tiny target, wide stop]",
@@ -170,12 +221,65 @@
   "09:40  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day"
+  "09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
+  "09:45  CLOSE AXISBANK    stop       @ 1440.45  net Rs -415 [orb15] (charges 82)",
+  "09:45  SKIP  INFY        orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  M&M         orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day",
+  "09:50  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day",
+  "09:50  CLOSE GRASIM      target     @ 3067.50  net Rs +400 [orb15] (charges 68)",
+  "09:50  OPEN  GRASIM      BUY      8 @ 3065.80  stop 3008.00  target 3181.40  [orb30_2r: ORB30 up]",
+  "09:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
+  "09:50  OPEN  MARUTI      BUY      3 @ 13648.00  stop 13500.00  target 13944.00  [orb30_2r: ORB30 up]",
+  "09:50  OPEN  TECHM       BUY     15 @ 952.85  stop 921.50  target 1015.55  [orb30_2r: ORB30 up]"
  ],
- "all_trades": 426,
- "all_wins": 231,
- "all_net": -11030.0,
+ "all_trades": 428,
+ "all_wins": 232,
+ "all_net": -11045.0,
  "recent": [
+  {
+   "date": "2026-12-07",
+   "symbol": "GRASIM",
+   "strategy": "orb15",
+   "side": "1",
+   "qty": "21",
+   "entry_time": "09:35",
+   "entry": "3044.0",
+   "stop": "3020.5",
+   "target": "3067.5",
+   "exit_time": "09:50",
+   "exit": "3067.5",
+   "reason": "target",
+   "gross": "467.83",
+   "charges": "68.1",
+   "net": "399.73",
+   "r": "0.81",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
+  {
+   "date": "2026-12-07",
+   "symbol": "AXISBANK",
+   "strategy": "orb15",
+   "side": "1",
+   "qty": "69",
+   "entry_time": "09:35",
+   "entry": "1444.7",
+   "stop": "1440.45",
+   "target": "1448.95",
+   "exit_time": "09:45",
+   "exit": "1440.45",
+   "reason": "stop",
+   "gross": "-333.07",
+   "charges": "82.25",
+   "net": "-415.32",
+   "r": "-1.416",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-07",
    "symbol": "BAJAJ-AUTO",
@@ -658,48 +762,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-04",
-   "symbol": "BAJAJ-AUTO",
-   "strategy": "orb15",
-   "side": "-1",
-   "qty": "9",
-   "entry_time": "09:35",
-   "entry": "10080.0",
-   "stop": "10114.0",
-   "target": "10046.0",
-   "exit_time": "09:50",
-   "exit": "10114.0",
-   "reason": "stop",
-   "gross": "-342.35",
-   "charges": "79.19",
-   "net": "-421.54",
-   "r": "-1.378",
-   "mode": "live",
-   "via": "",
-   "setup": ""
-  },
-  {
-   "date": "2026-12-03",
-   "symbol": "LT",
-   "strategy": "vwap",
-   "side": "1",
-   "qty": "24",
-   "entry_time": "11:00",
-   "entry": "4126.8",
-   "stop": "4114.1",
-   "target": "4152.2",
-   "exit_time": "15:15",
-   "exit": "4129.9",
-   "reason": "square-off",
-   "gross": "34.77",
-   "charges": "82.12",
-   "net": "-47.35",
-   "r": "-0.155",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -723,23 +785,23 @@
   "2026-12-02": 2349.0,
   "2026-12-03": -1341.0,
   "2026-12-04": 1117.0,
-  "2026-12-07": 2.0
+  "2026-12-07": -13.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 60,
-   "all_wins": 33,
-   "all_net": -1931
+   "today_trades": 2,
+   "today_net": -16,
+   "open": 1,
+   "all_trades": 62,
+   "all_wins": 34,
+   "all_net": -1946
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 60,
    "all_wins": 27,
    "all_net": -3446
@@ -814,11 +876,11 @@
   },
   "accounts": {
    "orb15": {
-    "days": 20,
-    "trades": 60,
-    "net": -1931,
-    "per_trade": -32,
-    "t": -0.7,
+    "days": 21,
+    "trades": 62,
+    "net": -1946,
+    "per_trade": -31,
+    "t": -0.76,
     "drawdown": -3580,
     "passed": 1,
     "of": 7,
@@ -828,31 +890,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "20 of 60 days"
+      "now": "21 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "60 of 150 trades"
+      "now": "62 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -32 a trade"
+      "now": "Rs -31 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.70"
+      "now": "t = -0.76"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1945 then Rs +14"
+      "now": "Rs -1572 then Rs -374"
      },
      {
       "id": "drawdown",
