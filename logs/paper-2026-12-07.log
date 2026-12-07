@@ -260,3 +260,12 @@ NSE's own daily file: latest saved is 2026-12-04
 15:15  CLOSE INFY        square-off @ 1220.00  net Rs +266 [gap_go] (charges 32)
 15:15  SKIP  SHRIRAMFIN  vwap      VWAP loss: past square-off
 15:15  CLOSE TECHM       square-off @ 961.95  net Rs +116 [orb30_2r] (charges 15)
+2026-12-07: 17 closed (11 won), 0 still open, net Rs -196 after charges
+  orb15     3 trades, net Rs +386
+  orb30_2r  3 trades, net Rs -283
+  orb60     3 trades, net Rs -245
+  gap_go    2 trades, net Rs +1171
+  gap_fade  0 trades, net Rs +0
+  vwap      3 trades, net Rs -702
+  trap90    3 trades, net Rs -523
+  learner   0 trades, net Rs +0
