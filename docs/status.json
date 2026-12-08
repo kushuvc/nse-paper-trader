@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 10:51 IST",
- "updated_ts": 1796707269,
+ "updated": "2026-12-08 11:01 IST",
+ "updated_ts": 1796707871,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -317,9 +317,6 @@
  ],
  "today_net": -2295.0,
  "log": [
-  "10:20  OPEN  CIPLA       BUY     55 @ 1502.30  stop 1493.25  target 1511.35  [orb60: ORB60 up]",
-  "10:20  OPEN  EICHERMOT   BUY      8 @ 8273.50  stop 8213.50  target 8333.50  [orb60: ORB60 up]",
-  "10:20  OPEN  GRASIM      BUY     23 @ 3132.00  stop 3111.00  target 3174.00  [vwap: VWAP reclaim]",
   "10:20  SKIP  HCLTECH     orb60     ORB60 up: max 3 trades a day",
   "10:20  SKIP  ITC         orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  SKIP  ITC         orb60     ORB60 up: max 3 trades a day",
@@ -376,7 +373,10 @@
   "10:50  CLOSE APOLLOHOSP  stop       @ 9368.50  net Rs -553 [orb30_2r] (charges 49)",
   "10:50  SKIP  APOLLOHOSP  orb60     ORB60 up: max 3 trades a day",
   "10:50  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day",
-  "10:50  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day"
+  "10:50  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
+  "10:55  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day",
+  "11:00  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: max 3 trades a day",
+  "11:00  SKIP  BAJAJFINSV  orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 451,
  "all_wins": 244,
