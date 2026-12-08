@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 11:31 IST",
- "updated_ts": 1796709677,
+ "updated": "2026-12-08 11:41 IST",
+ "updated_ts": 1796710279,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -317,12 +317,6 @@
  ],
  "today_net": -2295.0,
  "log": [
-  "10:20  SKIP  RELIANCE    vwap      VWAP reclaim: max 3 trades a day",
-  "10:20  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
-  "10:20  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
-  "10:20  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  SKIP  TCS         orb60     ORB60 up: max 3 trades a day",
-  "10:20  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
   "10:20  SKIP  TMPV        orb60     ORB60 up: max 3 trades a day",
   "10:20  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day",
   "10:25  CLOSE APOLLOHOSP  stop       @ 9328.50  net Rs -552 [orb15] (charges 80)",
@@ -376,7 +370,13 @@
   "11:30  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day",
   "11:30  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day",
   "11:30  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day",
-  "11:30  SKIP  RELIANCE    vwap      VWAP reclaim: max 3 trades a day"
+  "11:30  SKIP  RELIANCE    vwap      VWAP reclaim: max 3 trades a day",
+  "11:35  SKIP  HDFCBANK    vwap      VWAP reclaim: max 3 trades a day",
+  "11:35  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
+  "11:35  SKIP  ONGC        orb60     ORB60 up: max 3 trades a day",
+  "11:40  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
+  "11:40  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
+  "11:40  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 451,
  "all_wins": 244,
