@@ -83,3 +83,5 @@ NSE's own daily file: latest saved is 2026-12-07
 12:25  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day
 12:25  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day
 12:25  SKIP  ULTRACEMCO  vwap      VWAP reclaim: max 3 trades a day
+12:30  CLOSE BEL         stop       @ 410.40  net Rs -546 [gap_go] (charges 36)
+12:35  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day

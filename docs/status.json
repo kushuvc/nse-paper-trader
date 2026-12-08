@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 12:26 IST",
- "updated_ts": 1796712967,
+ "updated": "2026-12-08 12:36 IST",
+ "updated_ts": 1796713569,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -23,17 +23,6 @@
    "target": 2649.8,
    "entry_time": "09:30",
    "note": "gap +1.0% and go"
-  },
-  "gap_go|BEL": {
-   "strategy": "gap_go",
-   "symbol": "BEL",
-   "side": -1,
-   "qty": 84,
-   "entry": 404.5,
-   "stop": 410.4,
-   "target": 392.7,
-   "entry_time": "09:30",
-   "note": "gap -2.1% and go"
   },
   "orb30_2r|BAJAJ-AUTO": {
    "strategy": "orb30_2r",
@@ -331,12 +320,30 @@
    "net": -442.8,
    "r": -1.381,
    "mode": "live"
+  },
+  {
+   "strategy": "gap_go",
+   "symbol": "BEL",
+   "side": -1,
+   "qty": 84,
+   "entry": 404.5,
+   "stop": 410.4,
+   "target": 392.7,
+   "entry_time": "09:30",
+   "note": "gap -2.1% and go",
+   "date": "2026-12-08",
+   "exit": 410.4,
+   "exit_time": "12:30",
+   "reason": "stop",
+   "gross": -509.29,
+   "charges": 36.24,
+   "net": -545.53,
+   "r": -1.101,
+   "mode": "live"
   }
  ],
- "today_net": -3331.0,
+ "today_net": -3877.0,
  "log": [
-  "10:30  SKIP  JSWSTEEL    orb30_2r  ORB30 up: max 3 trades a day",
-  "10:30  SKIP  JSWSTEEL    orb60     ORB60 up: max 3 trades a day",
   "10:30  SKIP  LT          orb60     ORB60 up: max 3 trades a day",
   "10:30  SKIP  RELIANCE    orb15     ORB15 up: max 3 trades a day",
   "10:30  SKIP  RELIANCE    orb30_2r  ORB30 up: max 3 trades a day",
@@ -394,12 +401,35 @@
   "12:25  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day",
   "12:25  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day",
   "12:25  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day",
-  "12:25  SKIP  ULTRACEMCO  vwap      VWAP reclaim: max 3 trades a day"
+  "12:25  SKIP  ULTRACEMCO  vwap      VWAP reclaim: max 3 trades a day",
+  "12:30  CLOSE BEL         stop       @ 410.40  net Rs -546 [gap_go] (charges 36)",
+  "12:35  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day"
  ],
- "all_trades": 453,
+ "all_trades": 454,
  "all_wins": 244,
- "all_net": -14559.0,
+ "all_net": -15105.0,
  "recent": [
+  {
+   "date": "2026-12-08",
+   "symbol": "BEL",
+   "strategy": "gap_go",
+   "side": "-1",
+   "qty": "84",
+   "entry_time": "09:30",
+   "entry": "404.5",
+   "stop": "410.4",
+   "target": "392.7",
+   "exit_time": "12:30",
+   "exit": "410.4",
+   "reason": "stop",
+   "gross": "-509.29",
+   "charges": "36.24",
+   "net": "-545.53",
+   "r": "-1.101",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-08",
    "symbol": "JIOFIN",
@@ -903,27 +933,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-07",
-   "symbol": "TATASTEEL",
-   "strategy": "vwap",
-   "side": "1",
-   "qty": "617",
-   "entry_time": "10:25",
-   "entry": "161.9",
-   "stop": "161.5",
-   "target": "162.7",
-   "exit_time": "10:55",
-   "exit": "161.5",
-   "reason": "stop",
-   "gross": "-286.71",
-   "charges": "82.33",
-   "net": "-369.04",
-   "r": "-1.495",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -948,7 +957,7 @@
   "2026-12-03": -1341.0,
   "2026-12-04": 1117.0,
   "2026-12-07": -195.0,
-  "2026-12-08": -3330.0
+  "2026-12-08": -3876.0
  },
  "by_strategy": {
   "orb15": {
@@ -980,12 +989,12 @@
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
-   "today_trades": 1,
-   "today_net": -408,
-   "open": 2,
-   "all_trades": 54,
+   "today_trades": 2,
+   "today_net": -954,
+   "open": 1,
+   "all_trades": 55,
    "all_wins": 25,
-   "all_net": 2448
+   "all_net": 1902
   },
   "gap_fade": {
    "desc": "gap >=1% that reverses: target yesterday's close",
@@ -1205,10 +1214,10 @@
    },
    "gap_go": {
     "days": 21,
-    "trades": 54,
-    "net": 2448,
-    "per_trade": 45,
-    "t": 0.29,
+    "trades": 55,
+    "net": 1902,
+    "per_trade": 35,
+    "t": 0.18,
     "drawdown": -3286,
     "passed": 2,
     "of": 7,
@@ -1224,25 +1233,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "54 of 150 trades"
+      "now": "55 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": true,
-      "now": "Rs +45 a trade"
+      "now": "Rs +35 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = 0.29"
+      "now": "t = 0.18"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -708 then Rs +3155"
+      "now": "Rs -708 then Rs +2610"
      },
      {
       "id": "drawdown",
