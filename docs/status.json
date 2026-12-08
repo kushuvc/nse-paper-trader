@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 10:00 IST",
- "updated_ts": 1796704259,
+ "updated": "2026-12-08 10:11 IST",
+ "updated_ts": 1796704861,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -215,12 +215,6 @@
  ],
  "today_net": -1062.0,
  "log": [
-  "09:35  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  INFY        orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  SBIN        orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day",
   "09:35  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day",
   "09:35  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day",
@@ -274,7 +268,13 @@
   "10:00  SKIP  TATASTEEL   orb30_2r  ORB30 up: max 3 trades a day",
   "10:00  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day",
   "10:00  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
-  "10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day"
+  "10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day",
+  "10:05  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day",
+  "10:05  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day",
+  "10:10  SKIP  HCLTECH     orb15     ORB15 up: max 3 trades a day",
+  "10:10  SKIP  HCLTECH     orb30_2r  ORB30 up: max 3 trades a day",
+  "10:10  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day",
+  "10:10  SKIP  MARUTI      orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 447,
  "all_wins": 243,
