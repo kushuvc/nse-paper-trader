@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 12:36 IST",
- "updated_ts": 1796713569,
+ "updated": "2026-12-08 12:46 IST",
+ "updated_ts": 1796714171,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -344,9 +344,6 @@
  ],
  "today_net": -3877.0,
  "log": [
-  "10:30  SKIP  LT          orb60     ORB60 up: max 3 trades a day",
-  "10:30  SKIP  RELIANCE    orb15     ORB15 up: max 3 trades a day",
-  "10:30  SKIP  RELIANCE    orb30_2r  ORB30 up: max 3 trades a day",
   "10:30  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day",
   "10:30  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day",
   "10:35  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day",
@@ -403,7 +400,10 @@
   "12:25  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day",
   "12:25  SKIP  ULTRACEMCO  vwap      VWAP reclaim: max 3 trades a day",
   "12:30  CLOSE BEL         stop       @ 410.40  net Rs -546 [gap_go] (charges 36)",
-  "12:35  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day"
+  "12:35  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day",
+  "12:40  SKIP  ETERNAL     vwap      VWAP reclaim: max 3 trades a day",
+  "12:45  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day",
+  "12:45  SKIP  JSWSTEEL    vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 454,
  "all_wins": 244,
