@@ -45,3 +45,29 @@ NSE's own daily file: latest saved is 2026-12-07
 09:30  SKIP  TATASTEEL   trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day
+09:35  OPEN  APOLLOHOSP  SHORT   10 @ 9285.00  stop 9328.50  target 9241.50  [orb15: ORB15 down]
+09:35  CLOSE BAJFINANCE  target     @ 1088.75  net Rs +2 [trap90] (charges 35)
+09:35  OPEN  BAJFINANCE  BUY     42 @ 1093.00  stop 1081.35  target 1104.60  [orb15: ORB15 up]
+09:35  OPEN  CIPLA       BUY     66 @ 1497.50  stop 1491.70  target 1503.30  [orb15: ORB15 up]
+09:35  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  ITC         orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  INFY        orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  LT          orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  SBIN        orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  BAJAJFINSV  orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  COALINDIA   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  HINDALCO    orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  JSWSTEEL    orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  SHRIRAMFIN  orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TATASTEEL   orb15     ORB15 up: max 3 trades a day
