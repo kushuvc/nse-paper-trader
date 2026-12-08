@@ -1,0 +1,40 @@
+Learned from 81 days (2026-08-10 to 2026-12-07), 15392 trades across 7 strategies.
+
+What each strategy has earned (R per trade after costs; 'shrunk' is what the model believes):
+  orb15      3795 trades  avg -0.223 R  shrunk -0.219 R  setups it would take:   36 of 1458
+  orb30_2r   3615 trades  avg -0.085 R  shrunk -0.084 R  setups it would take:   69 of 1458
+  orb60      3315 trades  avg -0.167 R  shrunk -0.163 R  setups it would take:   23 of 1458
+  gap_go      273 trades  avg -0.193 R  shrunk -0.153 R  setups it would take:  143 of 1458
+  gap_fade    109 trades  avg -0.063 R  shrunk -0.037 R  setups it would take:  531 of 1458
+  vwap       2574 trades  avg -0.345 R  shrunk -0.335 R  setups it would take:    0 of 1458
+  trap90     1711 trades  avg -0.111 R  shrunk -0.107 R  setups it would take:    0 of 1458
+
+NSE's own daily file: 15392 of 15392 trades carry its facts (delivery, breadth); latest file 2026-12-07.
+
+Lessons (mistakes to avoid, and what did better):
+  - orb15 tight stop: -0.41 R a trade over 935 trades (strategy average -0.22 R) -> avoid
+  - vwap normal stop: -0.19 R a trade over 883 trades (strategy average -0.34 R) -> better than usual
+  - vwap tight stop: -0.43 R a trade over 1666 trades (strategy average -0.34 R) -> avoid
+  - orb60 tight stop: -0.39 R a trade over 399 trades (strategy average -0.17 R) -> avoid
+  - vwap against market: -0.52 R a trade over 475 trades (strategy average -0.34 R) -> avoid
+  - orb30_2r with market: +0.01 R a trade over 1540 trades (strategy average -0.09 R) -> better than usual
+  - orb60 with market: -0.08 R a trade over 1504 trades (strategy average -0.17 R) -> better than usual
+  - orb30_2r against market: -0.27 R a trade over 387 trades (strategy average -0.09 R) -> avoid
+  - orb15 wide stop: -0.05 R a trade over 359 trades (strategy average -0.22 R) -> better than usual
+  - orb30_2r normal stop: -0.15 R a trade over 1530 trades (strategy average -0.09 R) -> avoid
+  - orb60 flat market: -0.23 R a trade over 1418 trades (strategy average -0.17 R) -> avoid
+  - orb60 wide stop: -0.05 R a trade over 578 trades (strategy average -0.17 R) -> better than usual
+
+Changed since last night:
+  - orb15: now takes 36 of 1458 setups (was 28)
+  - orb30_2r: now takes 69 of 1458 setups (was 68)
+  - orb60: now takes 23 of 1458 setups (was 19)
+  - gap_go: now takes 143 of 1458 setups (was 99)
+  - gap_fade: now takes 531 of 1458 setups (was 483)
+
+Walk-forward test (61 days, each judged by a model that had NOT seen it, 3 trades/day cap):
+  learner         115 trades  win  42.6%  Rs   -71.6 a trade  total Rs     -8231  t -2.38
+  without NSE     120 trades  win  40.0%  Rs   -66.8 a trade  total Rs     -8014  t -2.29
+  every signal    183 trades  win  71.0%  Rs   -88.2 a trade  total Rs    -16147  t -4.47
+
+Saved model/learned.json
