@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 11:11 IST",
- "updated_ts": 1796708473,
+ "updated": "2026-12-08 11:21 IST",
+ "updated_ts": 1796709075,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -317,9 +317,6 @@
  ],
  "today_net": -2295.0,
  "log": [
-  "10:20  SKIP  ITC         orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  SKIP  ITC         orb60     ORB60 up: max 3 trades a day",
-  "10:20  SKIP  INFY        orb60     ORB60 up: max 3 trades a day",
   "10:20  OPEN  INDIGO      BUY     11 @ 5663.50  stop 5620.50  target 5749.50  [vwap: VWAP reclaim]",
   "10:20  OPEN  JIOFIN      BUY    458 @ 218.10  stop 217.40  target 219.40  [vwap: VWAP reclaim]",
   "10:20  SKIP  M&M         orb60     ORB60 up: max 3 trades a day",
@@ -376,7 +373,10 @@
   "10:55  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day",
   "11:00  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: max 3 trades a day",
   "11:00  SKIP  BAJAJFINSV  orb60     ORB60 up: max 3 trades a day",
-  "11:10  SKIP  HDFCBANK    vwap      VWAP reclaim: max 3 trades a day"
+  "11:10  SKIP  HDFCBANK    vwap      VWAP reclaim: max 3 trades a day",
+  "11:15  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
+  "11:15  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
+  "11:15  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 451,
  "all_wins": 244,
