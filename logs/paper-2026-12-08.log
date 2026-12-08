@@ -111,3 +111,7 @@ NSE's own daily file: latest saved is 2026-12-07
 14:30  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day
 14:40  SKIP  APOLLOHOSP  vwap      VWAP loss: after 14:30
 14:40  SKIP  HDFCBANK    vwap      VWAP reclaim: after 14:30
+14:55  SKIP  BSE         orb15     ORB15 down: after 14:30
+14:55  SKIP  BSE         orb30_2r  ORB30 down: after 14:30
+14:55  SKIP  BSE         orb60     ORB60 down: after 14:30
+14:55  SKIP  ONGC        vwap      VWAP loss: after 14:30
