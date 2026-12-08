@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 12:16 IST",
- "updated_ts": 1796712365,
+ "updated": "2026-12-08 12:26 IST",
+ "updated_ts": 1796712967,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -335,11 +335,6 @@
  ],
  "today_net": -3331.0,
  "log": [
-  "10:30  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day",
-  "10:30  SKIP  HINDALCO    orb30_2r  ORB30 up: max 3 trades a day",
-  "10:30  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day",
-  "10:30  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day",
-  "10:30  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day",
   "10:30  SKIP  JSWSTEEL    orb30_2r  ORB30 up: max 3 trades a day",
   "10:30  SKIP  JSWSTEEL    orb60     ORB60 up: max 3 trades a day",
   "10:30  SKIP  LT          orb60     ORB60 up: max 3 trades a day",
@@ -394,7 +389,12 @@
   "12:05  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
   "12:05  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day",
   "12:05  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day",
-  "12:05  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day"
+  "12:05  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
+  "12:25  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day",
+  "12:25  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day",
+  "12:25  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day",
+  "12:25  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day",
+  "12:25  SKIP  ULTRACEMCO  vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 453,
  "all_wins": 244,
