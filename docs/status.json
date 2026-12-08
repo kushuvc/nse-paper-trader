@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 11:51 IST",
- "updated_ts": 1796710881,
+ "updated": "2026-12-08 12:01 IST",
+ "updated_ts": 1796711483,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -326,9 +326,6 @@
  ],
  "today_net": -2888.0,
  "log": [
-  "10:25  CLOSE APOLLOHOSP  stop       @ 9328.50  net Rs -552 [orb15] (charges 80)",
-  "10:25  SKIP  BAJAJ-AUTO  orb60     ORB60 up: max 3 trades a day",
-  "10:25  SKIP  BHARTIARTL  orb60     ORB60 up: max 3 trades a day",
   "10:25  SKIP  ETERNAL     orb30_2r  ORB30 up: max 3 trades a day",
   "10:25  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day",
   "10:25  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day",
@@ -385,7 +382,10 @@
   "11:40  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
   "11:40  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day",
   "11:45  SKIP  BSE         vwap      VWAP loss: max 3 trades a day",
-  "11:50  CLOSE AXISBANK    stop       @ 1442.55  net Rs -593 [orb30_2r] (charges 72)"
+  "11:50  CLOSE AXISBANK    stop       @ 1442.55  net Rs -593 [orb30_2r] (charges 72)",
+  "11:55  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
+  "11:55  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day",
+  "11:55  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 452,
  "all_wins": 244,
