@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 11:21 IST",
- "updated_ts": 1796709075,
+ "updated": "2026-12-08 11:31 IST",
+ "updated_ts": 1796709677,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -317,11 +317,6 @@
  ],
  "today_net": -2295.0,
  "log": [
-  "10:20  OPEN  INDIGO      BUY     11 @ 5663.50  stop 5620.50  target 5749.50  [vwap: VWAP reclaim]",
-  "10:20  OPEN  JIOFIN      BUY    458 @ 218.10  stop 217.40  target 219.40  [vwap: VWAP reclaim]",
-  "10:20  SKIP  M&M         orb60     ORB60 up: max 3 trades a day",
-  "10:20  SKIP  MARUTI      orb60     ORB60 up: max 3 trades a day",
-  "10:20  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day",
   "10:20  SKIP  RELIANCE    vwap      VWAP reclaim: max 3 trades a day",
   "10:20  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
   "10:20  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
@@ -376,7 +371,12 @@
   "11:10  SKIP  HDFCBANK    vwap      VWAP reclaim: max 3 trades a day",
   "11:15  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
   "11:15  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
-  "11:15  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day"
+  "11:15  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day",
+  "11:30  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day",
+  "11:30  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day",
+  "11:30  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day",
+  "11:30  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day",
+  "11:30  SKIP  RELIANCE    vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 451,
  "all_wins": 244,
