@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 20:20 IST",
- "updated_ts": 1796741458,
+ "updated": "2026-12-08 20:21 IST",
+ "updated_ts": 1796741487,
  "in_session": false,
  "strategies": [
   "orb15",
@@ -397,7 +397,6 @@
  ],
  "today_net": -6185.0,
  "log": [
-  "11:35  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
   "11:35  SKIP  ONGC        orb60     ORB60 up: max 3 trades a day",
   "11:40  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
   "11:40  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
@@ -456,7 +455,8 @@
   "15:05  SKIP  POWERGRID   vwap      VWAP loss: after 14:30",
   "15:15  CLOSE ASIANPAINT  square-off @ 2585.70  net Rs -374 [gap_go] (charges 55)",
   "15:15  CLOSE BAJAJ-AUTO  square-off @ 10277.00  net Rs -40 [orb30_2r] (charges 54)",
-  "15:15  CLOSE INDIGO      square-off @ 5657.00  net Rs -162 [vwap] (charges 66)"
+  "15:15  CLOSE INDIGO      square-off @ 5657.00  net Rs -162 [vwap] (charges 66)",
+  "20:21  SKIP  HINDALCO    vwap      VWAP reclaim: past square-off"
  ],
  "all_trades": 460,
  "all_wins": 244,
