@@ -56,3 +56,14 @@ NSE's own daily file: latest saved is 2026-12-08
 09:40  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  ETERNAL     orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  BEL         BUY     57 @ 416.65  stop 408.00  target 433.85  [orb30_2r: ORB30 up]
+09:50  OPEN  ETERNAL     BUY     34 @ 396.25  stop 381.75  target 425.15  [orb30_2r: ORB30 up]
+09:50  OPEN  HCLTECH     BUY     12 @ 1580.30  stop 1540.15  target 1660.50  [orb30_2r: ORB30 up]
+09:50  SKIP  TCS         orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day

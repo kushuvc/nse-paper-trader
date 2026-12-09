@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 09:40 IST",
- "updated_ts": 1796789455,
+ "updated": "2026-12-09 09:50 IST",
+ "updated_ts": 1796790057,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -56,6 +56,39 @@
    "target": 392.55,
    "entry_time": "09:35",
    "note": "ORB15 up"
+  },
+  "orb30_2r|BEL": {
+   "strategy": "orb30_2r",
+   "symbol": "BEL",
+   "side": 1,
+   "qty": 57,
+   "entry": 416.65,
+   "stop": 408.0,
+   "target": 433.85,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "orb30_2r|ETERNAL": {
+   "strategy": "orb30_2r",
+   "symbol": "ETERNAL",
+   "side": 1,
+   "qty": 34,
+   "entry": 396.25,
+   "stop": 381.75,
+   "target": 425.15,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "orb30_2r|HCLTECH": {
+   "strategy": "orb30_2r",
+   "symbol": "HCLTECH",
+   "side": 1,
+   "qty": 12,
+   "entry": 1580.3,
+   "stop": 1540.15,
+   "target": 1660.5,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
   }
  },
  "closed": [
@@ -165,7 +198,18 @@
   "09:40  SKIP  HCLTECH     orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day"
+  "09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  ETERNAL     orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  BEL         BUY     57 @ 416.65  stop 408.00  target 433.85  [orb30_2r: ORB30 up]",
+  "09:50  OPEN  ETERNAL     BUY     34 @ 396.25  stop 381.75  target 425.15  [orb30_2r: ORB30 up]",
+  "09:50  OPEN  HCLTECH     BUY     12 @ 1580.30  stop 1540.15  target 1660.50  [orb30_2r: ORB30 up]",
+  "09:50  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
+  "09:50  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day",
+  "09:50  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 463,
  "all_wins": 247,
@@ -736,7 +780,7 @@
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 66,
    "all_wins": 29,
    "all_net": -4915
