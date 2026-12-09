@@ -210,3 +210,5 @@ NSE's own daily file: latest saved is 2026-12-08
 13:35  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day
 13:45  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day
 13:55  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day
+14:10  CLOSE BSE         stop       @ 4074.25  net Rs -509 [orb15] (charges 30)
+14:15  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day
