@@ -12,3 +12,28 @@ Latest day, 2026-12-08: 1447 of 2800 shares rose (52.6%), Nifty 50 25,935 (+0.05
 PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
 Learner: model from 81 days of history
 NSE's own daily file: latest saved is 2026-12-08
+09:30  OPEN  ADANIENT    BUY     12 @ 2563.90  stop 2525.40  target 2567.75  [trap90: tiny target, wide stop]
+09:30  OPEN  ADANIPORTS  BUY     17 @ 1909.70  stop 1881.05  target 1912.55  [trap90: tiny target, wide stop]
+09:30  OPEN  APOLLOHOSP  BUY      3 @ 9363.00  stop 9222.55  target 9377.05  [trap90: tiny target, wide stop]
+09:30  SKIP  BSE         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  BAJAJ-AUTO  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  BAJFINANCE  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  BEL         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  BHARTIARTL  trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  ETERNAL     BUY     41 @ 393.80  stop 381.75  target 417.80  [gap_go: gap +1.0% and go]
+09:30  SKIP  ETERNAL     trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HCLTECH     trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HDFCLIFE    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  ICICIBANK   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  JIOFIN      trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  LT          trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  MAXHEALTH   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  NTPC        trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  NESTLEIND   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  POWERGRID   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  SBILIFE     trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  SBIN        trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  TMPV        trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day
