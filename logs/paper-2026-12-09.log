@@ -217,3 +217,6 @@ NSE's own daily file: latest saved is 2026-12-08
 14:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: after 14:30
 14:50  SKIP  NESTLEIND   orb60     ORB60 down: after 14:30
 14:55  CLOSE APOLLOHOSP  target     @ 9377.05  net Rs +1 [trap90] (charges 30)
+15:00  SKIP  BAJAJFINSV  vwap      VWAP loss: after 14:30
+15:00  SKIP  CIPLA       vwap      VWAP loss: after 14:30
+15:05  SKIP  HINDUNILVR  vwap      VWAP loss: after 14:30

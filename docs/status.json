@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 14:56 IST",
- "updated_ts": 1796808393,
+ "updated": "2026-12-09 15:06 IST",
+ "updated_ts": 1796808995,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -275,9 +275,6 @@
  ],
  "today_net": -1990.0,
  "log": [
-  "11:30  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day",
-  "11:30  SKIP  MAXHEALTH   orb60     ORB60 up: max 3 trades a day",
-  "11:30  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
   "11:35  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day",
   "11:35  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day",
   "11:35  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day",
@@ -334,7 +331,10 @@
   "14:50  SKIP  ITC         vwap      VWAP loss: after 14:30",
   "14:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: after 14:30",
   "14:50  SKIP  NESTLEIND   orb60     ORB60 down: after 14:30",
-  "14:55  CLOSE APOLLOHOSP  target     @ 9377.05  net Rs +1 [trap90] (charges 30)"
+  "14:55  CLOSE APOLLOHOSP  target     @ 9377.05  net Rs +1 [trap90] (charges 30)",
+  "15:00  SKIP  BAJAJFINSV  vwap      VWAP loss: after 14:30",
+  "15:00  SKIP  CIPLA       vwap      VWAP loss: after 14:30",
+  "15:05  SKIP  HINDUNILVR  vwap      VWAP loss: after 14:30"
  ],
  "all_trades": 469,
  "all_wins": 248,
