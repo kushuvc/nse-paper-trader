@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 11:31 IST",
- "updated_ts": 1796796076,
+ "updated": "2026-12-09 11:41 IST",
+ "updated_ts": 1796796679,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -100,17 +100,6 @@
    "target": 1411.1,
    "entry_time": "10:20",
    "note": "ORB60 down"
-  },
-  "vwap|BAJAJ-AUTO": {
-   "strategy": "vwap",
-   "symbol": "BAJAJ-AUTO",
-   "side": 1,
-   "qty": 8,
-   "entry": 10227.0,
-   "stop": 10170.0,
-   "target": 10341.0,
-   "entry_time": "10:20",
-   "note": "VWAP reclaim"
   },
   "vwap|TATASTEEL": {
    "strategy": "vwap",
@@ -235,19 +224,30 @@
    "net": -306.52,
    "r": -1.639,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "BAJAJ-AUTO",
+   "side": 1,
+   "qty": 8,
+   "entry": 10227.0,
+   "stop": 10170.0,
+   "target": 10341.0,
+   "entry_time": "10:20",
+   "note": "VWAP reclaim",
+   "date": "2026-12-09",
+   "exit": 10170.0,
+   "exit_time": "11:40",
+   "reason": "stop",
+   "gross": -488.64,
+   "charges": 75.9,
+   "net": -564.54,
+   "r": -1.238,
+   "mode": "live"
   }
  ],
- "today_net": -358.0,
+ "today_net": -922.0,
  "log": [
-  "10:20  OPEN  BAJAJ-AUTO  BUY      8 @ 10227.00  stop 10170.00  target 10341.00  [vwap: VWAP reclaim]",
-  "10:25  CLOSE COALINDIA   stop       @ 390.05  net Rs -441 [orb15] (charges 82)",
-  "10:25  OPEN  INDIGO      BUY     17 @ 5661.00  stop 5650.00  target 5683.00  [vwap: VWAP reclaim]",
-  "10:25  OPEN  TATASTEEL   SHORT  605 @ 165.03  stop 165.60  target 164.00  [vwap: VWAP loss]",
-  "10:30  OPEN  ASIANPAINT  SHORT   24 @ 2560.70  stop 2581.15  target 2540.25  [orb60: ORB60 down]",
-  "10:30  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day",
-  "10:30  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day",
-  "10:30  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:30  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
   "10:30  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day",
   "10:30  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
   "10:30  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
@@ -298,12 +298,42 @@
   "11:30  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day",
   "11:30  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day",
   "11:30  SKIP  MAXHEALTH   orb60     ORB60 up: max 3 trades a day",
-  "11:30  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day"
+  "11:30  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
+  "11:35  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day",
+  "11:35  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day",
+  "11:35  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day",
+  "11:40  CLOSE BAJAJ-AUTO  stop       @ 10170.00  net Rs -565 [vwap] (charges 76)",
+  "11:40  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
+  "11:40  SKIP  ITC         orb15     ORB15 up: max 3 trades a day",
+  "11:40  SKIP  ITC         orb30_2r  ORB30 up: max 3 trades a day",
+  "11:40  SKIP  ITC         orb60     ORB60 up: max 3 trades a day",
+  "11:40  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day"
  ],
- "all_trades": 465,
+ "all_trades": 466,
  "all_wins": 247,
- "all_net": -17771.0,
+ "all_net": -18336.0,
  "recent": [
+  {
+   "date": "2026-12-09",
+   "symbol": "BAJAJ-AUTO",
+   "strategy": "vwap",
+   "side": "1",
+   "qty": "8",
+   "entry_time": "10:20",
+   "entry": "10227.0",
+   "stop": "10170.0",
+   "target": "10341.0",
+   "exit_time": "11:40",
+   "exit": "10170.0",
+   "reason": "stop",
+   "gross": "-488.64",
+   "charges": "75.9",
+   "net": "-564.54",
+   "r": "-1.238",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-09",
    "symbol": "INDIGO",
@@ -807,27 +837,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-07",
-   "symbol": "TECHM",
-   "strategy": "orb30_2r",
-   "side": "1",
-   "qty": "15",
-   "entry_time": "09:50",
-   "entry": "952.85",
-   "stop": "921.5",
-   "target": "1015.55",
-   "exit_time": "15:15",
-   "exit": "961.95",
-   "reason": "square-off",
-   "gross": "130.76",
-   "charges": "15.24",
-   "net": "115.52",
-   "r": "0.246",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -853,7 +862,7 @@
   "2026-12-04": 1117.0,
   "2026-12-07": -195.0,
   "2026-12-08": -6184.0,
-  "2026-12-09": -359.0
+  "2026-12-09": -924.0
  },
  "by_strategy": {
   "orb15": {
@@ -903,12 +912,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 1,
-   "today_net": -307,
-   "open": 2,
-   "all_trades": 67,
+   "today_trades": 2,
+   "today_net": -871,
+   "open": 1,
+   "all_trades": 68,
    "all_wins": 28,
-   "all_net": -4023
+   "all_net": -4588
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1220,10 +1229,10 @@
    },
    "vwap": {
     "days": 23,
-    "trades": 67,
-    "net": -4023,
-    "per_trade": -60,
-    "t": -0.88,
+    "trades": 68,
+    "net": -4588,
+    "per_trade": -67,
+    "t": -0.98,
     "drawdown": -5077,
     "passed": 1,
     "of": 7,
@@ -1239,25 +1248,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "67 of 150 trades"
+      "now": "68 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -60 a trade"
+      "now": "Rs -67 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.88"
+      "now": "t = -0.98"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3047 then Rs -976"
+      "now": "Rs -3543 then Rs -1045"
      },
      {
       "id": "drawdown",

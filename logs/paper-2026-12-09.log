@@ -158,3 +158,12 @@ NSE's own daily file: latest saved is 2026-12-08
 11:30  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day
 11:30  SKIP  MAXHEALTH   orb60     ORB60 up: max 3 trades a day
 11:30  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day
+11:35  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day
+11:35  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day
+11:35  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day
+11:40  CLOSE BAJAJ-AUTO  stop       @ 10170.00  net Rs -565 [vwap] (charges 76)
+11:40  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day
+11:40  SKIP  ITC         orb15     ORB15 up: max 3 trades a day
+11:40  SKIP  ITC         orb30_2r  ORB30 up: max 3 trades a day
+11:40  SKIP  ITC         orb60     ORB60 up: max 3 trades a day
+11:40  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day
