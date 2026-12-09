@@ -94,3 +94,8 @@ NSE's own daily file: latest saved is 2026-12-08
 10:05  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day
 10:10  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day
 10:10  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day
+10:20  OPEN  APOLLOHOSP  SHORT   10 @ 9307.50  stop 9351.75  target 9263.25  [orb60: ORB60 down]
+10:20  OPEN  AXISBANK    SHORT   45 @ 1422.00  stop 1432.90  target 1411.10  [orb60: ORB60 down]
+10:20  OPEN  BAJAJ-AUTO  BUY      8 @ 10227.00  stop 10170.00  target 10341.00  [vwap: VWAP reclaim]

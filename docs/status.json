@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 10:11 IST",
- "updated_ts": 1796791261,
+ "updated": "2026-12-09 10:21 IST",
+ "updated_ts": 1796791863,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -89,6 +89,39 @@
    "target": 1660.5,
    "entry_time": "09:50",
    "note": "ORB30 up"
+  },
+  "orb60|APOLLOHOSP": {
+   "strategy": "orb60",
+   "symbol": "APOLLOHOSP",
+   "side": -1,
+   "qty": 10,
+   "entry": 9307.5,
+   "stop": 9351.75,
+   "target": 9263.25,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
+  },
+  "orb60|AXISBANK": {
+   "strategy": "orb60",
+   "symbol": "AXISBANK",
+   "side": -1,
+   "qty": 45,
+   "entry": 1422.0,
+   "stop": 1432.9,
+   "target": 1411.1,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
+  },
+  "vwap|BAJAJ-AUTO": {
+   "strategy": "vwap",
+   "symbol": "BAJAJ-AUTO",
+   "side": 1,
+   "qty": 8,
+   "entry": 10227.0,
+   "stop": 10170.0,
+   "target": 10341.0,
+   "entry_time": "10:20",
+   "note": "VWAP reclaim"
   }
  },
  "closed": [
@@ -155,11 +188,6 @@
  ],
  "today_net": 389.0,
  "log": [
-  "09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TMPV        trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:35  CLOSE ADANIENT    target     @ 2567.75  net Rs +1 [trap90] (charges 33)",
-  "09:35  OPEN  BSE         BUY      7 @ 4141.00  stop 4074.25  target 4207.70  [orb15: ORB15 up]",
   "09:35  OPEN  BEL         BUY    208 @ 412.20  stop 409.80  target 414.60  [orb15: ORB15 up]",
   "09:35  OPEN  COALINDIA   BUY    255 @ 391.30  stop 390.05  target 392.55  [orb15: ORB15 up]",
   "09:35  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
@@ -214,7 +242,12 @@
   "10:05  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day",
   "10:05  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day",
   "10:10  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day",
-  "10:10  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day"
+  "10:10  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day",
+  "10:15  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day",
+  "10:15  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:20  OPEN  APOLLOHOSP  SHORT   10 @ 9307.50  stop 9351.75  target 9263.25  [orb60: ORB60 down]",
+  "10:20  OPEN  AXISBANK    SHORT   45 @ 1422.00  stop 1432.90  target 1411.10  [orb60: ORB60 down]",
+  "10:20  OPEN  BAJAJ-AUTO  BUY      8 @ 10227.00  stop 10170.00  target 10341.00  [vwap: VWAP reclaim]"
  ],
  "all_trades": 463,
  "all_wins": 247,
@@ -794,7 +827,7 @@
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 2,
    "all_trades": 66,
    "all_wins": 34,
    "all_net": -6105
@@ -821,7 +854,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 1,
    "all_trades": 66,
    "all_wins": 28,
    "all_net": -3717
