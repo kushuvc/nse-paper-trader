@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 12:46 IST",
- "updated_ts": 1796800566,
+ "updated": "2026-12-09 12:56 IST",
+ "updated_ts": 1796801168,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -257,10 +257,6 @@
  ],
  "today_net": -1482.0,
  "log": [
-  "10:55  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day",
-  "10:55  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:55  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
-  "11:00  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
   "11:00  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
   "11:10  SKIP  HINDALCO    vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  MAXHEALTH   vwap      VWAP reclaim: max 3 trades a day",
@@ -316,7 +312,11 @@
   "12:40  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day",
   "12:40  SKIP  ITC         vwap      VWAP loss: max 3 trades a day",
   "12:45  SKIP  INFY        orb60     ORB60 up: max 3 trades a day",
-  "12:45  SKIP  TCS         orb60     ORB60 up: max 3 trades a day"
+  "12:45  SKIP  TCS         orb60     ORB60 up: max 3 trades a day",
+  "12:50  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
+  "12:50  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day",
+  "12:50  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
+  "12:55  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 467,
  "all_wins": 247,

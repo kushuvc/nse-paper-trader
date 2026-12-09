@@ -191,3 +191,7 @@ NSE's own daily file: latest saved is 2026-12-08
 12:40  SKIP  ITC         vwap      VWAP loss: max 3 trades a day
 12:45  SKIP  INFY        orb60     ORB60 up: max 3 trades a day
 12:45  SKIP  TCS         orb60     ORB60 up: max 3 trades a day
+12:50  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day
+12:50  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day
+12:50  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day
+12:55  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day
