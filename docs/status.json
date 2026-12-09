@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 14:36 IST",
- "updated_ts": 1796807189,
+ "updated": "2026-12-09 14:46 IST",
+ "updated_ts": 1796807791,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -266,7 +266,6 @@
  ],
  "today_net": -1992.0,
  "log": [
-  "11:25  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day",
   "11:25  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
   "11:30  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  INFY        vwap      VWAP reclaim: max 3 trades a day",
@@ -325,7 +324,8 @@
   "13:45  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
   "13:55  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day",
   "14:10  CLOSE BSE         stop       @ 4074.25  net Rs -509 [orb15] (charges 30)",
-  "14:15  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day"
+  "14:15  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day",
+  "14:40  SKIP  SUNPHARMA   vwap      VWAP reclaim: after 14:30"
  ],
  "all_trades": 468,
  "all_wins": 247,
