@@ -213,3 +213,7 @@ NSE's own daily file: latest saved is 2026-12-08
 14:10  CLOSE BSE         stop       @ 4074.25  net Rs -509 [orb15] (charges 30)
 14:15  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day
 14:40  SKIP  SUNPHARMA   vwap      VWAP reclaim: after 14:30
+14:50  SKIP  ITC         vwap      VWAP loss: after 14:30
+14:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: after 14:30
+14:50  SKIP  NESTLEIND   orb60     ORB60 down: after 14:30
+14:55  CLOSE APOLLOHOSP  target     @ 9377.05  net Rs +1 [trap90] (charges 30)

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 14:46 IST",
- "updated_ts": 1796807791,
+ "updated": "2026-12-09 14:56 IST",
+ "updated_ts": 1796808393,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -13,17 +13,6 @@
  ],
  "date": "2026-12-09",
  "open": {
-  "trap90|APOLLOHOSP": {
-   "strategy": "trap90",
-   "symbol": "APOLLOHOSP",
-   "side": 1,
-   "qty": 3,
-   "entry": 9363.0,
-   "stop": 9222.55,
-   "target": 9377.05,
-   "entry_time": "09:30",
-   "note": "tiny target, wide stop"
-  },
   "gap_go|ETERNAL": {
    "strategy": "gap_go",
    "symbol": "ETERNAL",
@@ -262,14 +251,30 @@
    "net": -509.19,
    "r": -1.09,
    "mode": "live"
+  },
+  {
+   "strategy": "trap90",
+   "symbol": "APOLLOHOSP",
+   "side": 1,
+   "qty": 3,
+   "entry": 9363.0,
+   "stop": 9222.55,
+   "target": 9377.05,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop",
+   "date": "2026-12-09",
+   "exit": 9377.05,
+   "exit_time": "14:55",
+   "reason": "target",
+   "gross": 30.91,
+   "charges": 29.81,
+   "net": 1.1,
+   "r": 0.003,
+   "mode": "live"
   }
  ],
- "today_net": -1992.0,
+ "today_net": -1990.0,
  "log": [
-  "11:25  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
-  "11:30  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day",
-  "11:30  SKIP  INFY        vwap      VWAP reclaim: max 3 trades a day",
-  "11:30  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day",
   "11:30  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day",
   "11:30  SKIP  MAXHEALTH   orb60     ORB60 up: max 3 trades a day",
   "11:30  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
@@ -325,12 +330,37 @@
   "13:55  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day",
   "14:10  CLOSE BSE         stop       @ 4074.25  net Rs -509 [orb15] (charges 30)",
   "14:15  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day",
-  "14:40  SKIP  SUNPHARMA   vwap      VWAP reclaim: after 14:30"
+  "14:40  SKIP  SUNPHARMA   vwap      VWAP reclaim: after 14:30",
+  "14:50  SKIP  ITC         vwap      VWAP loss: after 14:30",
+  "14:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: after 14:30",
+  "14:50  SKIP  NESTLEIND   orb60     ORB60 down: after 14:30",
+  "14:55  CLOSE APOLLOHOSP  target     @ 9377.05  net Rs +1 [trap90] (charges 30)"
  ],
- "all_trades": 468,
- "all_wins": 247,
- "all_net": -19405.0,
+ "all_trades": 469,
+ "all_wins": 248,
+ "all_net": -19404.0,
  "recent": [
+  {
+   "date": "2026-12-09",
+   "symbol": "APOLLOHOSP",
+   "strategy": "trap90",
+   "side": "1",
+   "qty": "3",
+   "entry_time": "09:30",
+   "entry": "9363.0",
+   "stop": "9222.55",
+   "target": "9377.05",
+   "exit_time": "14:55",
+   "exit": "9377.05",
+   "reason": "target",
+   "gross": "30.91",
+   "charges": "29.81",
+   "net": "1.1",
+   "r": "0.003",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-09",
    "symbol": "BSE",
@@ -834,27 +864,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-08",
-   "symbol": "CIPLA",
-   "strategy": "orb15",
-   "side": "1",
-   "qty": "66",
-   "entry_time": "09:35",
-   "entry": "1497.5",
-   "stop": "1491.7",
-   "target": "1503.3",
-   "exit_time": "09:45",
-   "exit": "1491.7",
-   "reason": "stop",
-   "gross": "-422.26",
-   "charges": "81.92",
-   "net": "-504.18",
-   "r": "-1.317",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -880,7 +889,7 @@
   "2026-12-04": 1117.0,
   "2026-12-07": -195.0,
   "2026-12-08": -6184.0,
-  "2026-12-09": -1993.0
+  "2026-12-09": -1992.0
  },
  "by_strategy": {
   "orb15": {
@@ -939,12 +948,12 @@
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
-   "today_trades": 2,
-   "today_net": 2,
-   "open": 1,
-   "all_trades": 68,
-   "all_wins": 59,
-   "all_net": -4014
+   "today_trades": 3,
+   "today_net": 3,
+   "open": 0,
+   "all_trades": 69,
+   "all_wins": 60,
+   "all_net": -4013
   },
   "learner": {
    "desc": "takes only the signals last night's model expects to profit",
@@ -1302,9 +1311,9 @@
    },
    "trap90": {
     "days": 23,
-    "trades": 68,
-    "net": -4014,
-    "per_trade": -59,
+    "trades": 69,
+    "net": -4013,
+    "per_trade": -58,
     "t": -3.02,
     "drawdown": -4063,
     "passed": 1,
@@ -1321,13 +1330,13 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "68 of 150 trades"
+      "now": "69 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -59 a trade"
+      "now": "Rs -58 a trade"
      },
      {
       "id": "luck",
@@ -1339,7 +1348,7 @@
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1329 then Rs -2685"
+      "now": "Rs -1329 then Rs -2683"
      },
      {
       "id": "drawdown",
