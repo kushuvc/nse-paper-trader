@@ -172,17 +172,7 @@ NSE's own daily file: latest saved is 2026-12-08
 12:00  CLOSE APOLLOHOSP  stop       @ 9351.75  net Rs -560 [orb60] (charges 80)
 12:00  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day
 12:00  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day
-12:05  SKIP  GRASIM      vwap      VWAP loss: max 3 trades a day
-12:05  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day
-12:05  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day
-12:10  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day
-12:10  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day
-2026-12-09: 7 closed (3 won), 9 still open, net Rs -1482 after charges
-  orb15     2 trades, net Rs -54
-  orb30_2r  0 trades, net Rs +0
-  orb60     1 trades, net Rs -560
-  gap_go    0 trades, net Rs +0
-  gap_fade  0 trades, net Rs +0
-  vwap      2 trades, net Rs -871
-  trap90    2 trades, net Rs +2
-  learner   0 trades, net Rs +0
+Shift until 15:20 IST (started 12:15)
+NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
+0 new. 106 days saved, 2026-07-08 to 2026-12-08.
+Latest day, 2026-12-08: 1447 of 2800 shares rose (52.6%), Nifty 50 25,935 (+0.05%), 44.9% of the money traded was taken for delivery, India VIX 14.43.
