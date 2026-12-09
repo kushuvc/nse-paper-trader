@@ -37,3 +37,22 @@ NSE's own daily file: latest saved is 2026-12-08
 09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  TMPV        trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day
+09:35  CLOSE ADANIENT    target     @ 2567.75  net Rs +1 [trap90] (charges 33)
+09:35  OPEN  BSE         BUY      7 @ 4141.00  stop 4074.25  target 4207.70  [orb15: ORB15 up]
+09:35  OPEN  BEL         BUY    208 @ 412.20  stop 409.80  target 414.60  [orb15: ORB15 up]
+09:35  OPEN  COALINDIA   BUY    255 @ 391.30  stop 390.05  target 392.55  [orb15: ORB15 up]
+09:35  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  M&M         orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day
+09:40  CLOSE ADANIPORTS  target     @ 1912.55  net Rs +1 [trap90] (charges 34)
+09:40  SKIP  ADANIPORTS  orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day
+09:40  CLOSE BEL         target     @ 414.60  net Rs +387 [orb15] (charges 78)
+09:40  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  HCLTECH     orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
