@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 10:21 IST",
- "updated_ts": 1796791863,
+ "updated": "2026-12-09 10:31 IST",
+ "updated_ts": 1796792465,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -43,17 +43,6 @@
    "entry": 4141.0,
    "stop": 4074.25,
    "target": 4207.7,
-   "entry_time": "09:35",
-   "note": "ORB15 up"
-  },
-  "orb15|COALINDIA": {
-   "strategy": "orb15",
-   "symbol": "COALINDIA",
-   "side": 1,
-   "qty": 255,
-   "entry": 391.3,
-   "stop": 390.05,
-   "target": 392.55,
    "entry_time": "09:35",
    "note": "ORB15 up"
   },
@@ -122,6 +111,39 @@
    "target": 10341.0,
    "entry_time": "10:20",
    "note": "VWAP reclaim"
+  },
+  "vwap|INDIGO": {
+   "strategy": "vwap",
+   "symbol": "INDIGO",
+   "side": 1,
+   "qty": 17,
+   "entry": 5661.0,
+   "stop": 5650.0,
+   "target": 5683.0,
+   "entry_time": "10:25",
+   "note": "VWAP reclaim"
+  },
+  "vwap|TATASTEEL": {
+   "strategy": "vwap",
+   "symbol": "TATASTEEL",
+   "side": -1,
+   "qty": 605,
+   "entry": 165.03,
+   "stop": 165.6,
+   "target": 164.0,
+   "entry_time": "10:25",
+   "note": "VWAP loss"
+  },
+  "orb60|ASIANPAINT": {
+   "strategy": "orb60",
+   "symbol": "ASIANPAINT",
+   "side": -1,
+   "qty": 24,
+   "entry": 2560.7,
+   "stop": 2581.15,
+   "target": 2540.25,
+   "entry_time": "10:30",
+   "note": "ORB60 down"
   }
  },
  "closed": [
@@ -184,22 +206,30 @@
    "net": 387.25,
    "r": 0.776,
    "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "COALINDIA",
+   "side": 1,
+   "qty": 255,
+   "entry": 391.3,
+   "stop": 390.05,
+   "target": 392.55,
+   "entry_time": "09:35",
+   "note": "ORB15 up",
+   "date": "2026-12-09",
+   "exit": 390.05,
+   "exit_time": "10:25",
+   "reason": "stop",
+   "gross": -358.6,
+   "charges": 82.27,
+   "net": -440.87,
+   "r": -1.383,
+   "mode": "live"
   }
  ],
- "today_net": 389.0,
+ "today_net": -51.0,
  "log": [
-  "09:35  OPEN  BEL         BUY    208 @ 412.20  stop 409.80  target 414.60  [orb15: ORB15 up]",
-  "09:35  OPEN  COALINDIA   BUY    255 @ 391.30  stop 390.05  target 392.55  [orb15: ORB15 up]",
-  "09:35  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  M&M         orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day",
-  "09:40  CLOSE ADANIPORTS  target     @ 1912.55  net Rs +1 [trap90] (charges 34)",
-  "09:40  SKIP  ADANIPORTS  orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day",
-  "09:40  CLOSE BEL         target     @ 414.60  net Rs +387 [orb15] (charges 78)",
   "09:40  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  HCLTECH     orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day",
@@ -247,12 +277,45 @@
   "10:15  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
   "10:20  OPEN  APOLLOHOSP  SHORT   10 @ 9307.50  stop 9351.75  target 9263.25  [orb60: ORB60 down]",
   "10:20  OPEN  AXISBANK    SHORT   45 @ 1422.00  stop 1432.90  target 1411.10  [orb60: ORB60 down]",
-  "10:20  OPEN  BAJAJ-AUTO  BUY      8 @ 10227.00  stop 10170.00  target 10341.00  [vwap: VWAP reclaim]"
+  "10:20  OPEN  BAJAJ-AUTO  BUY      8 @ 10227.00  stop 10170.00  target 10341.00  [vwap: VWAP reclaim]",
+  "10:25  CLOSE COALINDIA   stop       @ 390.05  net Rs -441 [orb15] (charges 82)",
+  "10:25  OPEN  INDIGO      BUY     17 @ 5661.00  stop 5650.00  target 5683.00  [vwap: VWAP reclaim]",
+  "10:25  OPEN  TATASTEEL   SHORT  605 @ 165.03  stop 165.60  target 164.00  [vwap: VWAP loss]",
+  "10:30  OPEN  ASIANPAINT  SHORT   24 @ 2560.70  stop 2581.15  target 2540.25  [orb60: ORB60 down]",
+  "10:30  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day",
+  "10:30  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day",
+  "10:30  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:30  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
+  "10:30  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day",
+  "10:30  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
+  "10:30  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
+  "10:30  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day"
  ],
- "all_trades": 463,
+ "all_trades": 464,
  "all_wins": 247,
- "all_net": -17024.0,
+ "all_net": -17465.0,
  "recent": [
+  {
+   "date": "2026-12-09",
+   "symbol": "COALINDIA",
+   "strategy": "orb15",
+   "side": "1",
+   "qty": "255",
+   "entry_time": "09:35",
+   "entry": "391.3",
+   "stop": "390.05",
+   "target": "392.55",
+   "exit_time": "10:25",
+   "exit": "390.05",
+   "reason": "stop",
+   "gross": "-358.6",
+   "charges": "82.27",
+   "net": "-440.87",
+   "r": "-1.383",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-09",
    "symbol": "BEL",
@@ -756,27 +819,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-07",
-   "symbol": "HDFCLIFE",
-   "strategy": "orb60",
-   "side": "1",
-   "qty": "123",
-   "entry_time": "10:20",
-   "entry": "581.8",
-   "stop": "577.75",
-   "target": "585.85",
-   "exit_time": "15:15",
-   "exit": "584.95",
-   "reason": "square-off",
-   "gross": "358.75",
-   "charges": "72.53",
-   "net": "286.22",
-   "r": "0.575",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -802,17 +844,17 @@
   "2026-12-04": 1117.0,
   "2026-12-07": -195.0,
   "2026-12-08": -6184.0,
-  "2026-12-09": 389.0
+  "2026-12-09": -52.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 1,
-   "today_net": 387,
-   "open": 2,
-   "all_trades": 67,
+   "today_trades": 2,
+   "today_net": -54,
+   "open": 1,
+   "all_trades": 68,
    "all_wins": 37,
-   "all_net": -1794
+   "all_net": -2235
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
@@ -827,7 +869,7 @@
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 2,
+   "open": 3,
    "all_trades": 66,
    "all_wins": 34,
    "all_net": -6105
@@ -854,7 +896,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 1,
+   "open": 3,
    "all_trades": 66,
    "all_wins": 28,
    "all_net": -3717
@@ -894,10 +936,10 @@
   "accounts": {
    "orb15": {
     "days": 23,
-    "trades": 67,
-    "net": -1794,
-    "per_trade": -27,
-    "t": -0.74,
+    "trades": 68,
+    "net": -2235,
+    "per_trade": -33,
+    "t": -0.91,
     "drawdown": -3580,
     "passed": 1,
     "of": 7,
@@ -913,25 +955,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "67 of 150 trades"
+      "now": "68 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -27 a trade"
+      "now": "Rs -33 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.74"
+      "now": "t = -0.91"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1456 then Rs -338"
+      "now": "Rs -1075 then Rs -1161"
      },
      {
       "id": "drawdown",

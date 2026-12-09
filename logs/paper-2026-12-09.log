@@ -99,3 +99,15 @@ NSE's own daily file: latest saved is 2026-12-08
 10:20  OPEN  APOLLOHOSP  SHORT   10 @ 9307.50  stop 9351.75  target 9263.25  [orb60: ORB60 down]
 10:20  OPEN  AXISBANK    SHORT   45 @ 1422.00  stop 1432.90  target 1411.10  [orb60: ORB60 down]
 10:20  OPEN  BAJAJ-AUTO  BUY      8 @ 10227.00  stop 10170.00  target 10341.00  [vwap: VWAP reclaim]
+10:25  CLOSE COALINDIA   stop       @ 390.05  net Rs -441 [orb15] (charges 82)
+10:25  OPEN  INDIGO      BUY     17 @ 5661.00  stop 5650.00  target 5683.00  [vwap: VWAP reclaim]
+10:25  OPEN  TATASTEEL   SHORT  605 @ 165.03  stop 165.60  target 164.00  [vwap: VWAP loss]
+10:30  OPEN  ASIANPAINT  SHORT   24 @ 2560.70  stop 2581.15  target 2540.25  [orb60: ORB60 down]
+10:30  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day
+10:30  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+10:30  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day
+10:30  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day
+10:30  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day
+10:30  SKIP  M&M         orb60     ORB60 down: max 3 trades a day
+10:30  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day
+10:30  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day
