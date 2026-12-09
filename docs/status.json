@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 11:01 IST",
- "updated_ts": 1796794270,
+ "updated": "2026-12-09 11:11 IST",
+ "updated_ts": 1796794872,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -239,11 +239,6 @@
  ],
  "today_net": -358.0,
  "log": [
-  "09:55  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day",
-  "09:55  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  APOLLOHOSP  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day",
   "10:00  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
   "10:00  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
@@ -298,7 +293,12 @@
   "10:55  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
   "10:55  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
   "11:00  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
-  "11:00  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day"
+  "11:00  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
+  "11:10  SKIP  HINDALCO    vwap      VWAP reclaim: max 3 trades a day",
+  "11:10  SKIP  MAXHEALTH   vwap      VWAP reclaim: max 3 trades a day",
+  "11:10  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
+  "11:10  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day",
+  "11:10  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 465,
  "all_wins": 247,
