@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 10:00 IST",
- "updated_ts": 1796790659,
+ "updated": "2026-12-09 10:11 IST",
+ "updated_ts": 1796791261,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -155,12 +155,6 @@
  ],
  "today_net": 389.0,
  "log": [
-  "09:30  SKIP  NTPC        trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  NESTLEIND   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  POWERGRID   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  SBILIFE     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  SBIN        trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  TMPV        trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day",
@@ -214,7 +208,13 @@
   "10:00  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
   "10:00  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day"
+  "10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  AXISBANK    orb15     ORB15 down: max 3 trades a day",
+  "10:05  SKIP  AXISBANK    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day",
+  "10:10  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day",
+  "10:10  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 463,
  "all_wins": 247,
