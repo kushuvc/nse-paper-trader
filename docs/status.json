@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 11:11 IST",
- "updated_ts": 1796794872,
+ "updated": "2026-12-09 11:21 IST",
+ "updated_ts": 1796795474,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -239,13 +239,6 @@
  ],
  "today_net": -358.0,
  "log": [
-  "10:00  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day",
   "10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
   "10:05  SKIP  AXISBANK    orb15     ORB15 down: max 3 trades a day",
@@ -298,7 +291,14 @@
   "11:10  SKIP  MAXHEALTH   vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
   "11:10  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day",
-  "11:10  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day"
+  "11:10  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day",
+  "11:15  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
+  "11:15  SKIP  JSWSTEEL    orb60     ORB60 up: max 3 trades a day",
+  "11:15  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day",
+  "11:20  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day",
+  "11:20  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day",
+  "11:20  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day",
+  "11:20  SKIP  TMPV        vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 465,
  "all_wins": 247,
