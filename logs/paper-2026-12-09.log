@@ -168,3 +168,7 @@ NSE's own daily file: latest saved is 2026-12-08
 11:40  SKIP  ITC         orb60     ORB60 up: max 3 trades a day
 11:40  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day
 11:50  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day
+11:55  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day
+12:00  CLOSE APOLLOHOSP  stop       @ 9351.75  net Rs -560 [orb60] (charges 80)
+12:00  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day
+12:00  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day
