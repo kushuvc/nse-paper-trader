@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 10:51 IST",
- "updated_ts": 1796793668,
+ "updated": "2026-12-09 11:01 IST",
+ "updated_ts": 1796794270,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -239,11 +239,6 @@
  ],
  "today_net": -358.0,
  "log": [
-  "09:55  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day",
-  "09:55  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day",
-  "09:55  SKIP  INFY        orb15     ORB15 up: max 3 trades a day",
-  "09:55  SKIP  INFY        orb30_2r  ORB30 up: max 3 trades a day",
-  "09:55  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day",
   "09:55  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day",
   "09:55  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day",
@@ -298,7 +293,12 @@
   "10:50  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day",
   "10:50  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day",
   "10:50  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day",
-  "10:50  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day"
+  "10:50  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day",
+  "10:55  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day",
+  "10:55  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:55  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
+  "11:00  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
+  "11:00  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 465,
  "all_wins": 247,
