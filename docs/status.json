@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 10:31 IST",
- "updated_ts": 1796792465,
+ "updated": "2026-12-09 10:41 IST",
+ "updated_ts": 1796793067,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -230,11 +230,6 @@
  ],
  "today_net": -51.0,
  "log": [
-  "09:40  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  HCLTECH     orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
   "09:45  SKIP  ETERNAL     orb15     ORB15 up: max 3 trades a day",
   "09:45  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day",
   "09:45  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
@@ -289,7 +284,12 @@
   "10:30  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day",
   "10:30  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
   "10:30  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
-  "10:30  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day"
+  "10:30  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
+  "10:35  SKIP  INDIGO      orb15     ORB15 up: max 3 trades a day",
+  "10:35  SKIP  INDIGO      orb30_2r  ORB30 up: max 3 trades a day",
+  "10:40  SKIP  LT          orb15     ORB15 down: max 3 trades a day",
+  "10:40  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
+  "10:40  SKIP  LT          orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 464,
  "all_wins": 247,
