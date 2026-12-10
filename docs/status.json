@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 10:41 IST",
- "updated_ts": 1796879464,
+ "updated": "2026-12-10 10:51 IST",
+ "updated_ts": 1796880066,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -259,15 +259,6 @@
  ],
  "today_net": -505.0,
  "log": [
-  "09:55  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day",
-  "09:55  SKIP  APOLLOHOSP  orb30_2r  ORB30 down: max 3 trades a day",
-  "09:55  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day",
-  "09:55  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day",
-  "09:55  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day",
-  "09:55  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
-  "09:55  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
-  "09:55  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
-  "09:55  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
   "09:55  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
   "09:55  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day",
@@ -318,7 +309,16 @@
   "10:35  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day",
   "10:35  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
   "10:40  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day",
-  "10:40  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day"
+  "10:40  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day",
+  "10:45  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day",
+  "10:45  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day",
+  "10:45  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:45  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
+  "10:45  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day",
+  "10:45  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
+  "10:45  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
+  "10:50  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day",
+  "10:50  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 482,
  "all_wins": 256,
