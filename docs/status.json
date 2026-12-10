@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 14:37 IST",
- "updated_ts": 1796893646,
+ "updated": "2026-12-10 14:47 IST",
+ "updated_ts": 1796894248,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -304,7 +304,6 @@
  ],
  "today_net": -2942.0,
  "log": [
-  "10:55  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day",
   "11:00  CLOSE BEL         stop       @ 415.90  net Rs -563 [orb15] (charges 48)",
   "11:00  SKIP  LT          vwap      VWAP reclaim: max 3 trades a day",
   "11:00  SKIP  MARUTI      vwap      VWAP reclaim: max 3 trades a day",
@@ -363,7 +362,8 @@
   "14:00  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day",
   "14:20  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day",
   "14:30  SKIP  LT          vwap      VWAP reclaim: max 3 trades a day",
-  "14:30  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day"
+  "14:30  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day",
+  "14:40  SKIP  BEL         vwap      VWAP reclaim: after 14:30"
  ],
  "all_trades": 487,
  "all_wins": 256,
