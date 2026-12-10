@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 13:37 IST",
- "updated_ts": 1796890035,
+ "updated": "2026-12-10 13:47 IST",
+ "updated_ts": 1796890637,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -304,7 +304,6 @@
  ],
  "today_net": -2942.0,
  "log": [
-  "10:45  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
   "10:45  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day",
   "10:45  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
   "10:45  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
@@ -363,7 +362,8 @@
   "13:30  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day",
   "13:35  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
   "13:35  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
-  "13:35  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day"
+  "13:35  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
+  "13:45  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 487,
  "all_wins": 256,
