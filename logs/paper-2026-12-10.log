@@ -49,3 +49,18 @@ NSE's own daily file: latest saved is 2026-12-09
 09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day
+09:35  CLOSE AXISBANK    target     @ 1424.55  net Rs +2 [trap90] (charges 35)
+09:35  CLOSE BSE         target     @ 4111.15  net Rs +1 [trap90] (charges 35)
+09:35  OPEN  BSE         SHORT   24 @ 4092.00  stop 4108.60  target 4075.45  [orb15: ORB15 down]
+09:35  OPEN  BAJAJ-AUTO  BUY      9 @ 10327.00  stop 10279.50  target 10374.50  [orb15: ORB15 up]
+09:35  OPEN  BEL         BUY    108 @ 420.50  stop 415.90  target 425.05  [orb15: ORB15 up]
+09:35  SKIP  DRREDDY     orb15     ORB15 up: max 3 trades a day
+09:35  CLOSE HCLTECH     stop       @ 1585.20  net Rs -608 [gap_go] (charges 77)
+09:35  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  HCLTECH     orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day
