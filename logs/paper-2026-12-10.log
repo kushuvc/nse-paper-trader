@@ -205,3 +205,10 @@ NSE's own daily file: latest saved is 2026-12-09
 15:00  SKIP  INDIGO      orb30_2r  ORB30 down: after 14:30
 15:00  SKIP  INDIGO      orb60     ORB60 down: after 14:30
 15:00  SKIP  LT          vwap      VWAP loss: after 14:30
+15:10  SKIP  TCS         vwap      VWAP reclaim: after 14:30
+15:15  CLOSE ASIANPAINT  square-off @ 2567.90  net Rs -211 [trap90] (charges 33)
+15:15  CLOSE BSE         square-off @ 4028.00  net Rs +411 [orb30_2r] (charges 43)
+15:15  CLOSE BSE         square-off @ 4028.00  net Rs -104 [orb60] (charges 30)
+15:15  CLOSE HINDALCO    square-off @ 911.45  net Rs +511 [orb30_2r] (charges 66)
+15:15  CLOSE KOTAKBANK   square-off @ 510.00  net Rs +314 [orb60] (charges 77)
+15:15  CLOSE TRENT       square-off @ 3247.90  net Rs -342 [orb60] (charges 51)
