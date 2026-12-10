@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 10:21 IST",
- "updated_ts": 1796878260,
+ "updated": "2026-12-10 10:31 IST",
+ "updated_ts": 1796878862,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -111,6 +111,28 @@
    "target": 3197.6,
    "entry_time": "10:20",
    "note": "ORB60 down"
+  },
+  "vwap|TMPV": {
+   "strategy": "vwap",
+   "symbol": "TMPV",
+   "side": -1,
+   "qty": 387,
+   "entry": 258.35,
+   "stop": 259.55,
+   "target": 255.95,
+   "entry_time": "10:25",
+   "note": "VWAP loss"
+  },
+  "vwap|EICHERMOT": {
+   "strategy": "vwap",
+   "symbol": "EICHERMOT",
+   "side": 1,
+   "qty": 12,
+   "entry": 8238.0,
+   "stop": 8215.5,
+   "target": 8283.0,
+   "entry_time": "10:30",
+   "note": "VWAP reclaim"
   }
  },
  "closed": [
@@ -237,18 +259,6 @@
  ],
  "today_net": -505.0,
  "log": [
-  "09:35  OPEN  BAJAJ-AUTO  BUY      9 @ 10327.00  stop 10279.50  target 10374.50  [orb15: ORB15 up]",
-  "09:35  OPEN  BEL         BUY    108 @ 420.50  stop 415.90  target 425.05  [orb15: ORB15 up]",
-  "09:35  SKIP  DRREDDY     orb15     ORB15 up: max 3 trades a day",
-  "09:35  CLOSE HCLTECH     stop       @ 1585.20  net Rs -608 [gap_go] (charges 77)",
-  "09:35  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  HCLTECH     orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
   "09:50  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day",
   "09:50  OPEN  ADANIENT    SHORT   25 @ 2505.00  stop 2524.85  target 2465.40  [orb30_2r: ORB30 down]",
   "09:50  CLOSE BSE         target     @ 4075.45  net Rs +276 [orb15] (charges 82)",
@@ -296,7 +306,19 @@
   "10:20  OPEN  BSE         SHORT    7 @ 4019.00  stop 4084.35  target 3953.70  [orb60: ORB60 down]",
   "10:20  OPEN  COALINDIA   SHORT  255 @ 390.85  stop 391.75  target 389.05  [vwap: VWAP loss]",
   "10:20  OPEN  KOTAKBANK   SHORT  163 @ 512.60  stop 515.65  target 509.60  [orb60: ORB60 down]",
-  "10:20  OPEN  TRENT       SHORT   15 @ 3229.80  stop 3262.00  target 3197.60  [orb60: ORB60 down]"
+  "10:20  OPEN  TRENT       SHORT   15 @ 3229.80  stop 3262.00  target 3197.60  [orb60: ORB60 down]",
+  "10:25  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day",
+  "10:25  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:25  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:25  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
+  "10:25  OPEN  TMPV        SHORT  387 @ 258.35  stop 259.55  target 255.95  [vwap: VWAP loss]",
+  "10:30  OPEN  EICHERMOT   BUY     12 @ 8238.00  stop 8215.50  target 8283.00  [vwap: VWAP reclaim]",
+  "10:30  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
+  "10:30  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day",
+  "10:30  SKIP  ONGC        orb30_2r  ORB30 up: max 3 trades a day",
+  "10:30  SKIP  ONGC        orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 482,
  "all_wins": 256,
@@ -904,7 +926,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 1,
+   "open": 3,
    "all_trades": 69,
    "all_wins": 29,
    "all_net": -4208

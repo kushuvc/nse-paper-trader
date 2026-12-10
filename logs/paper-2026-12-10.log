@@ -112,3 +112,15 @@ NSE's own daily file: latest saved is 2026-12-09
 10:20  OPEN  COALINDIA   SHORT  255 @ 390.85  stop 391.75  target 389.05  [vwap: VWAP loss]
 10:20  OPEN  KOTAKBANK   SHORT  163 @ 512.60  stop 515.65  target 509.60  [orb60: ORB60 down]
 10:20  OPEN  TRENT       SHORT   15 @ 3229.80  stop 3262.00  target 3197.60  [orb60: ORB60 down]
+10:25  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day
+10:25  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day
+10:25  OPEN  TMPV        SHORT  387 @ 258.35  stop 259.55  target 255.95  [vwap: VWAP loss]
+10:30  OPEN  EICHERMOT   BUY     12 @ 8238.00  stop 8215.50  target 8283.00  [vwap: VWAP reclaim]
+10:30  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day
+10:30  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day
+10:30  SKIP  ONGC        orb30_2r  ORB30 up: max 3 trades a day
+10:30  SKIP  ONGC        orb60     ORB60 up: max 3 trades a day
