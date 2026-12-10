@@ -64,3 +64,14 @@ NSE's own daily file: latest saved is 2026-12-09
 09:40  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  ADANIENT    SHORT   25 @ 2505.00  stop 2524.85  target 2465.40  [orb30_2r: ORB30 down]
+09:50  CLOSE BSE         target     @ 4075.45  net Rs +276 [orb15] (charges 82)
+09:50  OPEN  BSE         SHORT   10 @ 4075.00  stop 4121.75  target 3981.60  [orb30_2r: ORB30 down]
+09:50  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  HINDALCO    SHORT   68 @ 920.30  stop 927.55  target 905.80  [orb30_2r: ORB30 down]
+09:50  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day
