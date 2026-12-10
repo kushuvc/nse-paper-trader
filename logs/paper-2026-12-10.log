@@ -212,3 +212,15 @@ NSE's own daily file: latest saved is 2026-12-09
 15:15  CLOSE HINDALCO    square-off @ 911.45  net Rs +511 [orb30_2r] (charges 66)
 15:15  CLOSE KOTAKBANK   square-off @ 510.00  net Rs +314 [orb60] (charges 77)
 15:15  CLOSE TRENT       square-off @ 3247.90  net Rs -342 [orb60] (charges 51)
+15:20  SKIP  AXISBANK    vwap      VWAP reclaim: past square-off
+15:20  SKIP  BAJAJFINSV  vwap      VWAP reclaim: past square-off
+15:20  SKIP  TITAN       vwap      VWAP reclaim: past square-off
+2026-12-10: 17 closed (7 won), 0 still open, net Rs -2364 after charges
+  orb15     3 trades, net Rs -831
+  orb30_2r  3 trades, net Rs +334
+  orb60     3 trades, net Rs -133
+  gap_go    2 trades, net Rs -196
+  gap_fade  0 trades, net Rs +0
+  vwap      3 trades, net Rs -1330
+  trap90    3 trades, net Rs -208
+  learner   0 trades, net Rs +0
