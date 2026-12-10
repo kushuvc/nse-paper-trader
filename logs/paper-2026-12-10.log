@@ -179,3 +179,6 @@ NSE's own daily file: latest saved is 2026-12-09
 12:45  SKIP  LT          vwap      VWAP reclaim: max 3 trades a day
 12:45  SKIP  TMPV        orb60     ORB60 up: max 3 trades a day
 12:50  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day
+13:00  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day
+13:05  SKIP  ADANIENT    vwap      VWAP reclaim: max 3 trades a day
+13:05  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day
