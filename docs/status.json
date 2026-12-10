@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 10:10 IST",
- "updated_ts": 1796877658,
+ "updated": "2026-12-10 10:21 IST",
+ "updated_ts": 1796878260,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -67,6 +67,50 @@
    "target": 905.8,
    "entry_time": "09:50",
    "note": "ORB30 down"
+  },
+  "orb60|BSE": {
+   "strategy": "orb60",
+   "symbol": "BSE",
+   "side": -1,
+   "qty": 7,
+   "entry": 4019.0,
+   "stop": 4084.35,
+   "target": 3953.7,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
+  },
+  "vwap|COALINDIA": {
+   "strategy": "vwap",
+   "symbol": "COALINDIA",
+   "side": -1,
+   "qty": 255,
+   "entry": 390.85,
+   "stop": 391.75,
+   "target": 389.05,
+   "entry_time": "10:20",
+   "note": "VWAP loss"
+  },
+  "orb60|KOTAKBANK": {
+   "strategy": "orb60",
+   "symbol": "KOTAKBANK",
+   "side": -1,
+   "qty": 163,
+   "entry": 512.6,
+   "stop": 515.65,
+   "target": 509.6,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
+  },
+  "orb60|TRENT": {
+   "strategy": "orb60",
+   "symbol": "TRENT",
+   "side": -1,
+   "qty": 15,
+   "entry": 3229.8,
+   "stop": 3262.0,
+   "target": 3197.6,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
   }
  },
  "closed": [
@@ -193,10 +237,6 @@
  ],
  "today_net": -505.0,
  "log": [
-  "09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:35  CLOSE AXISBANK    target     @ 1424.55  net Rs +2 [trap90] (charges 35)",
-  "09:35  CLOSE BSE         target     @ 4111.15  net Rs +1 [trap90] (charges 35)",
-  "09:35  OPEN  BSE         SHORT   24 @ 4092.00  stop 4108.60  target 4075.45  [orb15: ORB15 down]",
   "09:35  OPEN  BAJAJ-AUTO  BUY      9 @ 10327.00  stop 10279.50  target 10374.50  [orb15: ORB15 up]",
   "09:35  OPEN  BEL         BUY    108 @ 420.50  stop 415.90  target 425.05  [orb15: ORB15 up]",
   "09:35  SKIP  DRREDDY     orb15     ORB15 up: max 3 trades a day",
@@ -252,7 +292,11 @@
   "10:10  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 up: max 3 trades a day",
   "10:10  SKIP  ITC         orb15     ORB15 up: max 3 trades a day",
   "10:10  SKIP  ITC         orb30_2r  ORB30 up: max 3 trades a day",
-  "10:10  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day"
+  "10:10  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day",
+  "10:20  OPEN  BSE         SHORT    7 @ 4019.00  stop 4084.35  target 3953.70  [orb60: ORB60 down]",
+  "10:20  OPEN  COALINDIA   SHORT  255 @ 390.85  stop 391.75  target 389.05  [vwap: VWAP loss]",
+  "10:20  OPEN  KOTAKBANK   SHORT  163 @ 512.60  stop 515.65  target 509.60  [orb60: ORB60 down]",
+  "10:20  OPEN  TRENT       SHORT   15 @ 3229.80  stop 3262.00  target 3197.60  [orb60: ORB60 down]"
  ],
  "all_trades": 482,
  "all_wins": 256,
@@ -833,7 +877,7 @@
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 69,
    "all_wins": 34,
    "all_net": -7050
@@ -860,7 +904,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 1,
    "all_trades": 69,
    "all_wins": 29,
    "all_net": -4208
