@@ -189,3 +189,7 @@ NSE's own daily file: latest saved is 2026-12-09
 13:35  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day
 13:35  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day
 13:45  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day
+13:50  SKIP  INFY        vwap      VWAP loss: max 3 trades a day
+13:55  SKIP  BAJFINANCE  orb15     ORB15 down: max 3 trades a day
+13:55  SKIP  BAJFINANCE  orb30_2r  ORB30 down: max 3 trades a day
+13:55  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day
