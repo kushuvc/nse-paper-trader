@@ -161,3 +161,15 @@ Shift until 15:20 IST (started 12:26)
 NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
 0 new. 107 days saved, 2026-07-08 to 2026-12-09.
 Latest day, 2026-12-09: 1190 of 2797 shares rose (43.2%), Nifty 50 25,963 (+0.11%), 42.2% of the money traded was taken for delivery, India VIX 14.45.
+PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
+Learner: model from 82 days of history
+NSE's own daily file: latest saved is 2026-12-09
+12:27  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day
+12:27  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day
+12:27  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day
+12:27  CLOSE BAJAJ-AUTO  stop       @ 10279.50  net Rs -544 [orb15] (charges 80)
+12:27  CLOSE EICHERMOT   stop       @ 8215.50  net Rs -391 [vwap] (charges 82)
+12:27  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day
+12:27  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day
+12:30  SKIP  CIPLA       vwap      VWAP reclaim: max 3 trades a day
+12:35  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day
