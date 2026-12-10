@@ -151,3 +151,9 @@ NSE's own daily file: latest saved is 2026-12-09
 11:00  CLOSE BEL         stop       @ 415.90  net Rs -563 [orb15] (charges 48)
 11:00  SKIP  LT          vwap      VWAP reclaim: max 3 trades a day
 11:00  SKIP  MARUTI      vwap      VWAP reclaim: max 3 trades a day
+11:05  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day
+11:05  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day
+11:05  CLOSE COALINDIA   stop       @ 391.75  net Rs -352 [vwap] (charges 82)
+11:05  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day
+11:05  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day
+11:05  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day
