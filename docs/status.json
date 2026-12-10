@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 11:31 IST",
- "updated_ts": 1796882474,
+ "updated": "2026-12-10 11:41 IST",
+ "updated_ts": 1796883075,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -286,7 +286,6 @@
  ],
  "today_net": -2006.0,
  "log": [
-  "10:25  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day",
   "10:25  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
@@ -345,7 +344,8 @@
   "11:30  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
   "11:30  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day",
-  "11:30  SKIP  TCS         orb60     ORB60 up: max 3 trades a day"
+  "11:30  SKIP  TCS         orb60     ORB60 up: max 3 trades a day",
+  "11:40  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 485,
  "all_wins": 256,
