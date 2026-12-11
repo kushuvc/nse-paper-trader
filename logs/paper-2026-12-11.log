@@ -34,3 +34,13 @@ NSE's own daily file: latest saved is 2026-12-10
 11:50  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day
 12:05  SKIP  ASIANPAINT  vwap      VWAP reclaim: max 3 trades a day
 12:05  SKIP  GRASIM      vwap      VWAP reclaim: max 3 trades a day
+12:15  SKIP  COALINDIA   vwap      VWAP reclaim: max 3 trades a day
+2026-12-11: 7 closed (4 won), 15 still open, net Rs -1301 after charges
+  orb15     1 trades, net Rs +380
+  orb30_2r  0 trades, net Rs +0
+  orb60     0 trades, net Rs +0
+  gap_go    1 trades, net Rs -575
+  gap_fade  0 trades, net Rs +0
+  vwap      2 trades, net Rs -1110
+  trap90    3 trades, net Rs +4
+  learner   0 trades, net Rs +0
