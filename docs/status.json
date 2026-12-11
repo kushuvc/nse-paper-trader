@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 09:41 IST",
- "updated_ts": 1796962309,
+ "updated": "2026-12-11 09:51 IST",
+ "updated_ts": 1796962911,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -13,17 +13,6 @@
  ],
  "date": "2026-12-11",
  "open": {
-  "trap90|APOLLOHOSP": {
-   "strategy": "trap90",
-   "symbol": "APOLLOHOSP",
-   "side": 1,
-   "qty": 3,
-   "entry": 9369.5,
-   "stop": 9228.95,
-   "target": 9383.55,
-   "entry_time": "09:30",
-   "note": "tiny target, wide stop"
-  },
   "trap90|AXISBANK": {
    "strategy": "trap90",
    "symbol": "AXISBANK",
@@ -114,6 +103,67 @@
    "target": 2024.25,
    "entry_time": "09:35",
    "note": "ORB15 up"
+  },
+  "orb30_2r|COALINDIA": {
+   "strategy": "orb30_2r",
+   "symbol": "COALINDIA",
+   "side": 1,
+   "qty": 81,
+   "entry": 390.75,
+   "stop": 384.6,
+   "target": 402.95,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "orb30_2r|EICHERMOT": {
+   "strategy": "orb30_2r",
+   "symbol": "EICHERMOT",
+   "side": 1,
+   "qty": 3,
+   "entry": 8358.0,
+   "stop": 8199.5,
+   "target": 8675.0,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "learner|TATACONSUM": {
+   "strategy": "learner",
+   "symbol": "TATACONSUM",
+   "side": 1,
+   "qty": 21,
+   "entry": 1149.7,
+   "stop": 1126.15,
+   "target": 1196.7,
+   "entry_time": "09:50",
+   "note": "ORB30 up",
+   "via": "orb30_2r",
+   "setup": "long, before 10:30, with market, against gap, wide stop, after usual delivery, against yesterday's market",
+   "score": 0.083
+  },
+  "orb30_2r|TATACONSUM": {
+   "strategy": "orb30_2r",
+   "symbol": "TATACONSUM",
+   "side": 1,
+   "qty": 21,
+   "entry": 1149.7,
+   "stop": 1126.15,
+   "target": 1196.7,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "learner|TITAN": {
+   "strategy": "learner",
+   "symbol": "TITAN",
+   "side": 1,
+   "qty": 5,
+   "entry": 4770.0,
+   "stop": 4685.0,
+   "target": 4940.0,
+   "entry_time": "09:50",
+   "note": "ORB30 up",
+   "via": "orb30_2r",
+   "setup": "long, before 10:30, with market, against gap, wide stop, after usual delivery, against yesterday's market",
+   "score": 0.083
   }
  },
  "closed": [
@@ -156,27 +206,30 @@
    "net": -574.68,
    "r": -1.27,
    "mode": "live"
+  },
+  {
+   "strategy": "trap90",
+   "symbol": "APOLLOHOSP",
+   "side": 1,
+   "qty": 3,
+   "entry": 9369.5,
+   "stop": 9228.95,
+   "target": 9383.55,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop",
+   "date": "2026-12-11",
+   "exit": 9383.55,
+   "exit_time": "09:45",
+   "reason": "target",
+   "gross": 30.9,
+   "charges": 29.83,
+   "net": 1.07,
+   "r": 0.003,
+   "mode": "live"
   }
  ],
- "today_net": -573.0,
+ "today_net": -572.0,
  "log": [
-  "09:30  OPEN  ASIANPAINT  BUY     12 @ 2589.00  stop 2550.15  target 2592.90  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  AXISBANK    BUY     23 @ 1430.00  stop 1408.50  target 1432.15  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  BSE         SHORT   25 @ 3979.90  stop 3998.00  target 3943.70  [gap_go: gap -1.1% and go]",
-  "09:30  SKIP  BAJAJ-AUTO  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BAJFINANCE  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BAJAJFINSV  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BEL         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BHARTIARTL  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  CIPLA       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  COALINDIA   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  DRREDDY     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  GRASIM      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  HCLTECH     SHORT   19 @ 1539.20  stop 1564.95  target 1487.80  [gap_go: gap -1.0% and go]",
-  "09:30  SKIP  HDFCBANK    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  HDFCLIFE    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  HINDALCO    BUY     74 @ 898.20  stop 891.45  target 911.00  [learner via gap_fade, expects +0.11R: long, before 10:30, with market, against gap, normal stop, after usual delivery, against yesterday's market]",
   "09:30  OPEN  HINDALCO    BUY     74 @ 898.20  stop 891.45  target 911.00  [gap_fade: gap -1.5% fading]",
   "09:30  SKIP  HINDALCO    trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  HINDUNILVR  trap90    tiny target, wide stop: max 3 trades a day",
@@ -219,12 +272,50 @@
   "09:40  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  RELIANCE    orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day"
+  "09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
+  "09:45  CLOSE APOLLOHOSP  target     @ 9383.55  net Rs +1 [trap90] (charges 30)",
+  "09:45  SKIP  APOLLOHOSP  orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  CIPLA       orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  COALINDIA   BUY     81 @ 390.75  stop 384.60  target 402.95  [orb30_2r: ORB30 up]",
+  "09:50  OPEN  EICHERMOT   BUY      3 @ 8358.00  stop 8199.50  target 8675.00  [orb30_2r: ORB30 up]",
+  "09:50  SKIP  ETERNAL     orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  TATACONSUM  BUY     21 @ 1149.70  stop 1126.15  target 1196.70  [learner via orb30_2r, expects +0.08R: long, before 10:30, with market, against gap, wide stop, after usual delivery, against yesterday's market]",
+  "09:50  OPEN  TATACONSUM  BUY     21 @ 1149.70  stop 1126.15  target 1196.70  [orb30_2r: ORB30 up]",
+  "09:50  SKIP  TMPV        orb15     ORB15 up: max 3 trades a day",
+  "09:50  SKIP  TMPV        orb30_2r  ORB30 up: max 3 trades a day",
+  "09:50  SKIP  TATASTEEL   orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  TITAN       BUY      5 @ 4770.00  stop 4685.00  target 4940.00  [learner via orb30_2r, expects +0.08R: long, before 10:30, with market, against gap, wide stop, after usual delivery, against yesterday's market]",
+  "09:50  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day"
  ],
- "all_trades": 495,
- "all_wins": 260,
- "all_net": -21889.0,
+ "all_trades": 496,
+ "all_wins": 261,
+ "all_net": -21887.0,
  "recent": [
+  {
+   "date": "2026-12-11",
+   "symbol": "APOLLOHOSP",
+   "strategy": "trap90",
+   "side": "1",
+   "qty": "3",
+   "entry_time": "09:30",
+   "entry": "9369.5",
+   "stop": "9228.95",
+   "target": "9383.55",
+   "exit_time": "09:45",
+   "exit": "9383.55",
+   "reason": "target",
+   "gross": "30.9",
+   "charges": "29.83",
+   "net": "1.07",
+   "r": "0.003",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-11",
    "symbol": "BSE",
@@ -728,27 +819,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-09",
-   "symbol": "AXISBANK",
-   "strategy": "orb60",
-   "side": "-1",
-   "qty": "45",
-   "entry_time": "10:20",
-   "entry": "1422.0",
-   "stop": "1432.9",
-   "target": "1411.1",
-   "exit_time": "15:15",
-   "exit": "1421.9",
-   "reason": "square-off",
-   "gross": "-21.1",
-   "charges": "67.85",
-   "net": "-88.95",
-   "r": "-0.181",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -776,7 +846,7 @@
   "2026-12-08": -6184.0,
   "2026-12-09": -1538.0,
   "2026-12-10": -2363.0,
-  "2026-12-11": -574.0
+  "2026-12-11": -573.0
  },
  "by_strategy": {
   "orb15": {
@@ -792,7 +862,7 @@
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 72,
    "all_wins": 33,
    "all_net": -4456
@@ -835,12 +905,12 @@
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
-   "today_trades": 1,
-   "today_net": 1,
-   "open": 2,
-   "all_trades": 73,
-   "all_wins": 63,
-   "all_net": -4219
+   "today_trades": 2,
+   "today_net": 2,
+   "open": 1,
+   "all_trades": 74,
+   "all_wins": 64,
+   "all_net": -4218
   },
   "learner": {
    "desc": "takes only the signals last night's model expects to profit",
@@ -1198,9 +1268,9 @@
    },
    "trap90": {
     "days": 25,
-    "trades": 73,
-    "net": -4219,
-    "per_trade": -58,
+    "trades": 74,
+    "net": -4218,
+    "per_trade": -57,
     "t": -3.15,
     "drawdown": -4268,
     "passed": 1,
@@ -1217,13 +1287,13 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "73 of 150 trades"
+      "now": "74 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -58 a trade"
+      "now": "Rs -57 a trade"
      },
      {
       "id": "luck",
@@ -1235,7 +1305,7 @@
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1627 then Rs -2592"
+      "now": "Rs -1626 then Rs -2592"
      },
      {
       "id": "drawdown",

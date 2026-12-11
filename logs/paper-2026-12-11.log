@@ -74,3 +74,20 @@ NSE's own daily file: latest saved is 2026-12-10
 09:40  SKIP  RELIANCE    orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day
+09:45  CLOSE APOLLOHOSP  target     @ 9383.55  net Rs +1 [trap90] (charges 30)
+09:45  SKIP  APOLLOHOSP  orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  CIPLA       orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  LT          orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  COALINDIA   BUY     81 @ 390.75  stop 384.60  target 402.95  [orb30_2r: ORB30 up]
+09:50  OPEN  EICHERMOT   BUY      3 @ 8358.00  stop 8199.50  target 8675.00  [orb30_2r: ORB30 up]
+09:50  SKIP  ETERNAL     orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  TATACONSUM  BUY     21 @ 1149.70  stop 1126.15  target 1196.70  [learner via orb30_2r, expects +0.08R: long, before 10:30, with market, against gap, wide stop, after usual delivery, against yesterday's market]
+09:50  OPEN  TATACONSUM  BUY     21 @ 1149.70  stop 1126.15  target 1196.70  [orb30_2r: ORB30 up]
+09:50  SKIP  TMPV        orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  TMPV        orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  TATASTEEL   orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  TITAN       BUY      5 @ 4770.00  stop 4685.00  target 4940.00  [learner via orb30_2r, expects +0.08R: long, before 10:30, with market, against gap, wide stop, after usual delivery, against yesterday's market]
+09:50  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day
