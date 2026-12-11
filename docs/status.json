@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 10:21 IST",
- "updated_ts": 1796964717,
+ "updated": "2026-12-11 10:31 IST",
+ "updated_ts": 1796965319,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -186,6 +186,17 @@
    "target": 398.4,
    "entry_time": "10:20",
    "note": "VWAP loss"
+  },
+  "orb60|ADANIENT": {
+   "strategy": "orb60",
+   "symbol": "ADANIENT",
+   "side": -1,
+   "qty": 28,
+   "entry": 2468.5,
+   "stop": 2485.95,
+   "target": 2451.1,
+   "entry_time": "10:25",
+   "note": "ORB60 down"
   }
  },
  "closed": [
@@ -272,13 +283,6 @@
  ],
  "today_net": -571.0,
  "log": [
-  "09:30  SKIP  TRENT       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:35  CLOSE ASIANPAINT  target     @ 2592.90  net Rs +1 [trap90] (charges 33)",
-  "09:35  CLOSE BSE         stop       @ 3998.00  net Rs -575 [gap_go] (charges 82)",
-  "09:35  OPEN  BSE         BUY     21 @ 4006.10  stop 3982.75  target 4029.45  [orb15: ORB15 up]",
-  "09:35  OPEN  BAJAJ-AUTO  BUY      9 @ 10277.00  stop 10222.00  target 10332.00  [orb15: ORB15 up]",
-  "09:35  OPEN  BHARTIARTL  BUY     28 @ 2006.70  stop 1989.10  target 2024.25  [orb15: ORB15 up]",
   "09:35  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day",
   "09:35  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day",
   "09:35  SKIP  M&M         orb15     ORB15 up: max 3 trades a day",
@@ -331,7 +335,14 @@
   "10:20  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day",
   "10:20  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  OPEN  AXISBANK    BUY     54 @ 1434.50  stop 1425.35  target 1443.65  [orb60: ORB60 up]",
-  "10:20  OPEN  ETERNAL     SHORT  227 @ 402.80  stop 405.00  target 398.40  [vwap: VWAP loss]"
+  "10:20  OPEN  ETERNAL     SHORT  227 @ 402.80  stop 405.00  target 398.40  [vwap: VWAP loss]",
+  "10:25  OPEN  ADANIENT    SHORT   28 @ 2468.50  stop 2485.95  target 2451.10  [orb60: ORB60 down]",
+  "10:25  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day",
+  "10:25  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:25  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day",
+  "10:25  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day",
+  "10:25  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 497,
  "all_wins": 262,
@@ -913,7 +924,7 @@
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 2,
+   "open": 3,
    "all_trades": 72,
    "all_wins": 35,
    "all_net": -7183
