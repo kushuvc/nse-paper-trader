@@ -58,3 +58,19 @@ NSE's own daily file: latest saved is 2026-12-10
 09:30  SKIP  TITAN       gap_go    gap -1.3% and go: max 3 trades a day
 09:30  SKIP  TRENT       trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day
+09:35  CLOSE ASIANPAINT  target     @ 2592.90  net Rs +1 [trap90] (charges 33)
+09:35  CLOSE BSE         stop       @ 3998.00  net Rs -575 [gap_go] (charges 82)
+09:35  OPEN  BSE         BUY     21 @ 4006.10  stop 3982.75  target 4029.45  [orb15: ORB15 up]
+09:35  OPEN  BAJAJ-AUTO  BUY      9 @ 10277.00  stop 10222.00  target 10332.00  [orb15: ORB15 up]
+09:35  OPEN  BHARTIARTL  BUY     28 @ 2006.70  stop 1989.10  target 2024.25  [orb15: ORB15 up]
+09:35  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  M&M         orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  RELIANCE    orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day
