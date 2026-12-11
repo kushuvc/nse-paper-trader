@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 11:02 IST",
- "updated_ts": 1796967124,
+ "updated": "2026-12-11 11:12 IST",
+ "updated_ts": 1796967726,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -323,15 +323,6 @@
  ],
  "today_net": -1681.0,
  "log": [
-  "10:00  SKIP  HINDALCO    orb15     ORB15 up: max 3 trades a day",
-  "10:00  SKIP  HINDALCO    learner   via orb30_2r (expects +0.08R): already holding this stock",
-  "10:00  SKIP  HINDALCO    orb30_2r  ORB30 up: max 3 trades a day",
-  "10:00  SKIP  JIOFIN      learner   via orb30_2r (expects +0.08R): max 3 trades a day",
-  "10:00  SKIP  JIOFIN      orb30_2r  ORB30 up: max 3 trades a day",
-  "10:00  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day",
-  "10:05  SKIP  ADANIENT    orb15     ORB15 up: max 3 trades a day",
-  "10:05  SKIP  ADANIENT    orb30_2r  ORB30 up: max 3 trades a day",
-  "10:15  SKIP  BEL         orb15     ORB15 up: max 3 trades a day",
   "10:15  SKIP  BEL         orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  OPEN  ADANIPORTS  SHORT   53 @ 1867.60  stop 1876.55  target 1858.65  [orb60: ORB60 down]",
   "10:20  CLOSE AXISBANK    target     @ 1432.15  net Rs +1 [trap90] (charges 35)",
@@ -382,7 +373,16 @@
   "11:00  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day",
   "11:00  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day",
   "11:00  SKIP  RELIANCE    vwap      VWAP reclaim: max 3 trades a day",
-  "11:00  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day"
+  "11:00  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day",
+  "11:05  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day",
+  "11:05  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day",
+  "11:05  SKIP  MARUTI      vwap      VWAP reclaim: max 3 trades a day",
+  "11:05  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day",
+  "11:05  SKIP  TMPV        orb60     ORB60 up: max 3 trades a day",
+  "11:10  SKIP  BSE         learner   via orb30_2r (expects +0.06R): max 3 trades a day",
+  "11:10  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day",
+  "11:10  SKIP  BSE         orb60     ORB60 up: max 3 trades a day",
+  "11:10  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 499,
  "all_wins": 262,
