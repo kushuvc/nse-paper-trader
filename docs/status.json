@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 13:46 IST",
- "updated_ts": 1796976973,
+ "updated": "2026-12-11 13:56 IST",
+ "updated_ts": 1796977574,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -377,9 +377,6 @@
  ],
  "today_net": -1273.0,
  "log": [
-  "11:50  SKIP  LT          vwap      VWAP reclaim: max 3 trades a day",
-  "11:50  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day",
-  "12:05  SKIP  ASIANPAINT  vwap      VWAP reclaim: max 3 trades a day",
   "12:05  SKIP  GRASIM      vwap      VWAP reclaim: max 3 trades a day",
   "12:15  SKIP  COALINDIA   vwap      VWAP reclaim: max 3 trades a day",
   "12:20  CLOSE ADANIPORTS  stop       @ 1876.55  net Rs -596 [orb60] (charges 82)",
@@ -436,7 +433,10 @@
   "13:35  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day",
   "13:40  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
   "13:45  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
-  "13:45  SKIP  TCS         vwap      VWAP loss: max 3 trades a day"
+  "13:45  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
+  "13:50  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day",
+  "13:50  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
+  "13:55  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 505,
  "all_wins": 266,
