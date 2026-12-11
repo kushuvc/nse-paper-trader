@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 13:06 IST",
- "updated_ts": 1796974565,
+ "updated": "2026-12-11 13:16 IST",
+ "updated_ts": 1796975167,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -377,9 +377,6 @@
  ],
  "today_net": -1273.0,
  "log": [
-  "11:41  SKIP  HDFCBANK    vwap      VWAP reclaim: max 3 trades a day",
-  "11:41  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day",
-  "11:45  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day",
   "11:45  SKIP  HDFCBANK    orb15     ORB15 up: max 3 trades a day",
   "11:45  SKIP  HDFCBANK    orb30_2r  ORB30 up: max 3 trades a day",
   "11:45  SKIP  INDIGO      vwap      VWAP reclaim: max 3 trades a day",
@@ -436,7 +433,10 @@
   "13:00  SKIP  INDIGO      orb30_2r  ORB30 up: max 3 trades a day",
   "13:00  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day",
   "13:00  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day",
-  "13:05  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day"
+  "13:05  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
+  "13:10  SKIP  TATASTEEL   orb30_2r  ORB30 up: max 3 trades a day",
+  "13:10  SKIP  TATASTEEL   orb60     ORB60 up: max 3 trades a day",
+  "13:15  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 505,
  "all_wins": 266,
