@@ -123,3 +123,12 @@ NSE's own daily file: latest saved is 2026-12-10
 10:25  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day
 10:25  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day
 10:25  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day
+10:35  OPEN  BAJAJ-AUTO  BUY      9 @ 10280.00  stop 10238.00  target 10364.00  [vwap: VWAP reclaim]
+10:35  OPEN  CIPLA       BUY     66 @ 1498.10  stop 1493.80  target 1506.70  [vwap: VWAP reclaim]
+10:35  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day
+10:35  SKIP  TCS         vwap      VWAP loss: max 3 trades a day
+10:40  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day
+10:40  CLOSE BAJAJ-AUTO  stop       @ 10238.00  net Rs -495 [vwap] (charges 80)
+10:40  CLOSE ETERNAL     stop       @ 405.00  net Rs -616 [vwap] (charges 79)
+10:40  SKIP  INFY        vwap      VWAP loss: max 3 trades a day
+10:40  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day
