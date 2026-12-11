@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 11:22 IST",
- "updated_ts": 1796968328,
+ "updated": "2026-12-11 11:32 IST",
+ "updated_ts": 1796968930,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -332,10 +332,6 @@
  ],
  "today_net": -1301.0,
  "log": [
-  "10:25  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day",
-  "10:25  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day",
-  "10:25  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day",
-  "10:35  OPEN  BAJAJ-AUTO  BUY      9 @ 10280.00  stop 10238.00  target 10364.00  [vwap: VWAP reclaim]",
   "10:35  OPEN  CIPLA       BUY     66 @ 1498.10  stop 1493.80  target 1506.70  [vwap: VWAP reclaim]",
   "10:35  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day",
   "10:35  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
@@ -391,7 +387,11 @@
   "11:15  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day",
   "11:15  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day",
   "11:15  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
-  "11:15  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day"
+  "11:15  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
+  "11:25  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  CIPLA       orb30_2r  ORB30 up: max 3 trades a day",
+  "11:30  SKIP  CIPLA       orb60     ORB60 up: max 3 trades a day",
+  "11:30  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 500,
  "all_wins": 263,
