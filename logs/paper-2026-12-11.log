@@ -108,3 +108,11 @@ NSE's own daily file: latest saved is 2026-12-10
 10:00  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day
 10:05  SKIP  ADANIENT    orb15     ORB15 up: max 3 trades a day
 10:05  SKIP  ADANIENT    orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  BEL         orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  BEL         orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  ADANIPORTS  SHORT   53 @ 1867.60  stop 1876.55  target 1858.65  [orb60: ORB60 down]
+10:20  CLOSE AXISBANK    target     @ 1432.15  net Rs +1 [trap90] (charges 35)
+10:20  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  AXISBANK    BUY     54 @ 1434.50  stop 1425.35  target 1443.65  [orb60: ORB60 up]
+10:20  OPEN  ETERNAL     SHORT  227 @ 402.80  stop 405.00  target 398.40  [vwap: VWAP loss]
