@@ -72,3 +72,9 @@ NSE's own daily file: latest saved is 2026-12-10
 12:40  SKIP  SBIN        orb15     ORB15 up: max 3 trades a day
 12:40  SKIP  SBIN        orb30_2r  ORB30 up: max 3 trades a day
 12:45  SKIP  SBIN        orb60     ORB60 up: max 3 trades a day
+12:50  SKIP  BAJAJ-AUTO  orb60     ORB60 up: max 3 trades a day
+12:50  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day
+12:50  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day
+12:50  SKIP  ULTRACEMCO  vwap      VWAP reclaim: max 3 trades a day
+12:55  CLOSE BAJAJ-AUTO  target     @ 10332.00  net Rs +378 [orb15] (charges 80)
+12:55  SKIP  M&M         orb60     ORB60 up: max 3 trades a day
