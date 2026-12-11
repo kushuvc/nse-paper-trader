@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 10:01 IST",
- "updated_ts": 1796963513,
+ "updated": "2026-12-11 10:11 IST",
+ "updated_ts": 1796964115,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -230,8 +230,6 @@
  ],
  "today_net": -572.0,
  "log": [
-  "09:30  SKIP  POWERGRID   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  RELIANCE    trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  SBILIFE     trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  SBIN        trap90    tiny target, wide stop: max 3 trades a day",
@@ -289,7 +287,9 @@
   "10:00  SKIP  HINDALCO    orb30_2r  ORB30 up: max 3 trades a day",
   "10:00  SKIP  JIOFIN      learner   via orb30_2r (expects +0.08R): max 3 trades a day",
   "10:00  SKIP  JIOFIN      orb30_2r  ORB30 up: max 3 trades a day",
-  "10:00  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day"
+  "10:00  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day",
+  "10:05  SKIP  ADANIENT    orb15     ORB15 up: max 3 trades a day",
+  "10:05  SKIP  ADANIENT    orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 496,
  "all_wins": 261,
