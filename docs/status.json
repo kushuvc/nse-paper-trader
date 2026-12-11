@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11 15:16 IST",
- "updated_ts": 1796982390,
- "in_session": true,
+ "updated": "2026-12-11 15:20 IST",
+ "updated_ts": 1796982647,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -466,7 +466,6 @@
  ],
  "today_net": -430.0,
  "log": [
-  "12:40  CLOSE AXISBANK    target     @ 1443.65  net Rs +388 [orb60] (charges 75)",
   "12:40  SKIP  BAJAJ-AUTO  learner   via orb30_2r (expects +0.06R): max 3 trades a day",
   "12:40  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 up: max 3 trades a day",
   "12:40  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
@@ -525,7 +524,8 @@
   "15:15  CLOSE INFY        square-off @ 1207.00  net Rs -90 [gap_go] (charges 49)",
   "15:15  CLOSE TATACONSUM  square-off @ 1142.50  net Rs -186 [learner] (charges 26)",
   "15:15  CLOSE TATACONSUM  square-off @ 1142.50  net Rs -186 [orb30_2r] (charges 26)",
-  "15:15  CLOSE TITAN       square-off @ 4786.80  net Rs +49 [learner] (charges 25)"
+  "15:15  CLOSE TITAN       square-off @ 4786.80  net Rs +49 [learner] (charges 25)",
+  "15:20  SKIP  EICHERMOT   vwap      VWAP reclaim: past square-off"
  ],
  "all_trades": 515,
  "all_wins": 271,
