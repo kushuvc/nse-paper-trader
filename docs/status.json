@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 14:16 IST",
- "updated_ts": 1796978779,
+ "updated": "2026-12-11 14:26 IST",
+ "updated_ts": 1796979381,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -386,9 +386,6 @@
  ],
  "today_net": -864.0,
  "log": [
-  "12:20  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day",
-  "12:20  CLOSE CIPLA       target     @ 1506.70  net Rs +446 [vwap] (charges 82)",
-  "12:20  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day",
   "12:20  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
   "12:20  SKIP  INDIGO      vwap      VWAP reclaim: max 3 trades a day",
   "12:20  SKIP  LT          learner   via orb30_2r (expects +0.06R): max 3 trades a day",
@@ -445,7 +442,10 @@
   "14:10  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day",
   "14:15  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day",
   "14:15  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day",
-  "14:15  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day"
+  "14:15  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day",
+  "14:20  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day",
+  "14:20  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day",
+  "14:25  SKIP  INFY        vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 506,
  "all_wins": 267,
