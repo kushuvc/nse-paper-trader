@@ -36,3 +36,23 @@ Shift until 15:20 IST (started 12:15)
 NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
 0 new. 108 days saved, 2026-07-08 to 2026-12-10.
 Latest day, 2026-12-10: 870 of 2788 shares rose (31.7%), Nifty 50 25,719 (-0.94%), 41.7% of the money traded was taken for delivery, India VIX 14.52.
+PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
+Learner: model from 82 days of history
+NSE's own daily file: latest saved is 2026-12-10
+12:20  CLOSE ADANIPORTS  stop       @ 1876.55  net Rs -596 [orb60] (charges 82)
+12:20  SKIP  BAJAJFINSV  orb15     ORB15 up: max 3 trades a day
+12:20  SKIP  BAJAJFINSV  learner   via orb30_2r (expects +0.06R): max 3 trades a day
+12:20  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: max 3 trades a day
+12:20  SKIP  BAJAJFINSV  orb60     ORB60 up: max 3 trades a day
+12:20  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day
+12:20  CLOSE CIPLA       target     @ 1506.70  net Rs +446 [vwap] (charges 82)
+12:20  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day
+12:20  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day
+12:20  SKIP  INDIGO      vwap      VWAP reclaim: max 3 trades a day
+12:20  SKIP  LT          learner   via orb30_2r (expects +0.06R): max 3 trades a day
+12:20  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day
+12:25  CLOSE ADANIENT    stop       @ 2485.95  net Rs -588 [orb60] (charges 72)
+12:25  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day
+12:25  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day
+12:25  SKIP  LT          orb60     ORB60 up: max 3 trades a day
+12:25  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day
