@@ -132,3 +132,17 @@ NSE's own daily file: latest saved is 2026-12-10
 10:40  CLOSE ETERNAL     stop       @ 405.00  net Rs -616 [vwap] (charges 79)
 10:40  SKIP  INFY        vwap      VWAP loss: max 3 trades a day
 10:40  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day
+10:45  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day
+10:45  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day
+10:45  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day
+10:45  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day
+10:45  SKIP  ONGC        orb30_2r  ORB30 up: max 3 trades a day
+10:45  SKIP  ONGC        orb60     ORB60 up: max 3 trades a day
+10:50  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day
+10:50  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day
+10:50  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day
