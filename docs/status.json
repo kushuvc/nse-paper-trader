@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 14:26 IST",
- "updated_ts": 1796979381,
+ "updated": "2026-12-11 14:36 IST",
+ "updated_ts": 1796979983,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -386,8 +386,6 @@
  ],
  "today_net": -864.0,
  "log": [
-  "12:20  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
-  "12:20  SKIP  INDIGO      vwap      VWAP reclaim: max 3 trades a day",
   "12:20  SKIP  LT          learner   via orb30_2r (expects +0.06R): max 3 trades a day",
   "12:20  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day",
   "12:25  CLOSE ADANIENT    stop       @ 2485.95  net Rs -588 [orb60] (charges 72)",
@@ -445,7 +443,9 @@
   "14:15  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day",
   "14:20  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day",
   "14:20  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day",
-  "14:25  SKIP  INFY        vwap      VWAP loss: max 3 trades a day"
+  "14:25  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
+  "14:30  SKIP  ADANIENT    vwap      VWAP loss: max 3 trades a day",
+  "14:30  SKIP  TCS         vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 506,
  "all_wins": 267,
