@@ -6,3 +6,7 @@ Latest day, 2026-12-10: 870 of 2788 shares rose (31.7%), Nifty 50 25,719 (-0.94%
 PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
 Learner: model from 82 days of history
 NSE's own daily file: latest saved is 2026-12-10
+Shift until 12:15 IST (started 06:01)
+NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
+0 new. 108 days saved, 2026-07-08 to 2026-12-10.
+Latest day, 2026-12-10: 870 of 2788 shares rose (31.7%), Nifty 50 25,719 (-0.94%), 41.7% of the money traded was taken for delivery, India VIX 14.52.
