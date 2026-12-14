@@ -94,3 +94,19 @@ NSE's own daily file: latest saved is 2026-12-11
 10:10  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day
 10:10  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day
 10:10  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  HCLTECH     orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  JSWSTEEL    orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  JSWSTEEL    orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day
+10:20  CLOSE HDFCLIFE    target     @ 605.55  net Rs +416 [orb15] (charges 58)
+10:20  OPEN  HDFCLIFE    BUY     51 @ 607.25  stop 597.50  target 617.00  [orb60: ORB60 up]
+10:20  OPEN  HINDALCO    BUY     49 @ 925.75  stop 915.70  target 935.75  [orb60: ORB60 up]
+10:20  OPEN  JSWSTEEL    BUY     55 @ 1317.30  stop 1308.25  target 1326.35  [orb60: ORB60 up]
+10:20  OPEN  MARUTI      BUY      4 @ 13596.00  stop 13475.00  target 13838.00  [vwap: VWAP reclaim]
+10:20  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day
+10:20  OPEN  RELIANCE    BUY     77 @ 1287.00  stop 1283.55  target 1293.80  [vwap: VWAP reclaim]
+10:20  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day
+10:20  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day
+10:20  OPEN  SUNPHARMA   BUY     32 @ 1980.00  stop 1964.80  target 2010.40  [vwap: VWAP reclaim]
