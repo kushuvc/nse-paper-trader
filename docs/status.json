@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 11:31 IST",
- "updated_ts": 1797228077,
+ "updated": "2026-12-14 11:41 IST",
+ "updated_ts": 1797228679,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -328,9 +328,6 @@
  ],
  "today_net": -286.0,
  "log": [
-  "10:15  SKIP  JSWSTEEL    orb15     ORB15 up: max 3 trades a day",
-  "10:15  SKIP  JSWSTEEL    orb30_2r  ORB30 up: max 3 trades a day",
-  "10:15  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day",
   "10:15  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  CLOSE HDFCLIFE    target     @ 605.55  net Rs +416 [orb15] (charges 58)",
   "10:20  OPEN  HDFCLIFE    BUY     51 @ 607.25  stop 597.50  target 617.00  [orb60: ORB60 up]",
@@ -387,7 +384,10 @@
   "11:20  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
   "11:25  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
   "11:25  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
-  "11:30  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day"
+  "11:30  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day",
+  "11:35  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
+  "11:35  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day",
+  "11:35  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 524,
  "all_wins": 277,

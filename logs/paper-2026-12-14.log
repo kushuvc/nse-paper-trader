@@ -155,3 +155,6 @@ NSE's own daily file: latest saved is 2026-12-11
 11:25  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day
 11:25  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day
 11:30  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day
+11:35  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day
+11:35  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day
+11:35  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day
