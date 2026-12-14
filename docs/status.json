@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 10:51 IST",
- "updated_ts": 1797225670,
+ "updated": "2026-12-14 11:01 IST",
+ "updated_ts": 1797226272,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -328,9 +328,6 @@
  ],
  "today_net": -286.0,
  "log": [
-  "10:05  OPEN  BAJAJFINSV  SHORT   23 @ 1877.10  stop 1897.95  target 1835.50  [learner via orb30_2r, expects +0.11R: short, before 10:30, with market, against gap, wide stop, after usual delivery, after a mixed market]",
-  "10:05  SKIP  BAJAJFINSV  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  SKIP  BEL         orb15     ORB15 down: max 3 trades a day",
   "10:05  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day",
   "10:05  SKIP  NESTLEIND   learner   via orb30_2r (expects +0.11R): max 3 trades a day",
   "10:05  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
@@ -387,7 +384,10 @@
   "10:40  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
   "10:45  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
   "10:45  CLOSE RELIANCE    stop       @ 1283.55  net Rs -387 [vwap] (charges 82)",
-  "10:50  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day"
+  "10:50  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day",
+  "10:55  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
+  "11:00  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day",
+  "11:00  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 524,
  "all_wins": 277,
