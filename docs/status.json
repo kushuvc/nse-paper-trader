@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 09:40 IST",
- "updated_ts": 1797221458,
+ "updated": "2026-12-14 09:51 IST",
+ "updated_ts": 1797222060,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -13,17 +13,6 @@
  ],
  "date": "2026-12-14",
  "open": {
-  "gap_go|SUNPHARMA": {
-   "strategy": "gap_go",
-   "symbol": "SUNPHARMA",
-   "side": 1,
-   "qty": 17,
-   "entry": 1986.0,
-   "stop": 1957.3,
-   "target": 2043.4,
-   "entry_time": "09:30",
-   "note": "gap +1.3% and go"
-  },
   "learner|TCS": {
    "strategy": "learner",
    "symbol": "TCS",
@@ -60,17 +49,6 @@
    "entry_time": "09:35",
    "note": "ORB15 down"
   },
-  "orb15|HCLTECH": {
-   "strategy": "orb15",
-   "symbol": "HCLTECH",
-   "side": 1,
-   "qty": 53,
-   "entry": 1544.3,
-   "stop": 1535.0,
-   "target": 1553.55,
-   "entry_time": "09:35",
-   "note": "ORB15 up"
-  },
   "orb15|HDFCLIFE": {
    "strategy": "orb15",
    "symbol": "HDFCLIFE",
@@ -81,6 +59,39 @@
    "target": 605.55,
    "entry_time": "09:35",
    "note": "ORB15 up"
+  },
+  "orb30_2r|ADANIPORTS": {
+   "strategy": "orb30_2r",
+   "symbol": "ADANIPORTS",
+   "side": -1,
+   "qty": 16,
+   "entry": 1864.0,
+   "stop": 1893.95,
+   "target": 1804.2,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
+  },
+  "orb30_2r|INFY": {
+   "strategy": "orb30_2r",
+   "symbol": "INFY",
+   "side": 1,
+   "qty": 32,
+   "entry": 1205.0,
+   "stop": 1189.55,
+   "target": 1235.8,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "orb30_2r|TECHM": {
+   "strategy": "orb30_2r",
+   "symbol": "TECHM",
+   "side": 1,
+   "qty": 35,
+   "entry": 960.95,
+   "stop": 947.0,
+   "target": 988.85,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
   }
  },
  "closed": [
@@ -143,9 +154,49 @@
    "net": 1.06,
    "r": 0.002,
    "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "HCLTECH",
+   "side": 1,
+   "qty": 53,
+   "entry": 1544.3,
+   "stop": 1535.0,
+   "target": 1553.55,
+   "entry_time": "09:35",
+   "note": "ORB15 up",
+   "date": "2026-12-14",
+   "exit": 1553.55,
+   "exit_time": "09:45",
+   "reason": "target",
+   "gross": 457.41,
+   "charges": 76.18,
+   "net": 381.23,
+   "r": 0.773,
+   "mode": "live"
+  },
+  {
+   "strategy": "gap_go",
+   "symbol": "SUNPHARMA",
+   "side": 1,
+   "qty": 17,
+   "entry": 1986.0,
+   "stop": 1957.3,
+   "target": 2043.4,
+   "entry_time": "09:30",
+   "note": "gap +1.3% and go",
+   "date": "2026-12-14",
+   "exit": 1957.3,
+   "exit_time": "09:45",
+   "reason": "stop",
+   "gross": -501.31,
+   "charges": 35.49,
+   "net": -536.8,
+   "r": -1.1,
+   "mode": "live"
   }
  ],
- "today_net": 3.0,
+ "today_net": -152.0,
  "log": [
   "09:30  OPEN  ADANIENT    BUY     13 @ 2496.60  stop 2459.15  target 2500.35  [trap90: tiny target, wide stop]",
   "09:30  OPEN  APOLLOHOSP  BUY      3 @ 9438.00  stop 9296.40  target 9452.15  [trap90: tiny target, wide stop]",
@@ -192,12 +243,65 @@
   "09:40  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  LT          orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day"
+  "09:40  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  BAJAJ-AUTO  orb15     ORB15 up: max 3 trades a day",
+  "09:45  CLOSE HCLTECH     target     @ 1553.55  net Rs +381 [orb15] (charges 76)",
+  "09:45  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day",
+  "09:45  CLOSE SUNPHARMA   stop       @ 1957.30  net Rs -537 [gap_go] (charges 35)",
+  "09:45  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  ADANIPORTS  SHORT   16 @ 1864.00  stop 1893.95  target 1804.20  [orb30_2r: ORB30 down]",
+  "09:50  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  HINDALCO    orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  INFY        BUY     32 @ 1205.00  stop 1189.55  target 1235.80  [orb30_2r: ORB30 up]",
+  "09:50  OPEN  TECHM       BUY     35 @ 960.95  stop 947.00  target 988.85  [orb30_2r: ORB30 up]",
+  "09:50  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day"
  ],
- "all_trades": 518,
- "all_wins": 274,
- "all_net": -21742.0,
+ "all_trades": 520,
+ "all_wins": 275,
+ "all_net": -21898.0,
  "recent": [
+  {
+   "date": "2026-12-14",
+   "symbol": "SUNPHARMA",
+   "strategy": "gap_go",
+   "side": "1",
+   "qty": "17",
+   "entry_time": "09:30",
+   "entry": "1986.0",
+   "stop": "1957.3",
+   "target": "2043.4",
+   "exit_time": "09:45",
+   "exit": "1957.3",
+   "reason": "stop",
+   "gross": "-501.31",
+   "charges": "35.49",
+   "net": "-536.8",
+   "r": "-1.1",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "HCLTECH",
+   "strategy": "orb15",
+   "side": "1",
+   "qty": "53",
+   "entry_time": "09:35",
+   "entry": "1544.3",
+   "stop": "1535.0",
+   "target": "1553.55",
+   "exit_time": "09:45",
+   "exit": "1553.55",
+   "reason": "target",
+   "gross": "457.41",
+   "charges": "76.18",
+   "net": "381.23",
+   "r": "0.773",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-14",
    "symbol": "BSE",
@@ -680,48 +784,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-11",
-   "symbol": "BSE",
-   "strategy": "gap_go",
-   "side": "-1",
-   "qty": "25",
-   "entry_time": "09:30",
-   "entry": "3979.9",
-   "stop": "3998.0",
-   "target": "3943.7",
-   "exit_time": "09:35",
-   "exit": "3998.0",
-   "reason": "stop",
-   "gross": "-492.39",
-   "charges": "82.29",
-   "net": "-574.68",
-   "r": "-1.27",
-   "mode": "live",
-   "via": "",
-   "setup": ""
-  },
-  {
-   "date": "2026-12-11",
-   "symbol": "ASIANPAINT",
-   "strategy": "trap90",
-   "side": "1",
-   "qty": "12",
-   "entry_time": "09:30",
-   "entry": "2589.0",
-   "stop": "2550.15",
-   "target": "2592.9",
-   "exit_time": "09:35",
-   "exit": "2592.9",
-   "reason": "target",
-   "gross": "34.36",
-   "charges": "32.97",
-   "net": "1.39",
-   "r": "0.003",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -750,23 +812,23 @@
   "2026-12-09": -1538.0,
   "2026-12-10": -2363.0,
   "2026-12-11": -431.0,
-  "2026-12-14": 3.0
+  "2026-12-14": -153.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 75,
-   "all_wins": 41,
-   "all_net": -2409
+   "today_trades": 1,
+   "today_net": 381,
+   "open": 2,
+   "all_trades": 76,
+   "all_wins": 42,
+   "all_net": -2028
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 75,
    "all_wins": 33,
    "all_net": -4928
@@ -782,12 +844,12 @@
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 1,
-   "all_trades": 62,
+   "today_trades": 1,
+   "today_net": -537,
+   "open": 0,
+   "all_trades": 63,
    "all_wins": 28,
-   "all_net": 1086
+   "all_net": 549
   },
   "gap_fade": {
    "desc": "gap >=1% that reverses: target yesterday's close",
@@ -841,11 +903,11 @@
   },
   "accounts": {
    "orb15": {
-    "days": 25,
-    "trades": 75,
-    "net": -2409,
-    "per_trade": -32,
-    "t": -0.92,
+    "days": 26,
+    "trades": 76,
+    "net": -2028,
+    "per_trade": -27,
+    "t": -0.82,
     "drawdown": -4689,
     "passed": 1,
     "of": 7,
@@ -855,31 +917,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "25 of 60 days"
+      "now": "26 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "75 of 150 trades"
+      "now": "76 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -32 a trade"
+      "now": "Rs -27 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.92"
+      "now": "t = -0.82"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1848 then Rs -561"
+      "now": "Rs -1461 then Rs -567"
      },
      {
       "id": "drawdown",
@@ -1006,11 +1068,11 @@
     ]
    },
    "gap_go": {
-    "days": 24,
-    "trades": 62,
-    "net": 1086,
-    "per_trade": 18,
-    "t": 0.08,
+    "days": 25,
+    "trades": 63,
+    "net": 549,
+    "per_trade": 9,
+    "t": -0.03,
     "drawdown": -3286,
     "passed": 2,
     "of": 7,
@@ -1020,31 +1082,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "24 of 60 days"
+      "now": "25 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "62 of 150 trades"
+      "now": "63 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": true,
-      "now": "Rs +18 a trade"
+      "now": "Rs +9 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = 0.08"
+      "now": "t = -0.03"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1998 then Rs +3084"
+      "now": "Rs -1998 then Rs +2547"
      },
      {
       "id": "drawdown",

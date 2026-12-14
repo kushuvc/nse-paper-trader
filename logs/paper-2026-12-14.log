@@ -51,3 +51,14 @@ NSE's own daily file: latest saved is 2026-12-11
 09:40  SKIP  LT          orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  BAJAJ-AUTO  orb15     ORB15 up: max 3 trades a day
+09:45  CLOSE HCLTECH     target     @ 1553.55  net Rs +381 [orb15] (charges 76)
+09:45  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day
+09:45  CLOSE SUNPHARMA   stop       @ 1957.30  net Rs -537 [gap_go] (charges 35)
+09:45  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  ADANIPORTS  SHORT   16 @ 1864.00  stop 1893.95  target 1804.20  [orb30_2r: ORB30 down]
+09:50  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  HINDALCO    orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  INFY        BUY     32 @ 1205.00  stop 1189.55  target 1235.80  [orb30_2r: ORB30 up]
+09:50  OPEN  TECHM       BUY     35 @ 960.95  stop 947.00  target 988.85  [orb30_2r: ORB30 up]
+09:50  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day
