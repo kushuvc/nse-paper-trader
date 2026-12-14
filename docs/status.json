@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14 15:16 IST",
- "updated_ts": 1797241596,
- "in_session": true,
+ "updated": "2026-12-14 15:20 IST",
+ "updated_ts": 1797241841,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -426,7 +426,6 @@
  ],
  "today_net": -3610.0,
  "log": [
-  "12:05  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
   "12:05  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
   "12:05  SKIP  M&M         vwap      VWAP loss: max 3 trades a day",
   "12:10  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
@@ -485,7 +484,8 @@
   "15:15  SKIP  TCS         orb15     ORB15 down: past square-off",
   "15:15  SKIP  TCS         orb30_2r  ORB30 down: past square-off",
   "15:15  SKIP  TCS         orb60     ORB60 down: past square-off",
-  "15:15  CLOSE TECHM       square-off @ 951.45  net Rs -381 [orb30_2r] (charges 35)"
+  "15:15  CLOSE TECHM       square-off @ 951.45  net Rs -381 [orb30_2r] (charges 35)",
+  "15:20  SKIP  ULTRACEMCO  vwap      VWAP loss: past square-off"
  ],
  "all_trades": 535,
  "all_wins": 279,

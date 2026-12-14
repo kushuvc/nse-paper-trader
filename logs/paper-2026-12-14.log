@@ -223,3 +223,13 @@ NSE's own daily file: latest saved is 2026-12-11
 15:15  SKIP  TCS         orb30_2r  ORB30 down: past square-off
 15:15  SKIP  TCS         orb60     ORB60 down: past square-off
 15:15  CLOSE TECHM       square-off @ 951.45  net Rs -381 [orb30_2r] (charges 35)
+15:20  SKIP  ULTRACEMCO  vwap      VWAP loss: past square-off
+2026-12-14: 20 closed (8 won), 0 still open, net Rs -3610 after charges
+  orb15     3 trades, net Rs +1178
+  orb30_2r  3 trades, net Rs -804
+  orb60     3 trades, net Rs -1161
+  gap_go    1 trades, net Rs -537
+  gap_fade  1 trades, net Rs -596
+  vwap      3 trades, net Rs -747
+  trap90    3 trades, net Rs +3
+  learner   3 trades, net Rs -946
