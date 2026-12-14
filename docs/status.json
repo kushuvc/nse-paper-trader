@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 11:51 IST",
- "updated_ts": 1797229280,
+ "updated": "2026-12-14 12:01 IST",
+ "updated_ts": 1797229882,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -328,12 +328,6 @@
  ],
  "today_net": -286.0,
  "log": [
-  "10:20  OPEN  HINDALCO    BUY     49 @ 925.75  stop 915.70  target 935.75  [orb60: ORB60 up]",
-  "10:20  OPEN  JSWSTEEL    BUY     55 @ 1317.30  stop 1308.25  target 1326.35  [orb60: ORB60 up]",
-  "10:20  OPEN  MARUTI      BUY      4 @ 13596.00  stop 13475.00  target 13838.00  [vwap: VWAP reclaim]",
-  "10:20  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day",
-  "10:20  OPEN  RELIANCE    BUY     77 @ 1287.00  stop 1283.55  target 1293.80  [vwap: VWAP reclaim]",
-  "10:20  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
   "10:20  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day",
   "10:20  OPEN  SUNPHARMA   BUY     32 @ 1980.00  stop 1964.80  target 2010.40  [vwap: VWAP reclaim]",
@@ -387,7 +381,13 @@
   "11:35  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
   "11:45  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day",
   "11:45  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day",
-  "11:50  SKIP  BHARTIARTL  vwap      VWAP loss: max 3 trades a day"
+  "11:50  SKIP  BHARTIARTL  vwap      VWAP loss: max 3 trades a day",
+  "11:55  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
+  "12:00  SKIP  AXISBANK    orb15     ORB15 down: max 3 trades a day",
+  "12:00  SKIP  KOTAKBANK   vwap      VWAP loss: max 3 trades a day",
+  "12:00  SKIP  LT          vwap      VWAP loss: max 3 trades a day",
+  "12:00  SKIP  ULTRACEMCO  learner   via orb60 (expects +0.07R): max 3 trades a day",
+  "12:00  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 524,
  "all_wins": 277,
