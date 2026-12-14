@@ -182,3 +182,8 @@ NSE's own daily file: latest saved is 2026-12-11
 12:30  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day
 12:30  SKIP  BEL         vwap      VWAP reclaim: max 3 trades a day
 12:35  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day
+12:50  CLOSE JSWSTEEL    stop       @ 1308.25  net Rs -599 [orb60] (charges 73)
+12:55  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day
+12:55  SKIP  LT          vwap      VWAP loss: max 3 trades a day
+12:55  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day
+12:55  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day

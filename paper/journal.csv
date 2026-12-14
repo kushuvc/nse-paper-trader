@@ -524,3 +524,4 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-14,BAJAJFINSV,learner,-1,23,10:05,1877.1,1897.95,1835.5,10:25,1897.95,stop,-496.92,45.98,-542.9,-1.132,live,orb30_2r,"short, before 10:30, with market, against gap, wide stop, after usual delivery, after a mixed market"
 2026-12-14,RELIANCE,vwap,1,77,10:20,1287.0,1283.55,1293.8,10:45,1283.55,stop,-305.24,82.05,-387.29,-1.458,live,,
 2026-12-14,INFY,orb30_2r,1,32,09:50,1205.0,1189.55,1235.8,12:15,1189.55,stop,-509.73,40.57,-550.3,-1.113,live,,
+2026-12-14,JSWSTEEL,orb60,1,55,10:20,1317.3,1308.25,1326.35,12:50,1308.25,stop,-526.63,72.59,-599.22,-1.204,live,,
