@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 14:36 IST",
- "updated_ts": 1797239189,
+ "updated": "2026-12-14 14:46 IST",
+ "updated_ts": 1797239790,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -364,7 +364,6 @@
  ],
  "today_net": -2628.0,
  "log": [
-  "11:45  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day",
   "11:45  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day",
   "11:50  SKIP  BHARTIARTL  vwap      VWAP loss: max 3 trades a day",
   "11:55  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
@@ -423,7 +422,8 @@
   "14:15  SKIP  M&M         vwap      VWAP loss: max 3 trades a day",
   "14:20  CLOSE TCS         stop       @ 2611.05  net Rs -596 [learner] (charges 76)",
   "14:20  CLOSE TCS         stop       @ 2611.05  net Rs -596 [gap_fade] (charges 76)",
-  "14:35  SKIP  BEL         vwap      VWAP reclaim: after 14:30"
+  "14:35  SKIP  BEL         vwap      VWAP reclaim: after 14:30",
+  "14:40  SKIP  TITAN       vwap      VWAP loss: after 14:30"
  ],
  "all_trades": 528,
  "all_wins": 277,
