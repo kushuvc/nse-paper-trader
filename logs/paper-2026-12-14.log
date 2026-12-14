@@ -142,3 +142,8 @@ NSE's own daily file: latest saved is 2026-12-11
 10:55  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day
 11:00  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day
 11:00  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day
+11:05  SKIP  BSE         vwap      VWAP reclaim: max 3 trades a day
+11:05  SKIP  BEL         vwap      VWAP reclaim: max 3 trades a day
+11:05  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day
+11:10  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day
+11:10  SKIP  ITC         vwap      VWAP loss: max 3 trades a day
