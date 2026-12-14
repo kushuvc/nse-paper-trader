@@ -525,3 +525,5 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-14,RELIANCE,vwap,1,77,10:20,1287.0,1283.55,1293.8,10:45,1283.55,stop,-305.24,82.05,-387.29,-1.458,live,,
 2026-12-14,INFY,orb30_2r,1,32,09:50,1205.0,1189.55,1235.8,12:15,1189.55,stop,-509.73,40.57,-550.3,-1.113,live,,
 2026-12-14,JSWSTEEL,orb60,1,55,10:20,1317.3,1308.25,1326.35,12:50,1308.25,stop,-526.63,72.59,-599.22,-1.204,live,,
+2026-12-14,TCS,learner,1,31,09:30,2626.8,2611.05,2646.6,14:20,2611.05,stop,-520.72,75.76,-596.48,-1.222,live,gap_fade,"long, before 10:30, flat market, against gap, normal stop, after usual delivery, after a mixed market"
+2026-12-14,TCS,gap_fade,1,31,09:30,2626.8,2611.05,2646.6,14:20,2611.05,stop,-520.72,75.76,-596.48,-1.222,live,,
