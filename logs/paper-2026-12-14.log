@@ -110,3 +110,22 @@ NSE's own daily file: latest saved is 2026-12-11
 10:20  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day
 10:20  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day
 10:20  OPEN  SUNPHARMA   BUY     32 @ 1980.00  stop 1964.80  target 2010.40  [vwap: VWAP reclaim]
+10:25  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 up: max 3 trades a day
+10:25  SKIP  BAJAJ-AUTO  orb60     ORB60 up: max 3 trades a day
+10:25  CLOSE BAJAJFINSV  stop       @ 1897.95  net Rs -543 [learner] (charges 46)
+10:25  SKIP  BAJAJFINSV  orb60     ORB60 up: max 3 trades a day
+10:25  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day
+10:25  SKIP  DRREDDY     orb30_2r  ORB30 up: max 3 trades a day
+10:25  SKIP  DRREDDY     orb60     ORB60 up: max 3 trades a day
+10:25  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day
+10:25  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  M&M         vwap      VWAP loss: max 3 trades a day
+10:25  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day
+10:25  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  POWERGRID   orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day
+10:30  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day
+10:30  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day
