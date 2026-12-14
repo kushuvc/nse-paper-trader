@@ -136,3 +136,6 @@ NSE's own daily file: latest saved is 2026-12-11
 10:40  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day
 10:40  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
 10:40  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day
+10:45  CLOSE RELIANCE    stop       @ 1283.55  net Rs -387 [vwap] (charges 82)
+10:50  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day
