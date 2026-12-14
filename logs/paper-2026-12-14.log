@@ -180,3 +180,19 @@ NSE's own daily file: latest saved is 2026-12-11
 12:05  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day
 12:05  SKIP  M&M         vwap      VWAP loss: max 3 trades a day
 12:10  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day
+12:15  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day
+12:15  CLOSE INFY        stop       @ 1189.55  net Rs -550 [orb30_2r] (charges 41)
+12:15  SKIP  INFY        orb60     ORB60 down: max 3 trades a day
+12:15  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day
+12:15  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
+12:15  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day
+12:15  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day
+2026-12-14: 10 closed (6 won), 10 still open, net Rs -836 after charges
+  orb15     3 trades, net Rs +1178
+  orb30_2r  1 trades, net Rs -550
+  orb60     0 trades, net Rs +0
+  gap_go    1 trades, net Rs -537
+  gap_fade  0 trades, net Rs +0
+  vwap      1 trades, net Rs -387
+  trap90    3 trades, net Rs +3
+  learner   1 trades, net Rs -543
