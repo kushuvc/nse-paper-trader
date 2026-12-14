@@ -527,3 +527,10 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-14,JSWSTEEL,orb60,1,55,10:20,1317.3,1308.25,1326.35,12:50,1308.25,stop,-526.63,72.59,-599.22,-1.204,live,,
 2026-12-14,TCS,learner,1,31,09:30,2626.8,2611.05,2646.6,14:20,2611.05,stop,-520.72,75.76,-596.48,-1.222,live,gap_fade,"long, before 10:30, flat market, against gap, normal stop, after usual delivery, after a mixed market"
 2026-12-14,TCS,gap_fade,1,31,09:30,2626.8,2611.05,2646.6,14:20,2611.05,stop,-520.72,75.76,-596.48,-1.222,live,,
+2026-12-14,ADANIENT,learner,-1,14,10:05,2483.4,2517.85,2414.6,15:15,2466.0,square-off,229.74,36.77,192.97,0.4,live,orb30_2r,"short, before 10:30, with market, against gap, wide stop, after usual delivery, after a mixed market"
+2026-12-14,ADANIPORTS,orb30_2r,-1,16,09:50,1864.0,1893.95,1804.2,15:15,1853.3,square-off,159.3,31.55,127.75,0.267,live,,
+2026-12-14,HDFCLIFE,orb60,1,51,10:20,607.25,597.5,617.0,15:15,600.1,square-off,-376.97,32.61,-409.58,-0.824,live,,
+2026-12-14,HINDALCO,orb60,1,49,10:20,925.75,915.7,935.75,15:15,924.0,square-off,-103.88,48.05,-151.93,-0.309,live,,
+2026-12-14,MARUTI,vwap,1,4,10:20,13596.0,13475.0,13838.0,15:15,13545.0,square-off,-225.71,57.54,-283.25,-0.585,live,,
+2026-12-14,SUNPHARMA,vwap,1,32,10:20,1980.0,1964.8,2010.4,15:15,1980.5,square-off,-9.35,67.2,-76.55,-0.157,live,,
+2026-12-14,TECHM,orb30_2r,1,35,09:50,960.95,947.0,988.85,15:15,951.45,square-off,-345.89,35.45,-381.34,-0.781,live,,
