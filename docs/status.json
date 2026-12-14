@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 13:26 IST",
- "updated_ts": 1797234978,
+ "updated": "2026-12-14 13:36 IST",
+ "updated_ts": 1797235579,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -346,7 +346,6 @@
  ],
  "today_net": -1435.0,
  "log": [
-  "11:05  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  ITC         vwap      VWAP loss: max 3 trades a day",
   "11:15  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day",
@@ -405,7 +404,8 @@
   "13:15  SKIP  ONGC        vwap      VWAP reclaim: max 3 trades a day",
   "13:20  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day",
   "13:25  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
-  "13:25  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day"
+  "13:25  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
+  "13:35  SKIP  MAXHEALTH   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 526,
  "all_wins": 277,
