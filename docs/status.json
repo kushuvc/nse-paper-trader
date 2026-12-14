@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 14:06 IST",
- "updated_ts": 1797237384,
+ "updated": "2026-12-14 14:16 IST",
+ "updated_ts": 1797237986,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -346,14 +346,6 @@
  ],
  "today_net": -1435.0,
  "log": [
-  "11:15  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day",
-  "11:15  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day",
-  "11:15  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
-  "11:15  SKIP  MAXHEALTH   vwap      VWAP reclaim: max 3 trades a day",
-  "11:20  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
-  "11:25  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
-  "11:25  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
-  "11:30  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day",
   "11:35  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
   "11:35  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day",
   "11:35  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
@@ -405,7 +397,15 @@
   "13:25  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
   "13:35  SKIP  MAXHEALTH   vwap      VWAP reclaim: max 3 trades a day",
   "13:55  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day",
-  "13:55  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day"
+  "13:55  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
+  "14:10  SKIP  COALINDIA   orb30_2r  ORB30 down: max 3 trades a day",
+  "14:10  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day",
+  "14:10  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
+  "14:15  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day",
+  "14:15  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
+  "14:15  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day",
+  "14:15  SKIP  LT          vwap      VWAP loss: max 3 trades a day",
+  "14:15  SKIP  M&M         vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 526,
  "all_wins": 277,
