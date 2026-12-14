@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 11:21 IST",
- "updated_ts": 1797227475,
+ "updated": "2026-12-14 11:31 IST",
+ "updated_ts": 1797228077,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -328,9 +328,6 @@
  ],
  "today_net": -286.0,
  "log": [
-  "10:10  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day",
-  "10:10  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day",
-  "10:15  SKIP  HCLTECH     orb30_2r  ORB30 up: max 3 trades a day",
   "10:15  SKIP  JSWSTEEL    orb15     ORB15 up: max 3 trades a day",
   "10:15  SKIP  JSWSTEEL    orb30_2r  ORB30 up: max 3 trades a day",
   "10:15  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day",
@@ -387,7 +384,10 @@
   "11:15  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day",
   "11:15  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
   "11:15  SKIP  MAXHEALTH   vwap      VWAP reclaim: max 3 trades a day",
-  "11:20  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day"
+  "11:20  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
+  "11:25  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
+  "11:25  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
+  "11:30  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 524,
  "all_wins": 277,

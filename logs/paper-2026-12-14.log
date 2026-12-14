@@ -152,3 +152,6 @@ NSE's own daily file: latest saved is 2026-12-11
 11:15  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day
 11:15  SKIP  MAXHEALTH   vwap      VWAP reclaim: max 3 trades a day
 11:20  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day
+11:25  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day
+11:25  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day
+11:30  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day
