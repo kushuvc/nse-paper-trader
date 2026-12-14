@@ -32,3 +32,22 @@ NSE's own daily file: latest saved is 2026-12-11
 09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  TATASTEEL   trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day
+09:35  CLOSE ADANIENT    target     @ 2500.35  net Rs +1 [trap90] (charges 34)
+09:35  OPEN  ADANIPORTS  SHORT   42 @ 1872.50  stop 1884.15  target 1860.90  [orb15: ORB15 down]
+09:35  CLOSE APOLLOHOSP  target     @ 9452.15  net Rs +1 [trap90] (charges 30)
+09:35  CLOSE BSE         target     @ 4088.80  net Rs +1 [trap90] (charges 35)
+09:35  OPEN  HCLTECH     BUY     53 @ 1544.30  stop 1535.00  target 1553.55  [orb15: ORB15 up]
+09:35  OPEN  HDFCLIFE    BUY     90 @ 600.05  stop 594.50  target 605.55  [orb15: ORB15 up]
+09:35  SKIP  INFY        orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  BSE         orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  COALINDIA   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ITC         orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  LT          orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day
