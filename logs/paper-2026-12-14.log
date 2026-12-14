@@ -74,3 +74,23 @@ NSE's own daily file: latest saved is 2026-12-11
 10:00  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day
 10:00  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
 10:00  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day
+10:05  OPEN  ADANIENT    SHORT   14 @ 2483.40  stop 2517.85  target 2414.60  [learner via orb30_2r, expects +0.11R: short, before 10:30, with market, against gap, wide stop, after usual delivery, after a mixed market]
+10:05  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day
+10:05  CLOSE ADANIPORTS  target     @ 1860.90  net Rs +381 [orb15] (charges 75)
+10:05  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day
+10:05  OPEN  BAJAJFINSV  SHORT   23 @ 1877.10  stop 1897.95  target 1835.50  [learner via orb30_2r, expects +0.11R: short, before 10:30, with market, against gap, wide stop, after usual delivery, after a mixed market]
+10:05  SKIP  BAJAJFINSV  orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  BEL         orb15     ORB15 down: max 3 trades a day
+10:05  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  NESTLEIND   learner   via orb30_2r (expects +0.11R): max 3 trades a day
+10:05  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day
+10:05  SKIP  TATACONSUM  learner   via orb30_2r (expects +0.11R): max 3 trades a day
+10:05  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  TATASTEEL   orb15     ORB15 up: max 3 trades a day
+10:05  SKIP  TATASTEEL   orb30_2r  ORB30 up: max 3 trades a day
+10:10  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day
+10:10  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day
+10:10  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day
+10:10  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day
