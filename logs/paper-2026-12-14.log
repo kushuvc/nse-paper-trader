@@ -5,3 +5,30 @@ Latest day, 2026-12-11: 1165 of 2790 shares rose (42.3%), Nifty 50 25,922 (+0.79
 PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
 Learner: model from 84 days of history
 NSE's own daily file: latest saved is 2026-12-11
+09:30  OPEN  ADANIENT    BUY     13 @ 2496.60  stop 2459.15  target 2500.35  [trap90: tiny target, wide stop]
+09:30  OPEN  APOLLOHOSP  BUY      3 @ 9438.00  stop 9296.40  target 9452.15  [trap90: tiny target, wide stop]
+09:30  OPEN  BSE         BUY      8 @ 4082.70  stop 4021.45  target 4088.80  [trap90: tiny target, wide stop]
+09:30  SKIP  BAJFINANCE  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  BAJAJFINSV  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  BEL         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  CIPLA       trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  DRREDDY     trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HCLTECH     trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HDFCLIFE    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HINDALCO    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  INFY        trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  JSWSTEEL    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  JIOFIN      trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  MARUTI      trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  MAXHEALTH   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  NTPC        trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  ONGC        trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  POWERGRID   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  RELIANCE    trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  SUNPHARMA   BUY     17 @ 1986.00  stop 1957.30  target 2043.40  [gap_go: gap +1.3% and go]
+09:30  SKIP  SUNPHARMA   trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  TCS         BUY     31 @ 2626.80  stop 2611.05  target 2646.60  [learner via gap_fade, expects +0.13R: long, before 10:30, flat market, against gap, normal stop, after usual delivery, after a mixed market]
+09:30  OPEN  TCS         BUY     31 @ 2626.80  stop 2611.05  target 2646.60  [gap_fade: gap -1.3% fading]
+09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  TATASTEEL   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day
