@@ -228,3 +228,9 @@ NSE's own daily file: latest saved is 2026-12-14
 13:15  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day
 13:20  SKIP  M&M         orb60     ORB60 up: max 3 trades a day
 13:25  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day
+13:30  SKIP  BAJFINANCE  vwap      VWAP loss: max 3 trades a day
+13:30  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day
+13:35  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day
+13:35  CLOSE RELIANCE    stop       @ 1282.25  net Rs -606 [orb60] (charges 75)
+13:35  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day
+13:35  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day
