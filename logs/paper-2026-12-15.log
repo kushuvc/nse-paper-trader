@@ -180,3 +180,10 @@ NSE's own daily file: latest saved is 2026-12-14
 11:00  SKIP  ITC         orb60     ORB60 down: max 3 trades a day
 11:00  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day
 11:00  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day
+11:05  CLOSE AXISBANK    stop       @ 1452.65  net Rs -534 [trap90] (charges 34)
+11:05  SKIP  HINDALCO    orb15     ORB15 up: max 3 trades a day
+11:05  SKIP  HINDALCO    orb30_2r  ORB30 up: max 3 trades a day
+11:05  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day
+11:10  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day
+11:10  CLOSE APOLLOHOSP  stop       @ 9518.75  net Rs -574 [orb60] (charges 61)
+11:10  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day
