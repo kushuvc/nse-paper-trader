@@ -145,3 +145,12 @@ NSE's own daily file: latest saved is 2026-12-14
 10:25  OPEN  APOLLOHOSP  BUY      6 @ 9600.50  stop 9518.75  target 9682.25  [orb60: ORB60 up]
 10:30  OPEN  DRREDDY     SHORT   51 @ 1368.50  stop 1378.15  target 1358.90  [orb60: ORB60 down]
 10:30  OPEN  RELIANCE    SHORT   62 @ 1274.20  stop 1282.25  target 1266.15  [orb60: ORB60 down]
+10:35  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day
+10:35  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
+10:35  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day
+10:35  SKIP  TRENT       learner   via orb60 (expects +0.12R): max 3 trades a day
+10:35  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day
+10:40  OPEN  BEL         SHORT  237 @ 420.25  stop 422.25  target 416.35  [vwap: VWAP loss]
+10:40  OPEN  GRASIM      BUY     31 @ 3143.90  stop 3135.35  target 3160.90  [vwap: VWAP reclaim]
+10:40  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day
+10:40  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day
