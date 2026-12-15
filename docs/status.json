@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 11:53 IST",
- "updated_ts": 1797315807,
+ "updated": "2026-12-15 12:03 IST",
+ "updated_ts": 1797316408,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -339,7 +339,6 @@
  ],
  "today_net": -2786.0,
  "log": [
-  "10:25  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day",
   "10:25  OPEN  APOLLOHOSP  BUY      6 @ 9600.50  stop 9518.75  target 9682.25  [orb60: ORB60 up]",
   "10:30  OPEN  DRREDDY     SHORT   51 @ 1368.50  stop 1378.15  target 1358.90  [orb60: ORB60 down]",
   "10:30  OPEN  RELIANCE    SHORT   62 @ 1274.20  stop 1282.25  target 1266.15  [orb60: ORB60 down]",
@@ -398,7 +397,8 @@
   "11:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
   "11:50  SKIP  HDFCBANK    learner   via orb30_2r (expects +0.09R): max 3 trades a day",
   "11:50  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
-  "11:50  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day"
+  "11:50  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
+  "12:00  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 544,
  "all_wins": 282,
