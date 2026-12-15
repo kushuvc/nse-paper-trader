@@ -138,3 +138,5 @@ NSE's own daily file: latest saved is 2026-12-14
 10:10  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day
 10:10  SKIP  TITAN       learner   via orb30_2r (expects +0.19R): max 3 trades a day
 10:10  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  APOLLOHOSP  orb15     ORB15 up: max 3 trades a day
+10:20  OPEN  NESTLEIND   BUY     77 @ 1290.60  stop 1284.55  target 1302.60  [vwap: VWAP reclaim]
