@@ -202,3 +202,11 @@ NSE's own daily file: latest saved is 2026-12-14
 11:50  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day
 11:50  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day
 12:00  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day
+12:05  CLOSE ADANIPORTS  target     @ 1841.75  net Rs +400 [orb15] (charges 72)
+12:05  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day
+12:05  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day
+12:05  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day
+12:10  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day
+12:10  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day
+12:10  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day
+12:10  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day
