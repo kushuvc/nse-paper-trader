@@ -164,3 +164,19 @@ NSE's own daily file: latest saved is 2026-12-14
 10:50  SKIP  TCS         orb15     ORB15 up: max 3 trades a day
 10:50  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day
 10:50  SKIP  TCS         orb60     ORB60 up: max 3 trades a day
+10:55  CLOSE BEL         stop       @ 422.25  net Rs -596 [vwap] (charges 82)
+10:55  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day
+11:00  SKIP  AXISBANK    orb15     ORB15 down: max 3 trades a day
+11:00  SKIP  AXISBANK    learner   via orb30_2r (expects +0.09R): max 3 trades a day
+11:00  SKIP  AXISBANK    orb30_2r  ORB30 down: max 3 trades a day
+11:00  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day
+11:00  SKIP  BAJAJ-AUTO  orb15     ORB15 up: max 3 trades a day
+11:00  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 up: max 3 trades a day
+11:00  SKIP  BAJAJ-AUTO  orb60     ORB60 up: max 3 trades a day
+11:00  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day
+11:00  SKIP  HINDUNILVR  learner   via orb30_2r (expects +0.06R): max 3 trades a day
+11:00  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day
+11:00  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day
+11:00  SKIP  ITC         orb60     ORB60 down: max 3 trades a day
+11:00  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day
+11:00  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day
