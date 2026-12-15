@@ -154,3 +154,13 @@ NSE's own daily file: latest saved is 2026-12-14
 10:40  OPEN  GRASIM      BUY     31 @ 3143.90  stop 3135.35  target 3160.90  [vwap: VWAP reclaim]
 10:40  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day
 10:40  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day
+10:45  SKIP  BSE         learner   via orb60 (expects +0.07R): already holding this stock
+10:45  SKIP  BSE         orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  BAJAJ-AUTO  vwap      VWAP loss: max 3 trades a day
+10:45  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day
+10:50  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day
+10:50  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day
+10:50  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day
+10:50  SKIP  TCS         orb15     ORB15 up: max 3 trades a day
+10:50  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day
+10:50  SKIP  TCS         orb60     ORB60 up: max 3 trades a day
