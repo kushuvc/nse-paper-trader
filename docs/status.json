@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 11:33 IST",
- "updated_ts": 1797314603,
+ "updated": "2026-12-15 11:43 IST",
+ "updated_ts": 1797315205,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -339,7 +339,6 @@
  ],
  "today_net": -2786.0,
  "log": [
-  "10:10  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day",
   "10:10  SKIP  TITAN       learner   via orb30_2r (expects +0.19R): max 3 trades a day",
   "10:10  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day",
   "10:15  SKIP  APOLLOHOSP  orb15     ORB15 up: max 3 trades a day",
@@ -398,7 +397,8 @@
   "11:30  SKIP  GRASIM      orb60     ORB60 up: max 3 trades a day",
   "11:30  SKIP  INFY        orb15     ORB15 up: max 3 trades a day",
   "11:30  SKIP  INFY        orb30_2r  ORB30 up: max 3 trades a day",
-  "11:30  SKIP  INFY        orb60     ORB60 up: max 3 trades a day"
+  "11:30  SKIP  INFY        orb60     ORB60 up: max 3 trades a day",
+  "11:40  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 544,
  "all_wins": 282,
