@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 14:56 IST",
- "updated_ts": 1797326784,
+ "updated": "2026-12-15 15:06 IST",
+ "updated_ts": 1797327386,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -366,10 +366,6 @@
  ],
  "today_net": -3584.0,
  "log": [
-  "11:40  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
-  "11:50  SKIP  ADANIENT    vwap      VWAP loss: max 3 trades a day",
-  "11:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
-  "11:50  SKIP  HDFCBANK    learner   via orb30_2r (expects +0.09R): max 3 trades a day",
   "11:50  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
   "11:50  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
   "12:00  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day",
@@ -425,7 +421,11 @@
   "14:20  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
   "14:35  SKIP  BEL         orb60     ORB60 up: after 14:30",
   "14:45  SKIP  JSWSTEEL    vwap      VWAP loss: after 14:30",
-  "14:55  SKIP  MAXHEALTH   vwap      VWAP loss: after 14:30"
+  "14:55  SKIP  MAXHEALTH   vwap      VWAP loss: after 14:30",
+  "15:00  SKIP  COALINDIA   vwap      VWAP loss: after 14:30",
+  "15:05  SKIP  INDIGO      vwap      VWAP loss: after 14:30",
+  "15:05  SKIP  ONGC        orb60     ORB60 down: after 14:30",
+  "15:05  SKIP  TATACONSUM  vwap      VWAP loss: after 14:30"
  ],
  "all_trades": 547,
  "all_wins": 283,
