@@ -51,3 +51,40 @@ NSE's own daily file: latest saved is 2026-12-14
 09:40  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  BSE         orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  BEL         orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  COALINDIA   orb15     ORB15 down: max 3 trades a day
+09:45  CLOSE DRREDDY     stop       @ 1375.65  net Rs -599 [gap_go] (charges 75)
+09:45  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day
+09:45  CLOSE SBILIFE     stop       @ 1789.15  net Rs -577 [gap_go] (charges 63)
+09:45  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  ASIANPAINT  SHORT   25 @ 2614.00  stop 2633.85  target 2574.40  [orb30_2r: ORB30 down]
+09:50  OPEN  BSE         SHORT    6 @ 4081.00  stop 4163.25  target 3916.60  [learner via orb30_2r, expects +0.10R: short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market]
+09:50  OPEN  BSE         SHORT    6 @ 4081.00  stop 4163.25  target 3916.60  [orb30_2r: ORB30 down]
+09:50  OPEN  BAJFINANCE  SHORT   40 @ 1098.70  stop 1110.95  target 1074.30  [learner via orb30_2r, expects +0.19R: short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market]
+09:50  OPEN  BAJFINANCE  SHORT   40 @ 1098.70  stop 1110.95  target 1074.30  [orb30_2r: ORB30 down]
+09:50  OPEN  BAJAJFINSV  SHORT   26 @ 1888.90  stop 1907.70  target 1851.30  [learner via orb30_2r, expects +0.08R: short, before 10:30, with market, against gap, normal stop, after usual delivery, with yesterday's market]
+09:50  SKIP  BAJAJFINSV  orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  DRREDDY     learner   via orb30_2r (expects +0.19R): max 3 trades a day
+09:50  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  JIOFIN      learner   via orb30_2r (expects +0.19R): max 3 trades a day
+09:50  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  KOTAKBANK   learner   via orb30_2r (expects +0.19R): max 3 trades a day
+09:50  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  LT          learner   via orb30_2r (expects +0.08R): max 3 trades a day
+09:50  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  M&M         orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  MAXHEALTH   learner   via orb30_2r (expects +0.19R): max 3 trades a day
+09:50  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  NESTLEIND   learner   via orb30_2r (expects +0.08R): max 3 trades a day
+09:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  SBILIFE     learner   via orb30_2r (expects +0.19R): max 3 trades a day
+09:50  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day
