@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 10:03 IST",
- "updated_ts": 1797309187,
+ "updated": "2026-12-15 10:13 IST",
+ "updated_ts": 1797309789,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -228,9 +228,6 @@
  ],
  "today_net": -890.0,
  "log": [
-  "09:50  SKIP  JIOFIN      learner   via orb30_2r (expects +0.19R): max 3 trades a day",
-  "09:50  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
-  "09:50  SKIP  KOTAKBANK   learner   via orb30_2r (expects +0.19R): max 3 trades a day",
   "09:50  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day",
   "09:50  SKIP  LT          learner   via orb30_2r (expects +0.08R): max 3 trades a day",
   "09:50  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
@@ -287,7 +284,10 @@
   "09:55  SKIP  ULTRACEMCO  learner   via orb30_2r (expects +0.19R): max 3 trades a day",
   "09:55  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  POWERGRID   learner   via orb30_2r (expects +0.10R): max 3 trades a day",
-  "10:00  SKIP  POWERGRID   orb30_2r  ORB30 down: max 3 trades a day"
+  "10:00  SKIP  POWERGRID   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:10  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day",
+  "10:10  SKIP  TITAN       learner   via orb30_2r (expects +0.19R): max 3 trades a day",
+  "10:10  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 539,
  "all_wins": 281,
