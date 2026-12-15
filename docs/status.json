@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 14:16 IST",
- "updated_ts": 1797324378,
+ "updated": "2026-12-15 14:26 IST",
+ "updated_ts": 1797324980,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -366,8 +366,6 @@
  ],
  "today_net": -3584.0,
  "log": [
-  "11:30  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day",
-  "11:30  SKIP  GRASIM      orb60     ORB60 up: max 3 trades a day",
   "11:30  SKIP  INFY        orb15     ORB15 up: max 3 trades a day",
   "11:30  SKIP  INFY        orb30_2r  ORB30 up: max 3 trades a day",
   "11:30  SKIP  INFY        orb60     ORB60 up: max 3 trades a day",
@@ -425,7 +423,9 @@
   "13:55  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
   "14:05  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day",
   "14:10  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day",
-  "14:15  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day"
+  "14:15  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
+  "14:20  SKIP  BHARTIARTL  vwap      VWAP loss: max 3 trades a day",
+  "14:20  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 547,
  "all_wins": 283,
