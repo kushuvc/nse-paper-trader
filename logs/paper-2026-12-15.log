@@ -234,3 +234,12 @@ NSE's own daily file: latest saved is 2026-12-14
 13:35  CLOSE RELIANCE    stop       @ 1282.25  net Rs -606 [orb60] (charges 75)
 13:35  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day
 13:35  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day
+13:40  CLOSE DRREDDY     stop       @ 1378.15  net Rs -592 [orb60] (charges 72)
+13:40  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day
+13:45  SKIP  ADANIENT    learner   via orb30_2r (expects +0.07R): max 3 trades a day
+13:45  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day
+13:45  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day
+13:45  SKIP  ITC         vwap      VWAP loss: max 3 trades a day
+13:45  SKIP  INDIGO      orb30_2r  ORB30 up: max 3 trades a day
+13:45  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day
+13:45  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day
