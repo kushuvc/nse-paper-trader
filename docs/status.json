@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 13:46 IST",
- "updated_ts": 1797322574,
+ "updated": "2026-12-15 13:56 IST",
+ "updated_ts": 1797323175,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -366,9 +366,6 @@
  ],
  "today_net": -3584.0,
  "log": [
-  "11:10  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
-  "11:10  CLOSE APOLLOHOSP  stop       @ 9518.75  net Rs -574 [orb60] (charges 61)",
-  "11:10  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day",
   "11:25  CLOSE GRASIM      target     @ 3160.90  net Rs +406 [vwap] (charges 82)",
   "11:30  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day",
@@ -425,7 +422,10 @@
   "13:45  SKIP  ITC         vwap      VWAP loss: max 3 trades a day",
   "13:45  SKIP  INDIGO      orb30_2r  ORB30 up: max 3 trades a day",
   "13:45  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day",
-  "13:45  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day"
+  "13:45  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day",
+  "13:50  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
+  "13:50  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day",
+  "13:55  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 547,
  "all_wins": 283,
