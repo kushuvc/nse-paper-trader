@@ -268,3 +268,12 @@ NSE's own daily file: latest saved is 2026-12-14
 15:15  CLOSE BHARTIARTL  square-off @ 2013.40  net Rs -214 [trap90] (charges 34)
 15:15  CLOSE NESTLEIND   square-off @ 1292.50  net Rs +24 [vwap] (charges 82)
 15:15  CLOSE TITAN       square-off @ 4794.90  net Rs -12 [gap_fade] (charges 66)
+2026-12-15: 21 closed (10 won), 0 still open, net Rs -3152 after charges
+  orb15     3 trades, net Rs +87
+  orb30_2r  3 trades, net Rs +101
+  orb60     3 trades, net Rs -1772
+  gap_go    2 trades, net Rs -1176
+  gap_fade  1 trades, net Rs -12
+  vwap      3 trades, net Rs -166
+  trap90    3 trades, net Rs -747
+  learner   3 trades, net Rs +533
