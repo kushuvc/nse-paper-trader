@@ -546,3 +546,12 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-15,ADANIPORTS,orb15,-1,38,09:35,1854.9,1868.05,1841.75,12:05,1841.75,target,471.61,72.01,399.6,0.8,live,,
 2026-12-15,RELIANCE,orb60,-1,62,10:30,1274.2,1282.25,1266.15,13:35,1282.25,stop,-530.8,75.07,-605.87,-1.214,live,,
 2026-12-15,DRREDDY,orb60,-1,51,10:30,1368.5,1378.15,1358.9,13:40,1378.15,stop,-520.17,71.83,-592.0,-1.203,live,,
+2026-12-15,ASIANPAINT,orb30_2r,-1,25,09:50,2614.0,2633.85,2574.4,15:15,2624.6,square-off,-291.2,69.41,-360.61,-0.727,live,,
+2026-12-15,BSE,learner,-1,6,09:50,4081.0,4163.25,3916.6,15:15,4053.5,square-off,155.24,25.9,129.34,0.262,live,orb30_2r,"short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market"
+2026-12-15,BSE,orb30_2r,-1,6,09:50,4081.0,4163.25,3916.6,15:15,4053.5,square-off,155.24,25.9,129.34,0.262,live,,
+2026-12-15,BAJFINANCE,learner,-1,40,09:50,1098.7,1110.95,1074.3,15:15,1088.8,square-off,378.5,46.44,332.06,0.678,live,orb30_2r,"short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market"
+2026-12-15,BAJFINANCE,orb30_2r,-1,40,09:50,1098.7,1110.95,1074.3,15:15,1088.8,square-off,378.5,46.44,332.06,0.678,live,,
+2026-12-15,BAJAJFINSV,learner,-1,26,09:50,1888.9,1907.7,1851.3,15:15,1883.4,square-off,123.38,52.02,71.36,0.146,live,orb30_2r,"short, before 10:30, with market, against gap, normal stop, after usual delivery, with yesterday's market"
+2026-12-15,BHARTIARTL,trap90,1,16,09:30,2023.8,1993.4,2026.85,15:15,2013.4,square-off,-179.32,34.23,-213.55,-0.439,live,,
+2026-12-15,NESTLEIND,vwap,1,77,10:20,1290.6,1284.55,1302.6,15:15,1292.5,square-off,106.52,82.26,24.26,0.052,live,,
+2026-12-15,TITAN,gap_fade,-1,13,09:30,4801.0,4838.05,4749.4,15:15,4794.9,square-off,54.35,66.15,-11.8,-0.024,live,,
