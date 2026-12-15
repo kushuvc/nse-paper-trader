@@ -196,3 +196,8 @@ NSE's own daily file: latest saved is 2026-12-14
 11:30  SKIP  INFY        orb30_2r  ORB30 up: max 3 trades a day
 11:30  SKIP  INFY        orb60     ORB60 up: max 3 trades a day
 11:40  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day
+11:50  SKIP  ADANIENT    vwap      VWAP loss: max 3 trades a day
+11:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day
+11:50  SKIP  HDFCBANK    learner   via orb30_2r (expects +0.09R): max 3 trades a day
+11:50  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day
+11:50  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day
