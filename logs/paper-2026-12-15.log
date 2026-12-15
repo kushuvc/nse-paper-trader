@@ -217,3 +217,8 @@ NSE's own daily file: latest saved is 2026-12-14
 12:35  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day
 12:35  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day
 12:35  SKIP  SHRIRAMFIN  vwap      VWAP reclaim: max 3 trades a day
+12:55  SKIP  LT          orb60     ORB60 up: max 3 trades a day
+12:55  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day
+12:55  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day
+12:55  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day
+12:55  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day
