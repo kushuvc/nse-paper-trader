@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 12:56 IST",
- "updated_ts": 1797319566,
+ "updated": "2026-12-15 13:06 IST",
+ "updated_ts": 1797320168,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -348,7 +348,6 @@
  ],
  "today_net": -2386.0,
  "log": [
-  "10:50  SKIP  TCS         orb60     ORB60 up: max 3 trades a day",
   "10:55  CLOSE BEL         stop       @ 422.25  net Rs -596 [vwap] (charges 82)",
   "10:55  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day",
   "11:00  SKIP  AXISBANK    orb15     ORB15 down: max 3 trades a day",
@@ -407,7 +406,8 @@
   "12:55  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day",
   "12:55  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day",
   "12:55  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
-  "12:55  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day"
+  "12:55  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day",
+  "13:00  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 545,
  "all_wins": 283,
