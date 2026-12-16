@@ -138,3 +138,17 @@ NSE's own daily file: latest saved is 2026-12-15
 10:30  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day
 10:30  SKIP  NESTLEIND   orb30_2r  ORB30 up: max 3 trades a day
 10:30  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day
+10:35  CLOSE ADANIENT    stop       @ 2429.50  net Rs -527 [trap90] (charges 34)
+10:35  CLOSE BSE         stop       @ 4059.65  net Rs -606 [orb60] (charges 79)
+10:35  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day
+10:35  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day
+10:35  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day
+10:40  CLOSE ASIANPAINT  stop       @ 2624.00  net Rs -491 [vwap] (charges 82)
+10:40  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day
+10:40  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day
+10:40  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day
+10:40  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day
+10:40  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day
+10:40  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day
+10:40  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day
+10:40  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day
