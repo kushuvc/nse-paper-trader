@@ -82,3 +82,19 @@ NSE's own daily file: latest saved is 2026-12-15
 09:50  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day
 09:50  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day
 09:50  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  BAJAJ-AUTO  orb15     ORB15 down: max 3 trades a day
+09:55  CLOSE ETERNAL     stop       @ 410.35  net Rs -598 [orb15] (charges 72)
+09:55  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day
+09:55  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  JSWSTEEL    orb15     ORB15 up: max 3 trades a day
+09:55  SKIP  JSWSTEEL    orb30_2r  ORB30 up: max 3 trades a day
+09:55  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  TATASTEEL   orb15     ORB15 up: max 3 trades a day
+09:55  SKIP  TATASTEEL   orb30_2r  ORB30 up: max 3 trades a day
+10:00  CLOSE APOLLOHOSP  target     @ 9573.35  net Rs +1 [trap90] (charges 30)
+10:00  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  BAJFINANCE  orb15     ORB15 down: max 3 trades a day
+10:00  SKIP  BAJFINANCE  orb30_2r  ORB30 down: max 3 trades a day
+10:00  CLOSE EICHERMOT   stop       @ 8452.50  net Rs -562 [orb15] (charges 71)
+10:00  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day
+10:00  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day
