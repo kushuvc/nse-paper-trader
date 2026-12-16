@@ -57,23 +57,7 @@ NSE's own daily file: latest saved is 2026-12-15
 12:00  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day
 12:00  SKIP  BHARTIARTL  orb30_2r  ORB30 up: max 3 trades a day
 12:00  SKIP  BHARTIARTL  orb60     ORB60 up: max 3 trades a day
-12:05  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day
-12:05  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day
-12:05  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day
-12:05  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day
-12:10  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day
-12:10  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day
-12:10  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day
-12:15  SKIP  AXISBANK    orb15     ORB15 down: max 3 trades a day
-12:15  SKIP  AXISBANK    orb30_2r  ORB30 down: max 3 trades a day
-12:15  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day
-12:15  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day
-2026-12-16: 16 closed (3 won), 6 still open, net Rs -6774 after charges
-  orb15     3 trades, net Rs -1670
-  orb30_2r  0 trades, net Rs +0
-  orb60     3 trades, net Rs -1789
-  gap_go    0 trades, net Rs +0
-  gap_fade  2 trades, net Rs -1101
-  vwap      3 trades, net Rs -589
-  trap90    3 trades, net Rs -525
-  learner   2 trades, net Rs -1101
+Shift until 15:20 IST (started 12:16)
+NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
+0 new. 111 days saved, 2026-07-08 to 2026-12-15.
+Latest day, 2026-12-15: 1285 of 2803 shares rose (46.6%), Nifty 50 25,901 (-0.12%), 41% of the money traded was taken for delivery, India VIX 14.25.
