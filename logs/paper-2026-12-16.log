@@ -116,3 +116,25 @@ NSE's own daily file: latest saved is 2026-12-15
 10:20  OPEN  BHARTIARTL  BUY     49 @ 2014.40  stop 2008.30  target 2026.60  [vwap: VWAP reclaim]
 10:20  SKIP  MAXHEALTH   orb60     ORB60 up: max 3 trades a day
 10:20  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day
+10:25  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  CIPLA       orb30_2r  ORB30 up: max 3 trades a day
+10:25  SKIP  CIPLA       orb60     ORB60 up: max 3 trades a day
+10:25  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day
+10:25  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day
+10:25  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day
+10:25  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day
+10:30  OPEN  ASIANPAINT  SHORT   38 @ 2614.30  stop 2624.00  target 2594.90  [vwap: VWAP loss]
+10:30  OPEN  BEL         BUY    234 @ 426.35  stop 425.35  target 428.25  [vwap: VWAP reclaim]
+10:30  CLOSE BHARTIARTL  stop       @ 2008.30  net Rs -420 [vwap] (charges 82)
+10:30  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day
+10:30  SKIP  HINDALCO    vwap      VWAP reclaim: max 3 trades a day
+10:30  SKIP  ITC         orb15     ORB15 up: max 3 trades a day
+10:30  SKIP  ITC         orb30_2r  ORB30 up: max 3 trades a day
+10:30  SKIP  ITC         orb60     ORB60 up: max 3 trades a day
+10:30  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day
+10:30  SKIP  NESTLEIND   orb30_2r  ORB30 up: max 3 trades a day
+10:30  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day
