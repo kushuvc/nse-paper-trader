@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 11:04 IST",
- "updated_ts": 1797399278,
+ "updated": "2026-12-16 11:14 IST",
+ "updated_ts": 1797399879,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -383,14 +383,6 @@
  ],
  "today_net": -5914.0,
  "log": [
-  "10:10  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
-  "10:10  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:15  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day",
-  "10:15  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:15  SKIP  APOLLOHOSP  orb15     ORB15 up: max 3 trades a day",
-  "10:15  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  OPEN  APOLLOHOSP  BUY      8 @ 9629.00  stop 9570.75  target 9687.25  [orb60: ORB60 up]",
-  "10:20  SKIP  BSE         orb15     ORB15 up: max 3 trades a day",
   "10:20  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  OPEN  BSE         BUY     22 @ 4082.00  stop 4059.65  target 4104.35  [orb60: ORB60 up]",
   "10:20  SKIP  BAJAJFINSV  orb15     ORB15 up: max 3 trades a day",
@@ -442,7 +434,15 @@
   "10:55  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day",
   "10:55  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
   "11:00  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
-  "11:00  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day"
+  "11:00  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
+  "11:05  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
+  "11:05  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
+  "11:10  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day",
+  "11:10  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day",
+  "11:10  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day",
+  "11:10  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day",
+  "11:10  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
+  "11:10  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 569,
  "all_wins": 291,

@@ -21,3 +21,11 @@ NSE's own daily file: latest saved is 2026-12-15
 10:55  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day
 11:00  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
 11:00  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day
+11:05  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day
+11:05  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day
+11:10  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day
+11:10  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day
+11:10  SKIP  TCS         vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day
