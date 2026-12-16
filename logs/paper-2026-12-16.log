@@ -65,3 +65,11 @@ PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2
 Learner: model from 86 days of history
 NSE's own daily file: latest saved is 2026-12-15
 12:25  CLOSE INFY        target     @ 1120.20  net Rs +926 [gap_go] (charges 52)
+12:35  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day
+12:35  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day
+12:35  OPEN  ETERNAL     SHORT   86 @ 407.90  stop 413.65  target 396.40  [learner via orb30_2r, expects +0.07R: short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market]
+12:35  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day
+12:35  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day
+12:35  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day
+12:35  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day
+12:35  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 12:26 IST",
- "updated_ts": 1797404163,
+ "updated": "2026-12-16 12:36 IST",
+ "updated_ts": 1797404764,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -67,6 +67,20 @@
    "target": 592.45,
    "entry_time": "09:50",
    "note": "ORB30 down"
+  },
+  "learner|ETERNAL": {
+   "strategy": "learner",
+   "symbol": "ETERNAL",
+   "side": -1,
+   "qty": 86,
+   "entry": 407.9,
+   "stop": 413.65,
+   "target": 396.4,
+   "entry_time": "12:35",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market",
+   "score": 0.066
   }
  },
  "closed": [
@@ -419,14 +433,6 @@
  ],
  "today_net": -5848.0,
  "log": [
-  "10:40  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day",
-  "10:40  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
-  "10:40  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:40  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day",
-  "10:54  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
-  "10:54  SKIP  HINDALCO    orb15     ORB15 up: max 3 trades a day",
-  "10:55  SKIP  HINDALCO    orb30_2r  ORB30 up: max 3 trades a day",
-  "10:55  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day",
   "10:55  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day",
   "10:55  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
   "11:00  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
@@ -478,7 +484,15 @@
   "12:15  SKIP  AXISBANK    orb30_2r  ORB30 down: max 3 trades a day",
   "12:15  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day",
   "12:15  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
-  "12:25  CLOSE INFY        target     @ 1120.20  net Rs +926 [gap_go] (charges 52)"
+  "12:25  CLOSE INFY        target     @ 1120.20  net Rs +926 [gap_go] (charges 52)",
+  "12:35  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day",
+  "12:35  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day",
+  "12:35  OPEN  ETERNAL     SHORT   86 @ 407.90  stop 413.65  target 396.40  [learner via orb30_2r, expects +0.07R: short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market]",
+  "12:35  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day",
+  "12:35  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day",
+  "12:35  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
+  "12:35  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
+  "12:35  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 573,
  "all_wins": 293,
@@ -1108,7 +1122,7 @@
    "desc": "takes only the signals last night's model expects to profit",
    "today_trades": 2,
    "today_net": -1101,
-   "open": 0,
+   "open": 1,
    "all_trades": 56,
    "all_wins": 26,
    "all_net": -2247
