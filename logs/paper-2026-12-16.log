@@ -40,3 +40,25 @@ NSE's own daily file: latest saved is 2026-12-15
 09:30  OPEN  TECHM       SHORT   63 @ 943.95  stop 951.85  target 928.15  [gap_go: gap -2.0% and go]
 09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day
+09:35  CLOSE ADANIPORTS  target     @ 1841.35  net Rs +1 [trap90] (charges 35)
+09:35  OPEN  EICHERMOT   SHORT    8 @ 8394.50  stop 8452.50  target 8336.50  [orb15: ORB15 down]
+09:35  OPEN  ETERNAL     BUY    169 @ 413.30  stop 410.35  target 416.25  [orb15: ORB15 up]
+09:35  OPEN  JIOFIN      BUY    468 @ 213.33  stop 212.50  target 214.10  [orb15: ORB15 up]
+09:35  SKIP  M&M         orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
+09:40  CLOSE BAJAJ-AUTO  stop       @ 10646.95  net Rs -552 [learner] (charges 81)
+09:40  CLOSE BAJAJ-AUTO  stop       @ 10646.95  net Rs -552 [gap_fade] (charges 81)
+09:40  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  INFY        orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day
