@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 10:15 IST",
- "updated_ts": 1797396308,
+ "updated": "2026-12-16 10:25 IST",
+ "updated_ts": 1797396909,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -89,6 +89,50 @@
    "target": 592.45,
    "entry_time": "09:50",
    "note": "ORB30 down"
+  },
+  "orb60|APOLLOHOSP": {
+   "strategy": "orb60",
+   "symbol": "APOLLOHOSP",
+   "side": 1,
+   "qty": 8,
+   "entry": 9629.0,
+   "stop": 9570.75,
+   "target": 9687.25,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
+  },
+  "orb60|BSE": {
+   "strategy": "orb60",
+   "symbol": "BSE",
+   "side": 1,
+   "qty": 22,
+   "entry": 4082.0,
+   "stop": 4059.65,
+   "target": 4104.35,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
+  },
+  "orb60|BAJAJFINSV": {
+   "strategy": "orb60",
+   "symbol": "BAJAJFINSV",
+   "side": 1,
+   "qty": 51,
+   "entry": 1890.9,
+   "stop": 1881.25,
+   "target": 1900.55,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
+  },
+  "vwap|BHARTIARTL": {
+   "strategy": "vwap",
+   "symbol": "BHARTIARTL",
+   "side": 1,
+   "qty": 49,
+   "entry": 2014.4,
+   "stop": 2008.3,
+   "target": 2026.6,
+   "entry_time": "10:20",
+   "note": "VWAP reclaim"
   }
  },
  "closed": [
@@ -281,20 +325,6 @@
  ],
  "today_net": -3869.0,
  "log": [
-  "09:35  OPEN  ETERNAL     BUY    169 @ 413.30  stop 410.35  target 416.25  [orb15: ORB15 up]",
-  "09:35  OPEN  JIOFIN      BUY    468 @ 213.33  stop 212.50  target 214.10  [orb15: ORB15 up]",
-  "09:35  SKIP  M&M         orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day",
-  "09:40  CLOSE BAJAJ-AUTO  stop       @ 10646.95  net Rs -552 [learner] (charges 81)",
-  "09:40  CLOSE BAJAJ-AUTO  stop       @ 10646.95  net Rs -552 [gap_fade] (charges 81)",
-  "09:40  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day",
@@ -340,7 +370,21 @@
   "10:05  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day",
   "10:05  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day",
   "10:10  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
-  "10:10  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day"
+  "10:10  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
+  "10:15  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day",
+  "10:15  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:15  SKIP  APOLLOHOSP  orb15     ORB15 up: max 3 trades a day",
+  "10:15  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day",
+  "10:20  OPEN  APOLLOHOSP  BUY      8 @ 9629.00  stop 9570.75  target 9687.25  [orb60: ORB60 up]",
+  "10:20  SKIP  BSE         orb15     ORB15 up: max 3 trades a day",
+  "10:20  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day",
+  "10:20  OPEN  BSE         BUY     22 @ 4082.00  stop 4059.65  target 4104.35  [orb60: ORB60 up]",
+  "10:20  SKIP  BAJAJFINSV  orb15     ORB15 up: max 3 trades a day",
+  "10:20  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: max 3 trades a day",
+  "10:20  OPEN  BAJAJFINSV  BUY     51 @ 1890.90  stop 1881.25  target 1900.55  [orb60: ORB60 up]",
+  "10:20  OPEN  BHARTIARTL  BUY     49 @ 2014.40  stop 2008.30  target 2026.60  [vwap: VWAP reclaim]",
+  "10:20  SKIP  MAXHEALTH   orb60     ORB60 up: max 3 trades a day",
+  "10:20  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 565,
  "all_wins": 291,
@@ -925,7 +969,7 @@
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 81,
    "all_wins": 36,
    "all_net": -10911
@@ -952,7 +996,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 1,
    "all_trades": 81,
    "all_wins": 32,
    "all_net": -7115

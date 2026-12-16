@@ -102,3 +102,17 @@ NSE's own daily file: latest saved is 2026-12-15
 10:05  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day
 10:10  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day
 10:10  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  APOLLOHOSP  orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  APOLLOHOSP  BUY      8 @ 9629.00  stop 9570.75  target 9687.25  [orb60: ORB60 up]
+10:20  SKIP  BSE         orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  BSE         BUY     22 @ 4082.00  stop 4059.65  target 4104.35  [orb60: ORB60 up]
+10:20  SKIP  BAJAJFINSV  orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  BAJAJFINSV  BUY     51 @ 1890.90  stop 1881.25  target 1900.55  [orb60: ORB60 up]
+10:20  OPEN  BHARTIARTL  BUY     49 @ 2014.40  stop 2008.30  target 2026.60  [vwap: VWAP reclaim]
+10:20  SKIP  MAXHEALTH   orb60     ORB60 up: max 3 trades a day
+10:20  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day
