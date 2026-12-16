@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-15",
- "built": "2026-12-15 17:23",
+ "built": "2026-12-16 12:48",
  "history_days": 87,
  "first_day": "2026-08-10",
  "strategies": {
@@ -10,7 +10,7 @@
    "shrunk_r": -0.232,
    "setups_allowed": 37,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 47
+   "setups_allowed_yesterday": 37
   },
   "orb30_2r": {
    "trades": 3873,
@@ -18,7 +18,7 @@
    "shrunk_r": -0.094,
    "setups_allowed": 67,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 90
+   "setups_allowed_yesterday": 67
   },
   "orb60": {
    "trades": 3541,
@@ -26,7 +26,7 @@
    "shrunk_r": -0.176,
    "setups_allowed": 19,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 24
+   "setups_allowed_yesterday": 19
   },
   "gap_go": {
    "trades": 287,
@@ -34,7 +34,7 @@
    "shrunk_r": -0.182,
    "setups_allowed": 74,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 81
+   "setups_allowed_yesterday": 74
   },
   "gap_fade": {
    "trades": 113,
@@ -42,12 +42,12 @@
    "shrunk_r": -0.046,
    "setups_allowed": 291,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 471
+   "setups_allowed_yesterday": 291
   },
   "vwap": {
-   "trades": 2778,
-   "avg_r": -0.364,
-   "shrunk_r": -0.354,
+   "trades": 2776,
+   "avg_r": -0.368,
+   "shrunk_r": -0.358,
    "setups_allowed": 0,
    "setups_total": 1458,
    "setups_allowed_yesterday": 0
@@ -63,24 +63,20 @@
  },
  "lessons": [
   "orb15 tight stop: -0.41 R a trade over 979 trades (strategy average -0.24 R) -> avoid",
-  "vwap normal stop: -0.21 R a trade over 954 trades (strategy average -0.36 R) -> better than usual",
+  "vwap normal stop: -0.21 R a trade over 953 trades (strategy average -0.37 R) -> better than usual",
+  "vwap tight stop: -0.46 R a trade over 1795 trades (strategy average -0.37 R) -> avoid",
   "orb60 tight stop: -0.42 R a trade over 410 trades (strategy average -0.18 R) -> avoid",
-  "vwap tight stop: -0.45 R a trade over 1796 trades (strategy average -0.36 R) -> avoid",
   "orb30_2r with market: -0.01 R a trade over 1645 trades (strategy average -0.10 R) -> better than usual",
   "orb60 with market: -0.09 R a trade over 1599 trades (strategy average -0.18 R) -> better than usual",
   "orb30_2r against market: -0.27 R a trade over 415 trades (strategy average -0.10 R) -> avoid",
-  "vwap against market: -0.49 R a trade over 503 trades (strategy average -0.36 R) -> avoid",
+  "vwap against market: -0.50 R a trade over 502 trades (strategy average -0.37 R) -> avoid",
   "orb15 wide stop: -0.07 R a trade over 392 trades (strategy average -0.24 R) -> better than usual",
   "orb60 wide stop: -0.06 R a trade over 619 trades (strategy average -0.18 R) -> better than usual",
   "orb30_2r normal stop: -0.16 R a trade over 1617 trades (strategy average -0.10 R) -> avoid",
   "orb60 against market: -0.32 R a trade over 424 trades (strategy average -0.18 R) -> avoid"
  ],
  "changes": [
-  "orb15: now takes 37 of 1458 setups (was 47)",
-  "orb30_2r: now takes 67 of 1458 setups (was 90)",
-  "orb60: now takes 19 of 1458 setups (was 24)",
-  "gap_go: now takes 74 of 1458 setups (was 81)",
-  "gap_fade: now takes 291 of 1458 setups (was 471)"
+  "No change in what it would take tomorrow."
  ],
  "last_day": {
   "date": "2026-12-15",
@@ -95,9 +91,9 @@
    "delivery",
    "breadth"
   ],
-  "trades_with_nse_facts": 16536,
-  "trades": 16536,
-  "last_file": "2026-12-14"
+  "trades_with_nse_facts": 16534,
+  "trades": 16534,
+  "last_file": "2026-12-15"
  },
  "walk_forward": {
   "days": 67,
@@ -155,7 +151,7 @@
    },
    {
     "date": "2026-11-05",
-    "signals": 206,
+    "signals": 204,
     "approved": 23,
     "learner_trades": 3,
     "learner_net": 1070,
@@ -448,7 +444,7 @@
        "n": 335,
        "raw_r": -0.076,
        "r": -0.082,
-       "delta": 0.027
+       "delta": 0.028
       }
      },
      "stop": {
@@ -474,9 +470,9 @@
       },
       "after low delivery": {
        "n": 167,
-       "raw_r": -0.111,
+       "raw_r": -0.112,
        "r": -0.111,
-       "delta": -0.001
+       "delta": -0.002
       }
      },
      "breadth": {
@@ -494,9 +490,9 @@
       },
       "with yesterday's market": {
        "n": 373,
-       "raw_r": -0.112,
+       "raw_r": -0.113,
        "r": -0.112,
-       "delta": -0.002
+       "delta": -0.003
       }
      }
     }
@@ -925,142 +921,142 @@
     }
    },
    "vwap": {
-    "n": 2778,
-    "raw_r": -0.364,
-    "r": -0.354,
+    "n": 2776,
+    "raw_r": -0.368,
+    "r": -0.358,
     "cells": {
      "side": {
       "long": {
-       "n": 1307,
-       "raw_r": -0.398,
-       "r": -0.395,
-       "delta": -0.041
+       "n": 1305,
+       "raw_r": -0.4,
+       "r": -0.398,
+       "delta": -0.04
       },
       "short": {
        "n": 1471,
-       "raw_r": -0.332,
-       "r": -0.333,
-       "delta": 0.02
+       "raw_r": -0.338,
+       "r": -0.339,
+       "delta": 0.019
       }
      },
      "time": {
       "before 10:30": {
-       "n": 436,
-       "raw_r": -0.325,
-       "r": -0.329,
-       "delta": 0.025
+       "n": 431,
+       "raw_r": -0.321,
+       "r": -0.327,
+       "delta": 0.031
       },
       "10:30-13:00": {
-       "n": 1952,
-       "raw_r": -0.38,
-       "r": -0.379,
-       "delta": -0.025
+       "n": 1954,
+       "raw_r": -0.387,
+       "r": -0.386,
+       "delta": -0.028
       },
       "after 13:00": {
-       "n": 390,
-       "raw_r": -0.328,
-       "r": -0.332,
-       "delta": 0.022
+       "n": 391,
+       "raw_r": -0.326,
+       "r": -0.331,
+       "delta": 0.026
       }
      },
      "market": {
       "against market": {
-       "n": 503,
-       "raw_r": -0.495,
-       "r": -0.476,
-       "delta": -0.123
+       "n": 502,
+       "raw_r": -0.504,
+       "r": -0.485,
+       "delta": -0.127
       },
       "with market": {
-       "n": 1055,
-       "raw_r": -0.317,
-       "r": -0.32,
-       "delta": 0.034
+       "n": 1057,
+       "raw_r": -0.319,
+       "r": -0.322,
+       "delta": 0.036
       },
       "flat market": {
-       "n": 1220,
-       "raw_r": -0.348,
-       "r": -0.349,
-       "delta": 0.005
+       "n": 1217,
+       "raw_r": -0.352,
+       "r": -0.352,
+       "delta": 0.006
       }
      },
      "gap": {
       "no gap": {
        "n": 1789,
-       "raw_r": -0.405,
-       "r": -0.403,
-       "delta": -0.049
+       "raw_r": -0.41,
+       "r": -0.408,
+       "delta": -0.05
       },
       "against gap": {
        "n": 449,
-       "raw_r": -0.261,
-       "r": -0.274,
-       "delta": 0.079
+       "raw_r": -0.263,
+       "r": -0.277,
+       "delta": 0.081
       },
       "with gap": {
-       "n": 540,
-       "raw_r": -0.321,
-       "r": -0.325,
-       "delta": 0.028
+       "n": 538,
+       "raw_r": -0.323,
+       "r": -0.327,
+       "delta": 0.031
       }
      },
      "stop": {
       "tight stop": {
-       "n": 1796,
-       "raw_r": -0.45,
-       "r": -0.446,
-       "delta": -0.092
+       "n": 1795,
+       "raw_r": -0.457,
+       "r": -0.452,
+       "delta": -0.095
       },
       "normal stop": {
-       "n": 954,
+       "n": 953,
        "raw_r": -0.209,
        "r": -0.22,
-       "delta": 0.134
+       "delta": 0.138
       },
       "wide stop": {
        "n": 28,
        "raw_r": -0.53,
-       "r": -0.402,
+       "r": -0.405,
        "delta": 0.0
       }
      },
      "delivery": {
       "after high delivery": {
        "n": 197,
-       "raw_r": -0.413,
-       "r": -0.396,
+       "raw_r": -0.417,
+       "r": -0.4,
        "delta": -0.042
       },
       "after usual delivery": {
-       "n": 2351,
-       "raw_r": -0.346,
-       "r": -0.346,
-       "delta": 0.008
+       "n": 2350,
+       "raw_r": -0.35,
+       "r": -0.351,
+       "delta": 0.007
       },
       "after low delivery": {
-       "n": 230,
-       "raw_r": -0.504,
-       "r": -0.466,
-       "delta": -0.113
+       "n": 229,
+       "raw_r": -0.501,
+       "r": -0.465,
+       "delta": -0.107
       }
      },
      "breadth": {
       "after a mixed market": {
        "n": 1244,
        "raw_r": -0.361,
-       "r": -0.36,
-       "delta": -0.007
+       "r": -0.361,
+       "delta": -0.003
       },
       "with yesterday's market": {
-       "n": 826,
-       "raw_r": -0.384,
-       "r": -0.381,
+       "n": 824,
+       "raw_r": -0.389,
+       "r": -0.386,
        "delta": -0.028
       },
       "against yesterday's market": {
        "n": 708,
-       "raw_r": -0.346,
-       "r": -0.347,
-       "delta": 0.007
+       "raw_r": -0.357,
+       "r": -0.357,
+       "delta": 0.001
       }
      }
     }

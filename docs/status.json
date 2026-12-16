@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16 12:46 IST",
- "updated_ts": 1797405366,
- "in_session": true,
+ "updated": "2026-12-16 12:48 IST",
+ "updated_ts": 1797405511,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -1468,7 +1468,7 @@
       "id": "history",
       "need": "Also profitable on saved history",
       "ok": false,
-      "now": "-0.36 R a trade over 2778 trades (backtest)"
+      "now": "-0.37 R a trade over 2776 trades (backtest)"
      }
     ]
    },
@@ -1652,24 +1652,20 @@
   "history_days": 87,
   "lessons": [
    "orb15 tight stop: -0.41 R a trade over 979 trades (strategy average -0.24 R) -> avoid",
-   "vwap normal stop: -0.21 R a trade over 954 trades (strategy average -0.36 R) -> better than usual",
+   "vwap normal stop: -0.21 R a trade over 953 trades (strategy average -0.37 R) -> better than usual",
+   "vwap tight stop: -0.46 R a trade over 1795 trades (strategy average -0.37 R) -> avoid",
    "orb60 tight stop: -0.42 R a trade over 410 trades (strategy average -0.18 R) -> avoid",
-   "vwap tight stop: -0.45 R a trade over 1796 trades (strategy average -0.36 R) -> avoid",
    "orb30_2r with market: -0.01 R a trade over 1645 trades (strategy average -0.10 R) -> better than usual",
    "orb60 with market: -0.09 R a trade over 1599 trades (strategy average -0.18 R) -> better than usual",
    "orb30_2r against market: -0.27 R a trade over 415 trades (strategy average -0.10 R) -> avoid",
-   "vwap against market: -0.49 R a trade over 503 trades (strategy average -0.36 R) -> avoid",
+   "vwap against market: -0.50 R a trade over 502 trades (strategy average -0.37 R) -> avoid",
    "orb15 wide stop: -0.07 R a trade over 392 trades (strategy average -0.24 R) -> better than usual",
    "orb60 wide stop: -0.06 R a trade over 619 trades (strategy average -0.18 R) -> better than usual",
    "orb30_2r normal stop: -0.16 R a trade over 1617 trades (strategy average -0.10 R) -> avoid",
    "orb60 against market: -0.32 R a trade over 424 trades (strategy average -0.18 R) -> avoid"
   ],
   "changes": [
-   "orb15: now takes 37 of 1458 setups (was 47)",
-   "orb30_2r: now takes 67 of 1458 setups (was 90)",
-   "orb60: now takes 19 of 1458 setups (was 24)",
-   "gap_go: now takes 74 of 1458 setups (was 81)",
-   "gap_fade: now takes 291 of 1458 setups (was 471)"
+   "No change in what it would take tomorrow."
   ],
   "strategies": {
    "orb15": {
@@ -1678,7 +1674,7 @@
     "shrunk_r": -0.232,
     "setups_allowed": 37,
     "setups_total": 1458,
-    "setups_allowed_yesterday": 47
+    "setups_allowed_yesterday": 37
    },
    "orb30_2r": {
     "trades": 3873,
@@ -1686,7 +1682,7 @@
     "shrunk_r": -0.094,
     "setups_allowed": 67,
     "setups_total": 1458,
-    "setups_allowed_yesterday": 90
+    "setups_allowed_yesterday": 67
    },
    "orb60": {
     "trades": 3541,
@@ -1694,7 +1690,7 @@
     "shrunk_r": -0.176,
     "setups_allowed": 19,
     "setups_total": 1458,
-    "setups_allowed_yesterday": 24
+    "setups_allowed_yesterday": 19
    },
    "gap_go": {
     "trades": 287,
@@ -1702,7 +1698,7 @@
     "shrunk_r": -0.182,
     "setups_allowed": 74,
     "setups_total": 1458,
-    "setups_allowed_yesterday": 81
+    "setups_allowed_yesterday": 74
    },
    "gap_fade": {
     "trades": 113,
@@ -1710,12 +1706,12 @@
     "shrunk_r": -0.046,
     "setups_allowed": 291,
     "setups_total": 1458,
-    "setups_allowed_yesterday": 471
+    "setups_allowed_yesterday": 291
    },
    "vwap": {
-    "trades": 2778,
-    "avg_r": -0.364,
-    "shrunk_r": -0.354,
+    "trades": 2776,
+    "avg_r": -0.368,
+    "shrunk_r": -0.358,
     "setups_allowed": 0,
     "setups_total": 1458,
     "setups_allowed_yesterday": 0
@@ -1854,9 +1850,9 @@
     "delivery",
     "breadth"
    ],
-   "trades_with_nse_facts": 16536,
-   "trades": 16536,
-   "last_file": "2026-12-14"
+   "trades_with_nse_facts": 16534,
+   "trades": 16534,
+   "last_file": "2026-12-15"
   }
  }
 }
