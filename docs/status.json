@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 20:17 IST",
- "updated_ts": 1797432477,
+ "updated": "2026-12-16 20:18 IST",
+ "updated_ts": 1797432504,
  "in_session": false,
  "strategies": [
   "orb15",
@@ -486,7 +486,6 @@
  ],
  "today_net": -6039.0,
  "log": [
-  "12:05  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day",
   "12:05  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
   "12:05  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
   "12:10  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
@@ -545,7 +544,8 @@
   "15:15  CLOSE HCLTECH     square-off @ 1464.90  net Rs +110 [orb30_2r] (charges 20)",
   "15:15  SKIP  TMPV        vwap      VWAP loss: past square-off",
   "15:15  CLOSE TECHM       square-off @ 945.50  net Rs -185 [gap_go] (charges 63)",
-  "15:20  SKIP  GRASIM      vwap      VWAP reclaim: past square-off"
+  "15:20  SKIP  GRASIM      vwap      VWAP reclaim: past square-off",
+  "20:17  SKIP  GRASIM      vwap      VWAP reclaim: past square-off"
  ],
  "all_trades": 579,
  "all_wins": 296,
