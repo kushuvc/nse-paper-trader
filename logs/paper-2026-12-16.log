@@ -73,3 +73,7 @@ NSE's own daily file: latest saved is 2026-12-15
 12:35  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day
 12:35  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day
 12:35  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day
+12:40  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day
+12:40  SKIP  TCS         orb60     ORB60 down: max 3 trades a day
+12:45  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day
+12:45  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day

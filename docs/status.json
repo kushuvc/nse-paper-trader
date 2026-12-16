@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 12:36 IST",
- "updated_ts": 1797404764,
+ "updated": "2026-12-16 12:46 IST",
+ "updated_ts": 1797405366,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -433,10 +433,6 @@
  ],
  "today_net": -5848.0,
  "log": [
-  "10:55  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day",
-  "10:55  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
-  "11:00  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
-  "11:00  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
   "11:05  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
   "11:05  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
   "11:10  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day",
@@ -492,7 +488,11 @@
   "12:35  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day",
   "12:35  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
   "12:35  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
-  "12:35  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day"
+  "12:35  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day",
+  "12:40  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
+  "12:40  SKIP  TCS         orb60     ORB60 down: max 3 trades a day",
+  "12:45  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day",
+  "12:45  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 573,
  "all_wins": 293,
