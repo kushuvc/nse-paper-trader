@@ -98,3 +98,7 @@ NSE's own daily file: latest saved is 2026-12-15
 10:00  CLOSE EICHERMOT   stop       @ 8452.50  net Rs -562 [orb15] (charges 71)
 10:00  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day
 10:00  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day
+10:05  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day
+10:05  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day
+10:10  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day
+10:10  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 10:05 IST",
- "updated_ts": 1797395706,
+ "updated": "2026-12-16 10:15 IST",
+ "updated_ts": 1797396308,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -281,10 +281,6 @@
  ],
  "today_net": -3869.0,
  "log": [
-  "09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:35  CLOSE ADANIPORTS  target     @ 1841.35  net Rs +1 [trap90] (charges 35)",
-  "09:35  OPEN  EICHERMOT   SHORT    8 @ 8394.50  stop 8452.50  target 8336.50  [orb15: ORB15 down]",
   "09:35  OPEN  ETERNAL     BUY    169 @ 413.30  stop 410.35  target 416.25  [orb15: ORB15 up]",
   "09:35  OPEN  JIOFIN      BUY    468 @ 213.33  stop 212.50  target 214.10  [orb15: ORB15 up]",
   "09:35  SKIP  M&M         orb15     ORB15 down: max 3 trades a day",
@@ -340,7 +336,11 @@
   "10:00  SKIP  BAJFINANCE  orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  CLOSE EICHERMOT   stop       @ 8452.50  net Rs -562 [orb15] (charges 71)",
   "10:00  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day",
-  "10:00  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day"
+  "10:00  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day",
+  "10:05  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day",
+  "10:05  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day",
+  "10:10  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
+  "10:10  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 565,
  "all_wins": 291,
