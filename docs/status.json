@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 11:54 IST",
- "updated_ts": 1797402286,
+ "updated": "2026-12-16 12:04 IST",
+ "updated_ts": 1797402887,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -410,10 +410,6 @@
  ],
  "today_net": -6774.0,
  "log": [
-  "10:30  SKIP  ITC         orb15     ORB15 up: max 3 trades a day",
-  "10:30  SKIP  ITC         orb30_2r  ORB30 up: max 3 trades a day",
-  "10:30  SKIP  ITC         orb60     ORB60 up: max 3 trades a day",
-  "10:30  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day",
   "10:30  SKIP  NESTLEIND   orb30_2r  ORB30 up: max 3 trades a day",
   "10:30  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day",
   "10:35  CLOSE ADANIENT    stop       @ 2429.50  net Rs -527 [trap90] (charges 34)",
@@ -469,7 +465,11 @@
   "11:45  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
   "11:50  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
   "11:50  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day",
-  "11:50  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day"
+  "11:50  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day",
+  "11:55  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
+  "12:00  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day",
+  "12:00  SKIP  BHARTIARTL  orb30_2r  ORB30 up: max 3 trades a day",
+  "12:00  SKIP  BHARTIARTL  orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 572,
  "all_wins": 292,
