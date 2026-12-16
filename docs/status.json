@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16 12:14 IST",
- "updated_ts": 1797403489,
- "in_session": true,
+ "updated": "2026-12-16 12:15 IST",
+ "updated_ts": 1797403542,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -410,10 +410,6 @@
  ],
  "today_net": -6774.0,
  "log": [
-  "10:40  CLOSE ASIANPAINT  stop       @ 2624.00  net Rs -491 [vwap] (charges 82)",
-  "10:40  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day",
-  "10:40  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day",
-  "10:40  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
   "10:40  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day",
   "10:40  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day",
   "10:40  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
@@ -469,7 +465,11 @@
   "12:05  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
   "12:10  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
   "12:10  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
-  "12:10  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day"
+  "12:10  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day",
+  "12:15  SKIP  AXISBANK    orb15     ORB15 down: max 3 trades a day",
+  "12:15  SKIP  AXISBANK    orb30_2r  ORB30 down: max 3 trades a day",
+  "12:15  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day",
+  "12:15  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 572,
  "all_wins": 292,
