@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 14:26 IST",
- "updated_ts": 1797411383,
+ "updated": "2026-12-16 14:36 IST",
+ "updated_ts": 1797411985,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -442,11 +442,6 @@
  ],
  "today_net": -6405.0,
  "log": [
-  "11:45  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
-  "11:45  CLOSE BEL         target     @ 428.25  net Rs +322 [vwap] (charges 82)",
-  "11:45  SKIP  BEL         orb15     ORB15 up: max 3 trades a day",
-  "11:45  SKIP  BEL         orb30_2r  ORB30 up: max 3 trades a day",
-  "11:45  SKIP  BEL         orb60     ORB60 up: max 3 trades a day",
   "11:45  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
   "11:50  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
   "11:50  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day",
@@ -501,7 +496,12 @@
   "14:10  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
   "14:10  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
   "14:15  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day",
-  "14:25  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day"
+  "14:25  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
+  "14:30  SKIP  HDFCBANK    vwap      VWAP reclaim: max 3 trades a day",
+  "14:30  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day",
+  "14:30  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day",
+  "14:30  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day",
+  "14:35  SKIP  DRREDDY     orb60     ORB60 down: after 14:30"
  ],
  "all_trades": 574,
  "all_wins": 293,
