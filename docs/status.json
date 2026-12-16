@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 11:14 IST",
- "updated_ts": 1797399879,
+ "updated": "2026-12-16 11:24 IST",
+ "updated_ts": 1797400481,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -383,11 +383,6 @@
  ],
  "today_net": -5914.0,
  "log": [
-  "10:20  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  OPEN  BSE         BUY     22 @ 4082.00  stop 4059.65  target 4104.35  [orb60: ORB60 up]",
-  "10:20  SKIP  BAJAJFINSV  orb15     ORB15 up: max 3 trades a day",
-  "10:20  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  OPEN  BAJAJFINSV  BUY     51 @ 1890.90  stop 1881.25  target 1900.55  [orb60: ORB60 up]",
   "10:20  OPEN  BHARTIARTL  BUY     49 @ 2014.40  stop 2008.30  target 2026.60  [vwap: VWAP reclaim]",
   "10:20  SKIP  MAXHEALTH   orb60     ORB60 up: max 3 trades a day",
   "10:20  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
@@ -442,7 +437,12 @@
   "11:10  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day",
   "11:10  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
-  "11:10  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day"
+  "11:10  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day",
+  "11:15  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
+  "11:15  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
+  "11:15  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day",
+  "11:20  SKIP  BAJFINANCE  vwap      VWAP loss: max 3 trades a day",
+  "11:20  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 569,
  "all_wins": 291,
