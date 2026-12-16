@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 12:04 IST",
- "updated_ts": 1797402887,
+ "updated": "2026-12-16 12:14 IST",
+ "updated_ts": 1797403489,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -410,13 +410,6 @@
  ],
  "today_net": -6774.0,
  "log": [
-  "10:30  SKIP  NESTLEIND   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:30  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day",
-  "10:35  CLOSE ADANIENT    stop       @ 2429.50  net Rs -527 [trap90] (charges 34)",
-  "10:35  CLOSE BSE         stop       @ 4059.65  net Rs -606 [orb60] (charges 79)",
-  "10:35  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day",
-  "10:35  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
-  "10:35  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day",
   "10:40  CLOSE ASIANPAINT  stop       @ 2624.00  net Rs -491 [vwap] (charges 82)",
   "10:40  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day",
   "10:40  SKIP  JIOFIN      vwap      VWAP reclaim: max 3 trades a day",
@@ -469,7 +462,14 @@
   "11:55  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
   "12:00  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day",
   "12:00  SKIP  BHARTIARTL  orb30_2r  ORB30 up: max 3 trades a day",
-  "12:00  SKIP  BHARTIARTL  orb60     ORB60 up: max 3 trades a day"
+  "12:00  SKIP  BHARTIARTL  orb60     ORB60 up: max 3 trades a day",
+  "12:05  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day",
+  "12:05  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day",
+  "12:05  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
+  "12:05  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
+  "12:10  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
+  "12:10  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
+  "12:10  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 572,
  "all_wins": 292,
