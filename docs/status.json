@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 10:54 IST",
- "updated_ts": 1797398676,
+ "updated": "2026-12-16 11:04 IST",
+ "updated_ts": 1797399278,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -383,14 +383,6 @@
  ],
  "today_net": -5914.0,
  "log": [
-  "10:00  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  BAJFINANCE  orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  BAJFINANCE  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  CLOSE EICHERMOT   stop       @ 8452.50  net Rs -562 [orb15] (charges 71)",
-  "10:00  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day",
-  "10:00  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day",
-  "10:05  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day",
-  "10:05  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day",
   "10:10  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
   "10:10  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
   "10:15  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day",
@@ -442,7 +434,15 @@
   "10:40  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day",
   "10:40  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
   "10:40  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:40  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day"
+  "10:40  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day",
+  "10:54  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
+  "10:54  SKIP  HINDALCO    orb15     ORB15 up: max 3 trades a day",
+  "10:55  SKIP  HINDALCO    orb30_2r  ORB30 up: max 3 trades a day",
+  "10:55  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day",
+  "10:55  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day",
+  "10:55  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
+  "11:00  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
+  "11:00  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 569,
  "all_wins": 291,

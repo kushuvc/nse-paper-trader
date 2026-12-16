@@ -10,3 +10,14 @@ Shift until 12:15 IST (started 10:54)
 NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
 0 new. 111 days saved, 2026-07-08 to 2026-12-15.
 Latest day, 2026-12-15: 1285 of 2803 shares rose (46.6%), Nifty 50 25,901 (-0.12%), 41% of the money traded was taken for delivery, India VIX 14.25.
+PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
+Learner: model from 86 days of history
+NSE's own daily file: latest saved is 2026-12-15
+10:54  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day
+10:54  SKIP  HINDALCO    orb15     ORB15 up: max 3 trades a day
+10:55  SKIP  HINDALCO    orb30_2r  ORB30 up: max 3 trades a day
+10:55  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day
+10:55  SKIP  ICICIBANK   vwap      VWAP loss: max 3 trades a day
+10:55  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day
+11:00  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
+11:00  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day
