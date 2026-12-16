@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 13:16 IST",
- "updated_ts": 1797407171,
+ "updated": "2026-12-16 13:26 IST",
+ "updated_ts": 1797407773,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -433,11 +433,6 @@
  ],
  "today_net": -5848.0,
  "log": [
-  "11:10  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
-  "11:10  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day",
-  "11:15  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
-  "11:15  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
-  "11:15  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day",
   "11:20  SKIP  BAJFINANCE  vwap      VWAP loss: max 3 trades a day",
   "11:20  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
   "11:25  CLOSE BAJAJFINSV  stop       @ 1881.25  net Rs -612 [orb60] (charges 81)",
@@ -492,7 +487,12 @@
   "12:55  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day",
   "12:55  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day",
   "13:05  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
-  "13:10  SKIP  COALINDIA   vwap      VWAP reclaim: max 3 trades a day"
+  "13:10  SKIP  COALINDIA   vwap      VWAP reclaim: max 3 trades a day",
+  "13:20  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day",
+  "13:20  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day",
+  "13:20  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day",
+  "13:20  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day",
+  "13:20  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 573,
  "all_wins": 293,
