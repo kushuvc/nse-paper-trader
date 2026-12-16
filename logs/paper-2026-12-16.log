@@ -62,3 +62,23 @@ NSE's own daily file: latest saved is 2026-12-15
 09:40  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day
+09:45  CLOSE JIOFIN      stop       @ 212.50  net Rs -511 [orb15] (charges 82)
+09:45  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  DRREDDY     SHORT   31 @ 1366.90  stop 1383.00  target 1334.70  [orb30_2r: ORB30 down]
+09:50  OPEN  HCLTECH     SHORT   13 @ 1475.50  stop 1511.45  target 1403.70  [orb30_2r: ORB30 down]
+09:50  SKIP  HDFCLIFE    orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  HDFCLIFE    SHORT   71 @ 606.25  stop 613.20  target 592.45  [orb30_2r: ORB30 down]
+09:50  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day
+09:50  CLOSE TCS         stop       @ 2577.60  net Rs -549 [learner] (charges 52)
+09:50  CLOSE TCS         stop       @ 2577.60  net Rs -549 [gap_fade] (charges 52)
+09:50  SKIP  TCS         orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  TCS         orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day

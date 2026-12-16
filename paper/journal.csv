@@ -558,3 +558,6 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-16,ADANIPORTS,trap90,1,18,09:30,1838.6,1811.0,1841.35,09:35,1841.35,target,36.25,35.13,1.12,0.002,live,,
 2026-12-16,BAJAJ-AUTO,learner,1,9,09:30,10695.0,10646.95,10760.0,09:40,10646.95,stop,-470.87,81.0,-551.87,-1.276,live,gap_fade,"long, before 10:30, flat market, against gap, normal stop, after usual delivery, after a mixed market"
 2026-12-16,BAJAJ-AUTO,gap_fade,1,9,09:30,10695.0,10646.95,10760.0,09:40,10646.95,stop,-470.87,81.0,-551.87,-1.276,live,,
+2026-12-16,JIOFIN,orb15,1,468,09:35,213.33,212.5,214.1,09:45,212.5,stop,-428.3,82.27,-510.57,-1.314,live,,
+2026-12-16,TCS,learner,1,19,09:30,2602.7,2577.6,2640.6,09:50,2577.6,stop,-496.59,52.13,-548.72,-1.151,live,gap_fade,"long, before 10:30, flat market, against gap, normal stop, after usual delivery, after a mixed market"
+2026-12-16,TCS,gap_fade,1,19,09:30,2602.7,2577.6,2640.6,09:50,2577.6,stop,-496.59,52.13,-548.72,-1.151,live,,
