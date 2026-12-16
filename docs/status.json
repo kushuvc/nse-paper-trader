@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 14:16 IST",
- "updated_ts": 1797410781,
+ "updated": "2026-12-16 14:26 IST",
+ "updated_ts": 1797411383,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -442,7 +442,6 @@
  ],
  "today_net": -6405.0,
  "log": [
-  "11:40  CLOSE APOLLOHOSP  stop       @ 9570.75  net Rs -571 [orb60] (charges 74)",
   "11:45  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
   "11:45  CLOSE BEL         target     @ 428.25  net Rs +322 [vwap] (charges 82)",
   "11:45  SKIP  BEL         orb15     ORB15 up: max 3 trades a day",
@@ -501,7 +500,8 @@
   "14:05  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day",
   "14:10  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
   "14:10  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
-  "14:15  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day"
+  "14:15  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day",
+  "14:25  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 574,
  "all_wins": 293,
