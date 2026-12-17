@@ -172,3 +172,7 @@ NSE's own daily file: latest saved is 2026-12-16
 11:25  CLOSE ADANIPORTS  target     @ 1812.35  net Rs +371 [orb15] (charges 81)
 11:25  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day
 11:25  SKIP  LT          vwap      VWAP loss: max 3 trades a day
+11:40  SKIP  BHARTIARTL  orb30_2r  ORB30 up: max 3 trades a day
+11:40  SKIP  BHARTIARTL  orb60     ORB60 up: max 3 trades a day
+11:40  SKIP  INFY        vwap      VWAP reclaim: max 3 trades a day
+11:40  SKIP  SBIN        orb60     ORB60 up: max 3 trades a day
