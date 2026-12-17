@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 12:01 IST",
- "updated_ts": 1797489086,
+ "updated": "2026-12-17 12:11 IST",
+ "updated_ts": 1797489687,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -23,17 +23,6 @@
    "target": 2425.15,
    "entry_time": "09:30",
    "note": "tiny target, wide stop"
-  },
-  "gap_go|INDIGO": {
-   "strategy": "gap_go",
-   "symbol": "INDIGO",
-   "side": -1,
-   "qty": 7,
-   "entry": 5658.0,
-   "stop": 5725.0,
-   "target": 5524.0,
-   "entry_time": "09:30",
-   "note": "gap -1.2% and go"
   },
   "gap_go|SHRIRAMFIN": {
    "strategy": "gap_go",
@@ -153,17 +142,6 @@
    "target": 1470.2,
    "entry_time": "10:20",
    "note": "VWAP reclaim"
-  },
-  "orb60|ICICIBANK": {
-   "strategy": "orb60",
-   "symbol": "ICICIBANK",
-   "side": 1,
-   "qty": 53,
-   "entry": 1646.8,
-   "stop": 1637.5,
-   "target": 1656.05,
-   "entry_time": "10:20",
-   "note": "ORB60 up"
   },
   "orb60|MAXHEALTH": {
    "strategy": "orb60",
@@ -297,17 +275,50 @@
    "net": 370.54,
    "r": 0.752,
    "mode": "live"
+  },
+  {
+   "strategy": "orb60",
+   "symbol": "ICICIBANK",
+   "side": 1,
+   "qty": 53,
+   "entry": 1646.8,
+   "stop": 1637.5,
+   "target": 1656.05,
+   "entry_time": "10:20",
+   "note": "ORB60 up",
+   "date": "2026-12-17",
+   "exit": 1656.05,
+   "exit_time": "12:05",
+   "reason": "target",
+   "gross": 455.24,
+   "charges": 78.1,
+   "net": 377.14,
+   "r": 0.765,
+   "mode": "live"
+  },
+  {
+   "strategy": "gap_go",
+   "symbol": "INDIGO",
+   "side": -1,
+   "qty": 7,
+   "entry": 5658.0,
+   "stop": 5725.0,
+   "target": 5524.0,
+   "entry_time": "09:30",
+   "note": "gap -1.2% and go",
+   "date": "2026-12-17",
+   "exit": 5725.0,
+   "exit_time": "12:10",
+   "reason": "stop",
+   "gross": -484.94,
+   "charges": 42.2,
+   "net": -527.14,
+   "r": -1.124,
+   "mode": "live"
   }
  ],
- "today_net": 409.0,
+ "today_net": 259.0,
  "log": [
-  "10:20  OPEN  HCLTECH     BUY     59 @ 1453.40  stop 1445.00  target 1470.20  [vwap: VWAP reclaim]",
-  "10:20  OPEN  ICICIBANK   BUY     53 @ 1646.80  stop 1637.50  target 1656.05  [orb60: ORB60 up]",
-  "10:20  OPEN  MAXHEALTH   BUY     58 @ 1125.10  stop 1116.55  target 1133.60  [orb60: ORB60 up]",
-  "10:20  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
-  "10:20  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day",
-  "10:20  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
   "10:20  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
   "10:20  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day",
@@ -360,12 +371,61 @@
   "11:45  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day",
   "11:50  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
   "11:55  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
-  "12:00  SKIP  ITC         orb60     ORB60 up: max 3 trades a day"
+  "12:00  SKIP  ITC         orb60     ORB60 up: max 3 trades a day",
+  "12:05  SKIP  BSE         orb60     ORB60 down: max 3 trades a day",
+  "12:05  CLOSE ICICIBANK   target     @ 1656.05  net Rs +377 [orb60] (charges 78)",
+  "12:10  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day",
+  "12:10  SKIP  BAJFINANCE  orb30_2r  ORB30 up: max 3 trades a day",
+  "12:10  SKIP  BAJFINANCE  orb60     ORB60 up: max 3 trades a day",
+  "12:10  CLOSE INDIGO      stop       @ 5725.00  net Rs -527 [gap_go] (charges 42)",
+  "12:10  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day"
  ],
- "all_trades": 585,
- "all_wins": 301,
- "all_net": -34137.0,
+ "all_trades": 587,
+ "all_wins": 302,
+ "all_net": -34287.0,
  "recent": [
+  {
+   "date": "2026-12-17",
+   "symbol": "INDIGO",
+   "strategy": "gap_go",
+   "side": "-1",
+   "qty": "7",
+   "entry_time": "09:30",
+   "entry": "5658.0",
+   "stop": "5725.0",
+   "target": "5524.0",
+   "exit_time": "12:10",
+   "exit": "5725.0",
+   "reason": "stop",
+   "gross": "-484.94",
+   "charges": "42.2",
+   "net": "-527.14",
+   "r": "-1.124",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "ICICIBANK",
+   "strategy": "orb60",
+   "side": "1",
+   "qty": "53",
+   "entry_time": "10:20",
+   "entry": "1646.8",
+   "stop": "1637.5",
+   "target": "1656.05",
+   "exit_time": "12:05",
+   "exit": "1656.05",
+   "reason": "target",
+   "gross": "455.24",
+   "charges": "78.1",
+   "net": "377.14",
+   "r": "0.765",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-17",
    "symbol": "ADANIPORTS",
@@ -848,48 +908,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-16",
-   "symbol": "TCS",
-   "strategy": "gap_fade",
-   "side": "1",
-   "qty": "19",
-   "entry_time": "09:30",
-   "entry": "2602.7",
-   "stop": "2577.6",
-   "target": "2640.6",
-   "exit_time": "09:50",
-   "exit": "2577.6",
-   "reason": "stop",
-   "gross": "-496.59",
-   "charges": "52.13",
-   "net": "-548.72",
-   "r": "-1.151",
-   "mode": "live",
-   "via": "",
-   "setup": ""
-  },
-  {
-   "date": "2026-12-16",
-   "symbol": "TCS",
-   "strategy": "learner",
-   "side": "1",
-   "qty": "19",
-   "entry_time": "09:30",
-   "entry": "2602.7",
-   "stop": "2577.6",
-   "target": "2640.6",
-   "exit_time": "09:50",
-   "exit": "2577.6",
-   "reason": "stop",
-   "gross": "-496.59",
-   "charges": "52.13",
-   "net": "-548.72",
-   "r": "-1.151",
-   "mode": "live",
-   "via": "gap_fade",
-   "setup": "long, before 10:30, flat market, against gap, normal stop, after usual delivery, after a mixed market"
   }
  ],
  "by_day": {
@@ -921,7 +939,7 @@
   "2026-12-14": -3609.0,
   "2026-12-15": -3154.0,
   "2026-12-16": -6041.0,
-  "2026-12-17": 409.0
+  "2026-12-17": 259.0
  },
  "by_strategy": {
   "orb15": {
@@ -944,21 +962,21 @@
   },
   "orb60": {
    "desc": "first-hour range breakout, stop at mid, 1R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 84,
-   "all_wins": 36,
-   "all_net": -12700
+   "today_trades": 1,
+   "today_net": 377,
+   "open": 2,
+   "all_trades": 85,
+   "all_wins": 37,
+   "all_net": -12323
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 2,
-   "all_trades": 68,
+   "today_trades": 1,
+   "today_net": -527,
+   "open": 1,
+   "all_trades": 69,
    "all_wins": 30,
-   "all_net": 649
+   "all_net": 122
   },
   "gap_fade": {
    "desc": "gap >=1% that reverses: target yesterday's close",
@@ -1000,7 +1018,7 @@
  "gate": {
   "ready": false,
   "passed": [],
-  "closest": "gap_go",
+  "closest": "gap_fade",
   "verdict": "No account has passed. 29 of the 60 days needed so far.",
   "days": 29,
   "rules": {
@@ -1122,11 +1140,11 @@
     ]
    },
    "orb60": {
-    "days": 28,
-    "trades": 84,
-    "net": -12700,
-    "per_trade": -151,
-    "t": -3.36,
+    "days": 29,
+    "trades": 85,
+    "net": -12323,
+    "per_trade": -145,
+    "t": -3.23,
     "drawdown": -13172,
     "passed": 0,
     "of": 7,
@@ -1136,31 +1154,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "28 of 60 days"
+      "now": "29 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "84 of 150 trades"
+      "now": "85 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -151 a trade"
+      "now": "Rs -145 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -3.36"
+      "now": "t = -3.23"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -4435 then Rs -8265"
+      "now": "Rs -4435 then Rs -7888"
      },
      {
       "id": "drawdown",
@@ -1177,11 +1195,11 @@
     ]
    },
    "gap_go": {
-    "days": 27,
-    "trades": 68,
-    "net": 649,
-    "per_trade": 10,
-    "t": -0.01,
+    "days": 28,
+    "trades": 69,
+    "net": 122,
+    "per_trade": 2,
+    "t": -0.11,
     "drawdown": -3483,
     "passed": 2,
     "of": 7,
@@ -1191,31 +1209,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "27 of 60 days"
+      "now": "28 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "68 of 150 trades"
+      "now": "69 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": true,
-      "now": "Rs +10 a trade"
+      "now": "Rs +2 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.01"
+      "now": "t = -0.11"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -755 then Rs +1405"
+      "now": "Rs -755 then Rs +878"
      },
      {
       "id": "drawdown",

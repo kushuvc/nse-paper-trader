@@ -181,3 +181,10 @@ NSE's own daily file: latest saved is 2026-12-16
 11:50  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day
 11:55  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day
 12:00  SKIP  ITC         orb60     ORB60 up: max 3 trades a day
+12:05  SKIP  BSE         orb60     ORB60 down: max 3 trades a day
+12:05  CLOSE ICICIBANK   target     @ 1656.05  net Rs +377 [orb60] (charges 78)
+12:10  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day
+12:10  SKIP  BAJFINANCE  orb30_2r  ORB30 up: max 3 trades a day
+12:10  SKIP  BAJFINANCE  orb60     ORB60 up: max 3 trades a day
+12:10  CLOSE INDIGO      stop       @ 5725.00  net Rs -527 [gap_go] (charges 42)
+12:10  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day
