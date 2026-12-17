@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 13:06 IST",
- "updated_ts": 1797492974,
+ "updated": "2026-12-17 13:16 IST",
+ "updated_ts": 1797493575,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -328,8 +328,6 @@
  ],
  "today_net": 983.0,
  "log": [
-  "10:35  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:35  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
   "10:40  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day",
   "10:45  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
   "10:45  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
@@ -387,7 +385,9 @@
   "12:40  SKIP  LT          orb60     ORB60 up: max 3 trades a day",
   "12:45  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
   "13:05  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
-  "13:05  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day"
+  "13:05  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day",
+  "13:10  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day",
+  "13:10  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 588,
  "all_wins": 303,
