@@ -153,3 +153,12 @@ NSE's own daily file: latest saved is 2026-12-16
 10:45  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day
 10:45  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day
 10:45  CLOSE ULTRACEMCO  stop       @ 11975.00  net Rs -471 [vwap] (charges 81)
+10:55  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day
+10:55  SKIP  APOLLOHOSP  orb60     ORB60 up: max 3 trades a day
+10:55  SKIP  BAJAJ-AUTO  vwap      VWAP loss: max 3 trades a day
+11:00  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day
+11:00  SKIP  BEL         orb60     ORB60 down: max 3 trades a day
+11:00  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day
+11:00  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day
+11:00  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day
+11:00  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day

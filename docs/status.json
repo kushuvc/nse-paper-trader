@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 10:51 IST",
- "updated_ts": 1797484875,
+ "updated": "2026-12-17 11:01 IST",
+ "updated_ts": 1797485477,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -292,15 +292,6 @@
  ],
  "today_net": 38.0,
  "log": [
-  "09:55  SKIP  JIOFIN      learner   via orb30_2r (expects +0.16R): max 3 trades a day",
-  "09:55  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
-  "09:55  SKIP  TMPV        learner   via orb30_2r (expects +0.08R): max 3 trades a day",
-  "09:55  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  ASIANPAINT  learner   via orb30_2r (expects +0.09R): max 3 trades a day",
-  "10:00  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  CLOSE AXISBANK    target     @ 1436.55  net Rs +1 [trap90] (charges 35)",
-  "10:00  SKIP  BSE         learner   via orb30_2r (expects +0.08R): max 3 trades a day",
-  "10:00  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  GRASIM      learner   via orb30_2r (expects +0.08R): max 3 trades a day",
   "10:00  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day",
@@ -351,7 +342,16 @@
   "10:45  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
   "10:45  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
   "10:45  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day",
-  "10:45  CLOSE ULTRACEMCO  stop       @ 11975.00  net Rs -471 [vwap] (charges 81)"
+  "10:45  CLOSE ULTRACEMCO  stop       @ 11975.00  net Rs -471 [vwap] (charges 81)",
+  "10:55  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day",
+  "10:55  SKIP  APOLLOHOSP  orb60     ORB60 up: max 3 trades a day",
+  "10:55  SKIP  BAJAJ-AUTO  vwap      VWAP loss: max 3 trades a day",
+  "11:00  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day",
+  "11:00  SKIP  BEL         orb60     ORB60 down: max 3 trades a day",
+  "11:00  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
+  "11:00  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day",
+  "11:00  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
+  "11:00  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 584,
  "all_wins": 300,
