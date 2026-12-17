@@ -81,3 +81,30 @@ NSE's own daily file: latest saved is 2026-12-16
 09:50  SKIP  SBIN        orb30_2r  ORB30 up: max 3 trades a day
 09:50  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day
 09:50  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day
+09:55  CLOSE ADANIENT    target     @ 2400.85  net Rs +233 [orb15] (charges 82)
+09:55  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  BAJAJ-AUTO  learner   via orb30_2r (expects +0.09R): max 3 trades a day
+09:55  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day
+09:55  SKIP  BAJAJFINSV  orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  BEL         learner   via orb30_2r (expects +0.08R): max 3 trades a day
+09:55  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  ITC         learner   via orb30_2r (expects +0.09R): max 3 trades a day
+09:55  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  JSWSTEEL    learner   via orb30_2r (expects +0.08R): max 3 trades a day
+09:55  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  JIOFIN      learner   via orb30_2r (expects +0.16R): max 3 trades a day
+09:55  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  TMPV        learner   via orb30_2r (expects +0.08R): max 3 trades a day
+09:55  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  ASIANPAINT  learner   via orb30_2r (expects +0.09R): max 3 trades a day
+10:00  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day
+10:00  CLOSE AXISBANK    target     @ 1436.55  net Rs +1 [trap90] (charges 35)
+10:00  SKIP  BSE         learner   via orb30_2r (expects +0.08R): max 3 trades a day
+10:00  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  GRASIM      learner   via orb30_2r (expects +0.08R): max 3 trades a day
+10:00  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day
+10:00  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day
+10:00  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day

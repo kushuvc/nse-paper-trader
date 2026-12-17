@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 09:51 IST",
- "updated_ts": 1797481266,
+ "updated": "2026-12-17 10:01 IST",
+ "updated_ts": 1797481868,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -35,17 +35,6 @@
    "entry_time": "09:30",
    "note": "tiny target, wide stop"
   },
-  "trap90|AXISBANK": {
-   "strategy": "trap90",
-   "symbol": "AXISBANK",
-   "side": 1,
-   "qty": 23,
-   "entry": 1434.4,
-   "stop": 1412.85,
-   "target": 1436.55,
-   "entry_time": "09:30",
-   "note": "tiny target, wide stop"
-  },
   "gap_go|INDIGO": {
    "strategy": "gap_go",
    "symbol": "INDIGO",
@@ -67,17 +56,6 @@
    "target": 861.1,
    "entry_time": "09:30",
    "note": "gap -1.2% and go"
-  },
-  "orb15|ADANIENT": {
-   "strategy": "orb15",
-   "symbol": "ADANIENT",
-   "side": -1,
-   "qty": 41,
-   "entry": 2409.5,
-   "stop": 2418.2,
-   "target": 2400.85,
-   "entry_time": "09:35",
-   "note": "ORB15 down"
   },
   "orb15|ADANIPORTS": {
    "strategy": "orb15",
@@ -177,36 +155,50 @@
    "score": 0.08
   }
  },
- "closed": [],
- "today_net": 0,
+ "closed": [
+  {
+   "strategy": "orb15",
+   "symbol": "ADANIENT",
+   "side": -1,
+   "qty": 41,
+   "entry": 2409.5,
+   "stop": 2418.2,
+   "target": 2400.85,
+   "entry_time": "09:35",
+   "note": "ORB15 down",
+   "date": "2026-12-17",
+   "exit": 2400.85,
+   "exit_time": "09:55",
+   "reason": "target",
+   "gross": 315.21,
+   "charges": 81.99,
+   "net": 233.22,
+   "r": 0.654,
+   "mode": "live"
+  },
+  {
+   "strategy": "trap90",
+   "symbol": "AXISBANK",
+   "side": 1,
+   "qty": 23,
+   "entry": 1434.4,
+   "stop": 1412.85,
+   "target": 1436.55,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop",
+   "date": "2026-12-17",
+   "exit": 1436.55,
+   "exit_time": "10:00",
+   "reason": "target",
+   "gross": 36.24,
+   "charges": 35.02,
+   "net": 1.22,
+   "r": 0.002,
+   "mode": "live"
+  }
+ ],
+ "today_net": 234.0,
  "log": [
-  "09:30  SKIP  ONGC        trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  POWERGRID   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  RELIANCE    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  SHRIRAMFIN  SHORT   64 @ 876.60  stop 884.35  target 861.10  [gap_go: gap -1.2% and go]",
-  "09:30  SKIP  SBIN        trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  SUNPHARMA   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TATACONSUM  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TATASTEEL   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TRENT       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:35  OPEN  ADANIENT    SHORT   41 @ 2409.50  stop 2418.20  target 2400.85  [orb15: ORB15 down]",
-  "09:35  OPEN  ADANIPORTS  SHORT   53 @ 1821.60  stop 1830.90  target 1812.35  [orb15: ORB15 down]",
-  "09:35  OPEN  ASIANPAINT  SHORT   39 @ 2550.40  stop 2560.60  target 2540.25  [orb15: ORB15 down]",
-  "09:35  SKIP  BSE         orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  BAJAJ-AUTO  orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  HDFCLIFE    orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  LT          orb15     ORB15 down: max 3 trades a day",
   "09:35  SKIP  M&M         orb15     ORB15 down: max 3 trades a day",
   "09:35  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day",
   "09:35  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day",
@@ -239,12 +231,81 @@
   "09:50  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day",
   "09:50  SKIP  SBIN        orb30_2r  ORB30 up: max 3 trades a day",
   "09:50  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day"
+  "09:50  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  CLOSE ADANIENT    target     @ 2400.85  net Rs +233 [orb15] (charges 82)",
+  "09:55  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  BAJAJ-AUTO  learner   via orb30_2r (expects +0.09R): max 3 trades a day",
+  "09:55  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day",
+  "09:55  SKIP  BAJAJFINSV  orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  BEL         learner   via orb30_2r (expects +0.08R): max 3 trades a day",
+  "09:55  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  ITC         learner   via orb30_2r (expects +0.09R): max 3 trades a day",
+  "09:55  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  JSWSTEEL    learner   via orb30_2r (expects +0.08R): max 3 trades a day",
+  "09:55  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  JIOFIN      learner   via orb30_2r (expects +0.16R): max 3 trades a day",
+  "09:55  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  TMPV        learner   via orb30_2r (expects +0.08R): max 3 trades a day",
+  "09:55  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  ASIANPAINT  learner   via orb30_2r (expects +0.09R): max 3 trades a day",
+  "10:00  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  CLOSE AXISBANK    target     @ 1436.55  net Rs +1 [trap90] (charges 35)",
+  "10:00  SKIP  BSE         learner   via orb30_2r (expects +0.08R): max 3 trades a day",
+  "10:00  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  GRASIM      learner   via orb30_2r (expects +0.08R): max 3 trades a day",
+  "10:00  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day"
  ],
- "all_trades": 579,
- "all_wins": 296,
- "all_net": -34546.0,
+ "all_trades": 581,
+ "all_wins": 298,
+ "all_net": -34312.0,
  "recent": [
+  {
+   "date": "2026-12-17",
+   "symbol": "AXISBANK",
+   "strategy": "trap90",
+   "side": "1",
+   "qty": "23",
+   "entry_time": "09:30",
+   "entry": "1434.4",
+   "stop": "1412.85",
+   "target": "1436.55",
+   "exit_time": "10:00",
+   "exit": "1436.55",
+   "reason": "target",
+   "gross": "36.24",
+   "charges": "35.02",
+   "net": "1.22",
+   "r": "0.002",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "ADANIENT",
+   "strategy": "orb15",
+   "side": "-1",
+   "qty": "41",
+   "entry_time": "09:35",
+   "entry": "2409.5",
+   "stop": "2418.2",
+   "target": "2400.85",
+   "exit_time": "09:55",
+   "exit": "2400.85",
+   "reason": "target",
+   "gross": "315.21",
+   "charges": "81.99",
+   "net": "233.22",
+   "r": "0.654",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-16",
    "symbol": "TECHM",
@@ -727,48 +788,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "TITAN",
-   "strategy": "gap_fade",
-   "side": "-1",
-   "qty": "13",
-   "entry_time": "09:30",
-   "entry": "4801.0",
-   "stop": "4838.05",
-   "target": "4749.4",
-   "exit_time": "15:15",
-   "exit": "4794.9",
-   "reason": "square-off",
-   "gross": "54.35",
-   "charges": "66.15",
-   "net": "-11.8",
-   "r": "-0.024",
-   "mode": "live",
-   "via": "",
-   "setup": ""
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "NESTLEIND",
-   "strategy": "vwap",
-   "side": "1",
-   "qty": "77",
-   "entry_time": "10:20",
-   "entry": "1290.6",
-   "stop": "1284.55",
-   "target": "1302.6",
-   "exit_time": "15:15",
-   "exit": "1292.5",
-   "reason": "square-off",
-   "gross": "106.52",
-   "charges": "82.26",
-   "net": "24.26",
-   "r": "0.052",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -799,17 +818,18 @@
   "2026-12-11": -431.0,
   "2026-12-14": -3609.0,
   "2026-12-15": -3154.0,
-  "2026-12-16": -6041.0
+  "2026-12-16": -6041.0,
+  "2026-12-17": 234.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 84,
-   "all_wins": 46,
-   "all_net": -2814
+   "today_trades": 1,
+   "today_net": 233,
+   "open": 2,
+   "all_trades": 85,
+   "all_wins": 47,
+   "all_net": -2581
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
@@ -858,12 +878,12 @@
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 84,
-   "all_wins": 71,
-   "all_net": -5485
+   "today_trades": 1,
+   "today_net": 1,
+   "open": 2,
+   "all_trades": 85,
+   "all_wins": 72,
+   "all_net": -5484
   },
   "learner": {
    "desc": "takes only the signals last night's model expects to profit",
@@ -879,8 +899,8 @@
   "ready": false,
   "passed": [],
   "closest": "gap_go",
-  "verdict": "No account has passed. 28 of the 60 days needed so far.",
-  "days": 28,
+  "verdict": "No account has passed. 29 of the 60 days needed so far.",
+  "days": 29,
   "rules": {
    "min_days": 60,
    "min_trades": 150,
@@ -890,11 +910,11 @@
   },
   "accounts": {
    "orb15": {
-    "days": 28,
-    "trades": 84,
-    "net": -2814,
-    "per_trade": -34,
-    "t": -0.98,
+    "days": 29,
+    "trades": 85,
+    "net": -2581,
+    "per_trade": -30,
+    "t": -0.9,
     "drawdown": -4689,
     "passed": 1,
     "of": 7,
@@ -904,31 +924,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "28 of 60 days"
+      "now": "29 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "84 of 150 trades"
+      "now": "85 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -34 a trade"
+      "now": "Rs -30 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.98"
+      "now": "t = -0.90"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -965 then Rs -1849"
+      "now": "Rs -965 then Rs -1616"
      },
      {
       "id": "drawdown",
@@ -1220,9 +1240,9 @@
     ]
    },
    "trap90": {
-    "days": 28,
-    "trades": 84,
-    "net": -5485,
+    "days": 29,
+    "trades": 85,
+    "net": -5484,
     "per_trade": -65,
     "t": -3.62,
     "drawdown": -5532,
@@ -1234,13 +1254,13 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "28 of 60 days"
+      "now": "29 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "84 of 150 trades"
+      "now": "85 of 150 trades"
      },
      {
       "id": "profit",
@@ -1258,7 +1278,7 @@
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1620 then Rs -3865"
+      "now": "Rs -1620 then Rs -3864"
      },
      {
       "id": "drawdown",
