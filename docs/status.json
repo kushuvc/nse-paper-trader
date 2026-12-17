@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 11:41 IST",
- "updated_ts": 1797487882,
+ "updated": "2026-12-17 11:51 IST",
+ "updated_ts": 1797488484,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -301,9 +301,6 @@
  ],
  "today_net": 409.0,
  "log": [
-  "10:15  SKIP  CIPLA       orb30_2r  ORB30 up: max 3 trades a day",
-  "10:15  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day",
-  "10:15  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  OPEN  BAJFINANCE  BUY     92 @ 1075.40  stop 1070.80  target 1084.60  [vwap: VWAP reclaim]",
   "10:20  OPEN  CIPLA       BUY     51 @ 1520.50  stop 1510.75  target 1530.20  [orb60: ORB60 up]",
   "10:20  OPEN  HCLTECH     BUY     59 @ 1453.40  stop 1445.00  target 1470.20  [vwap: VWAP reclaim]",
@@ -360,7 +357,10 @@
   "11:40  SKIP  BHARTIARTL  orb30_2r  ORB30 up: max 3 trades a day",
   "11:40  SKIP  BHARTIARTL  orb60     ORB60 up: max 3 trades a day",
   "11:40  SKIP  INFY        vwap      VWAP reclaim: max 3 trades a day",
-  "11:40  SKIP  SBIN        orb60     ORB60 up: max 3 trades a day"
+  "11:40  SKIP  SBIN        orb60     ORB60 up: max 3 trades a day",
+  "11:45  SKIP  ASIANPAINT  orb60     ORB60 up: max 3 trades a day",
+  "11:45  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day",
+  "11:50  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 585,
  "all_wins": 301,

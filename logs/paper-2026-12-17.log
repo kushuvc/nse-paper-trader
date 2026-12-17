@@ -176,3 +176,6 @@ NSE's own daily file: latest saved is 2026-12-16
 11:40  SKIP  BHARTIARTL  orb60     ORB60 up: max 3 trades a day
 11:40  SKIP  INFY        vwap      VWAP reclaim: max 3 trades a day
 11:40  SKIP  SBIN        orb60     ORB60 up: max 3 trades a day
+11:45  SKIP  ASIANPAINT  orb60     ORB60 up: max 3 trades a day
+11:45  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day
+11:50  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day
