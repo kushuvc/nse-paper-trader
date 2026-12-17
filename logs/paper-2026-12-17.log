@@ -249,3 +249,10 @@ NSE's own daily file: latest saved is 2026-12-16
 15:00  SKIP  TATACONSUM  vwap      VWAP reclaim: after 14:30
 15:00  SKIP  TATASTEEL   vwap      VWAP loss: after 14:30
 15:05  SKIP  HDFCBANK    vwap      VWAP loss: after 14:30
+15:15  CLOSE ADANIENT    square-off @ 2401.00  net Rs -312 [trap90] (charges 33)
+15:15  CLOSE ADANIENT    square-off @ 2401.00  net Rs +54 [orb30_2r] (charges 66)
+15:15  CLOSE HINDALCO    square-off @ 917.50  net Rs +87 [learner] (charges 50)
+15:15  CLOSE HINDALCO    square-off @ 917.50  net Rs +87 [orb30_2r] (charges 50)
+15:15  CLOSE M&M         square-off @ 3471.60  net Rs -315 [learner] (charges 22)
+15:15  CLOSE MAXHEALTH   square-off @ 1124.90  net Rs -107 [orb60] (charges 69)
+15:15  CLOSE SHRIRAMFIN  square-off @ 872.60  net Rs +174 [gap_go] (charges 59)

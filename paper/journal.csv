@@ -591,3 +591,10 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-17,HCLTECH,vwap,1,59,10:20,1453.4,1445.0,1470.2,13:35,1445.0,stop,-529.8,77.28,-607.08,-1.225,live,,
 2026-12-17,ETERNAL,learner,-1,89,09:50,402.45,408.05,391.25,14:05,408.05,stop,-512.83,38.19,-551.02,-1.106,live,orb30_2r,"short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market"
 2026-12-17,ETERNAL,orb30_2r,-1,89,09:50,402.45,408.05,391.25,14:05,408.05,stop,-512.83,38.19,-551.02,-1.106,live,,
+2026-12-17,ADANIENT,trap90,1,13,09:30,2421.5,2385.15,2425.15,15:15,2401.0,square-off,-279.04,33.21,-312.25,-0.661,live,,
+2026-12-17,ADANIENT,orb30_2r,-1,26,09:50,2406.6,2425.35,2369.2,15:15,2401.0,square-off,120.6,66.29,54.31,0.111,live,,
+2026-12-17,HINDALCO,learner,-1,51,09:50,920.55,930.35,900.95,15:15,917.5,square-off,136.8,49.72,87.08,0.174,live,orb30_2r,"short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market"
+2026-12-17,HINDALCO,orb30_2r,-1,51,09:50,920.55,930.35,900.95,15:15,917.5,square-off,136.8,49.72,87.08,0.174,live,,
+2026-12-17,M&M,learner,-1,6,09:50,3424.2,3497.15,3278.4,15:15,3471.6,square-off,-292.68,21.91,-314.59,-0.719,live,orb30_2r,"short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market"
+2026-12-17,MAXHEALTH,orb60,1,58,10:20,1125.1,1116.55,1133.6,15:15,1124.9,square-off,-37.7,69.19,-106.89,-0.216,live,,
+2026-12-17,SHRIRAMFIN,gap_go,-1,64,09:30,876.6,884.35,861.1,15:15,872.6,square-off,233.61,59.38,174.23,0.351,live,,
