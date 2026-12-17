@@ -256,3 +256,12 @@ NSE's own daily file: latest saved is 2026-12-16
 15:15  CLOSE M&M         square-off @ 3471.60  net Rs -315 [learner] (charges 22)
 15:15  CLOSE MAXHEALTH   square-off @ 1124.90  net Rs -107 [orb60] (charges 69)
 15:15  CLOSE SHRIRAMFIN  square-off @ 872.60  net Rs +174 [gap_go] (charges 59)
+2026-12-17: 20 closed (12 won), 0 still open, net Rs -668 after charges
+  orb15     3 trades, net Rs +878
+  orb30_2r  3 trades, net Rs -410
+  orb60     3 trades, net Rs +659
+  gap_go    2 trades, net Rs -353
+  gap_fade  0 trades, net Rs +0
+  vwap      3 trades, net Rs -354
+  trap90    3 trades, net Rs -310
+  learner   3 trades, net Rs -779
