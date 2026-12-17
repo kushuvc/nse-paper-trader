@@ -589,3 +589,5 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-17,BAJFINANCE,vwap,1,92,10:20,1075.4,1070.8,1084.6,12:25,1084.6,target,806.66,82.31,724.35,1.712,live,,
 2026-12-17,CIPLA,orb60,1,51,10:20,1520.5,1510.75,1530.2,13:25,1530.2,target,463.58,74.67,388.91,0.782,live,,
 2026-12-17,HCLTECH,vwap,1,59,10:20,1453.4,1445.0,1470.2,13:35,1445.0,stop,-529.8,77.28,-607.08,-1.225,live,,
+2026-12-17,ETERNAL,learner,-1,89,09:50,402.45,408.05,391.25,14:05,408.05,stop,-512.83,38.19,-551.02,-1.106,live,orb30_2r,"short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market"
+2026-12-17,ETERNAL,orb30_2r,-1,89,09:50,402.45,408.05,391.25,14:05,408.05,stop,-512.83,38.19,-551.02,-1.106,live,,
