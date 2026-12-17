@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 12:36 IST",
- "updated_ts": 1797491169,
+ "updated": "2026-12-17 12:46 IST",
+ "updated_ts": 1797491771,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -328,11 +328,6 @@
  ],
  "today_net": 983.0,
  "log": [
-  "10:35  SKIP  INFY        orb30_2r  ORB30 up: max 3 trades a day",
-  "10:35  SKIP  INFY        orb60     ORB60 up: max 3 trades a day",
-  "10:35  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day",
-  "10:35  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
-  "10:35  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
   "10:35  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day",
   "10:35  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
   "10:35  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
@@ -387,7 +382,12 @@
   "12:30  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day",
   "12:35  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day",
   "12:35  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day",
-  "12:35  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day"
+  "12:35  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day",
+  "12:40  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day",
+  "12:40  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
+  "12:40  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day",
+  "12:40  SKIP  LT          orb60     ORB60 up: max 3 trades a day",
+  "12:45  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 588,
  "all_wins": 303,
