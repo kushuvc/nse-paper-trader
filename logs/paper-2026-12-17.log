@@ -188,3 +188,13 @@ NSE's own daily file: latest saved is 2026-12-16
 12:10  SKIP  BAJFINANCE  orb60     ORB60 up: max 3 trades a day
 12:10  CLOSE INDIGO      stop       @ 5725.00  net Rs -527 [gap_go] (charges 42)
 12:10  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day
+12:15  SKIP  M&M         vwap      VWAP loss: max 3 trades a day
+2026-12-17: 8 closed (6 won), 12 still open, net Rs +259 after charges
+  orb15     3 trades, net Rs +878
+  orb30_2r  0 trades, net Rs +0
+  orb60     1 trades, net Rs +377
+  gap_go    1 trades, net Rs -527
+  gap_fade  0 trades, net Rs +0
+  vwap      1 trades, net Rs -471
+  trap90    2 trades, net Rs +2
+  learner   0 trades, net Rs +0

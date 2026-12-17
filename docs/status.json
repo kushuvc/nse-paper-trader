@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17 12:11 IST",
- "updated_ts": 1797489687,
- "in_session": true,
+ "updated": "2026-12-17 12:15 IST",
+ "updated_ts": 1797489941,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -319,7 +319,6 @@
  ],
  "today_net": 259.0,
  "log": [
-  "10:20  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
   "10:20  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day",
   "10:25  SKIP  DRREDDY     orb30_2r  ORB30 up: max 3 trades a day",
@@ -378,7 +377,8 @@
   "12:10  SKIP  BAJFINANCE  orb30_2r  ORB30 up: max 3 trades a day",
   "12:10  SKIP  BAJFINANCE  orb60     ORB60 up: max 3 trades a day",
   "12:10  CLOSE INDIGO      stop       @ 5725.00  net Rs -527 [gap_go] (charges 42)",
-  "12:10  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day"
+  "12:10  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day",
+  "12:15  SKIP  M&M         vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 587,
  "all_wins": 302,
