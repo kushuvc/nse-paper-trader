@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 11:21 IST",
- "updated_ts": 1797486679,
+ "updated": "2026-12-17 11:31 IST",
+ "updated_ts": 1797487281,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -45,17 +45,6 @@
    "target": 861.1,
    "entry_time": "09:30",
    "note": "gap -1.2% and go"
-  },
-  "orb15|ADANIPORTS": {
-   "strategy": "orb15",
-   "symbol": "ADANIPORTS",
-   "side": -1,
-   "qty": 53,
-   "entry": 1821.6,
-   "stop": 1830.9,
-   "target": 1812.35,
-   "entry_time": "09:35",
-   "note": "ORB15 down"
   },
   "orb30_2r|ADANIENT": {
    "strategy": "orb30_2r",
@@ -288,13 +277,30 @@
    "net": -471.11,
    "r": -1.338,
    "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "ADANIPORTS",
+   "side": -1,
+   "qty": 53,
+   "entry": 1821.6,
+   "stop": 1830.9,
+   "target": 1812.35,
+   "entry_time": "09:35",
+   "note": "ORB15 down",
+   "date": "2026-12-17",
+   "exit": 1812.35,
+   "exit_time": "11:25",
+   "reason": "target",
+   "gross": 451.73,
+   "charges": 81.19,
+   "net": 370.54,
+   "r": 0.752,
+   "mode": "live"
   }
  ],
- "today_net": 38.0,
+ "today_net": 409.0,
  "log": [
-  "10:05  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day",
-  "10:05  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day",
-  "10:05  SKIP  HDFCLIFE    learner   via orb30_2r (expects +0.08R): max 3 trades a day",
   "10:05  SKIP  HDFCLIFE    orb30_2r  ORB30 down: max 3 trades a day",
   "10:05  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day",
   "10:05  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day",
@@ -351,12 +357,36 @@
   "11:10  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
   "11:10  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day",
   "11:15  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
-  "11:20  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day"
+  "11:20  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day",
+  "11:25  CLOSE ADANIPORTS  target     @ 1812.35  net Rs +371 [orb15] (charges 81)",
+  "11:25  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day",
+  "11:25  SKIP  LT          vwap      VWAP loss: max 3 trades a day"
  ],
- "all_trades": 584,
- "all_wins": 300,
- "all_net": -34508.0,
+ "all_trades": 585,
+ "all_wins": 301,
+ "all_net": -34137.0,
  "recent": [
+  {
+   "date": "2026-12-17",
+   "symbol": "ADANIPORTS",
+   "strategy": "orb15",
+   "side": "-1",
+   "qty": "53",
+   "entry_time": "09:35",
+   "entry": "1821.6",
+   "stop": "1830.9",
+   "target": "1812.35",
+   "exit_time": "11:25",
+   "exit": "1812.35",
+   "reason": "target",
+   "gross": "451.73",
+   "charges": "81.19",
+   "net": "370.54",
+   "r": "0.752",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-17",
    "symbol": "ULTRACEMCO",
@@ -860,27 +890,6 @@
    "mode": "live",
    "via": "gap_fade",
    "setup": "long, before 10:30, flat market, against gap, normal stop, after usual delivery, after a mixed market"
-  },
-  {
-   "date": "2026-12-16",
-   "symbol": "JIOFIN",
-   "strategy": "orb15",
-   "side": "1",
-   "qty": "468",
-   "entry_time": "09:35",
-   "entry": "213.33",
-   "stop": "212.5",
-   "target": "214.1",
-   "exit_time": "09:45",
-   "exit": "212.5",
-   "reason": "stop",
-   "gross": "-428.3",
-   "charges": "82.27",
-   "net": "-510.57",
-   "r": "-1.314",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -912,17 +921,17 @@
   "2026-12-14": -3609.0,
   "2026-12-15": -3154.0,
   "2026-12-16": -6041.0,
-  "2026-12-17": 38.0
+  "2026-12-17": 409.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 2,
-   "today_net": 507,
-   "open": 1,
-   "all_trades": 86,
-   "all_wins": 48,
-   "all_net": -2307
+   "today_trades": 3,
+   "today_net": 878,
+   "open": 0,
+   "all_trades": 87,
+   "all_wins": 49,
+   "all_net": -1937
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
@@ -1004,10 +1013,10 @@
   "accounts": {
    "orb15": {
     "days": 29,
-    "trades": 86,
-    "net": -2307,
-    "per_trade": -27,
-    "t": -0.82,
+    "trades": 87,
+    "net": -1937,
+    "per_trade": -22,
+    "t": -0.74,
     "drawdown": -4689,
     "passed": 1,
     "of": 7,
@@ -1023,25 +1032,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "86 of 150 trades"
+      "now": "87 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -27 a trade"
+      "now": "Rs -22 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.82"
+      "now": "t = -0.74"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1508 then Rs -799"
+      "now": "Rs -1508 then Rs -429"
      },
      {
       "id": "drawdown",
