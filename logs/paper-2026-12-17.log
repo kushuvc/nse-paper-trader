@@ -116,3 +116,18 @@ NSE's own daily file: latest saved is 2026-12-16
 10:05  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day
 10:05  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day
 10:10  CLOSE APOLLOHOSP  target     @ 9571.85  net Rs +1 [trap90] (charges 30)
+10:15  SKIP  CIPLA       orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  BAJFINANCE  BUY     92 @ 1075.40  stop 1070.80  target 1084.60  [vwap: VWAP reclaim]
+10:20  OPEN  CIPLA       BUY     51 @ 1520.50  stop 1510.75  target 1530.20  [orb60: ORB60 up]
+10:20  OPEN  HCLTECH     BUY     59 @ 1453.40  stop 1445.00  target 1470.20  [vwap: VWAP reclaim]
+10:20  OPEN  ICICIBANK   BUY     53 @ 1646.80  stop 1637.50  target 1656.05  [orb60: ORB60 up]
+10:20  OPEN  MAXHEALTH   BUY     58 @ 1125.10  stop 1116.55  target 1133.60  [orb60: ORB60 up]
+10:20  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day
+10:20  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day
+10:20  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day
+10:20  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day
+10:20  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day
