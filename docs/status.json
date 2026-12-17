@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 12:26 IST",
- "updated_ts": 1797490568,
+ "updated": "2026-12-17 12:36 IST",
+ "updated_ts": 1797491169,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -328,12 +328,6 @@
  ],
  "today_net": 983.0,
  "log": [
-  "10:25  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
-  "10:25  OPEN  ULTRACEMCO  SHORT    8 @ 11931.00  stop 11975.00  target 11843.00  [vwap: VWAP loss]",
-  "10:35  SKIP  HDFCBANK    orb15     ORB15 up: max 3 trades a day",
-  "10:35  SKIP  HDFCBANK    orb30_2r  ORB30 up: max 3 trades a day",
-  "10:35  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day",
-  "10:35  SKIP  INFY        orb15     ORB15 up: max 3 trades a day",
   "10:35  SKIP  INFY        orb30_2r  ORB30 up: max 3 trades a day",
   "10:35  SKIP  INFY        orb60     ORB60 up: max 3 trades a day",
   "10:35  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day",
@@ -387,7 +381,13 @@
   "12:20  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
   "12:25  CLOSE BAJFINANCE  target     @ 1084.60  net Rs +724 [vwap] (charges 82)",
   "12:25  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day",
-  "12:25  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day"
+  "12:25  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day",
+  "12:30  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day",
+  "12:30  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day",
+  "12:30  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day",
+  "12:35  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day",
+  "12:35  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day",
+  "12:35  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 588,
  "all_wins": 303,
