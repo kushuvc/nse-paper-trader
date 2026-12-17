@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 11:11 IST",
- "updated_ts": 1797486078,
+ "updated": "2026-12-17 11:21 IST",
+ "updated_ts": 1797486679,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -292,8 +292,6 @@
  ],
  "today_net": 38.0,
  "log": [
-  "10:00  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  CLOSE ASIANPAINT  target     @ 2540.25  net Rs +274 [orb15] (charges 82)",
   "10:05  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day",
   "10:05  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day",
   "10:05  SKIP  HDFCLIFE    learner   via orb30_2r (expects +0.08R): max 3 trades a day",
@@ -351,7 +349,9 @@
   "11:05  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
   "11:05  SKIP  ONGC        vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
-  "11:10  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day"
+  "11:10  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day",
+  "11:15  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
+  "11:20  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 584,
  "all_wins": 300,
