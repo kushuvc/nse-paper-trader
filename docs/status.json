@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 10:21 IST",
- "updated_ts": 1797483071,
+ "updated": "2026-12-17 10:31 IST",
+ "updated_ts": 1797483672,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -186,6 +186,17 @@
    "target": 1133.6,
    "entry_time": "10:20",
    "note": "ORB60 up"
+  },
+  "vwap|ULTRACEMCO": {
+   "strategy": "vwap",
+   "symbol": "ULTRACEMCO",
+   "side": -1,
+   "qty": 8,
+   "entry": 11931.0,
+   "stop": 11975.0,
+   "target": 11843.0,
+   "entry_time": "10:25",
+   "note": "VWAP loss"
   }
  },
  "closed": [
@@ -272,10 +283,6 @@
  ],
  "today_net": 509.0,
  "log": [
-  "09:50  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
-  "09:50  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
   "09:50  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day",
   "09:50  SKIP  SHRIRAMFIN  learner   via orb30_2r (expects +0.09R): max 3 trades a day",
   "09:50  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day",
@@ -331,7 +338,11 @@
   "10:20  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
   "10:20  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
   "10:20  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day"
+  "10:20  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day",
+  "10:25  SKIP  DRREDDY     orb30_2r  ORB30 up: max 3 trades a day",
+  "10:25  SKIP  DRREDDY     orb60     ORB60 up: max 3 trades a day",
+  "10:25  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
+  "10:25  OPEN  ULTRACEMCO  SHORT    8 @ 11931.00  stop 11975.00  target 11843.00  [vwap: VWAP loss]"
  ],
  "all_trades": 583,
  "all_wins": 300,
@@ -944,7 +955,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 2,
+   "open": 3,
    "all_trades": 84,
    "all_wins": 33,
    "all_net": -7704
