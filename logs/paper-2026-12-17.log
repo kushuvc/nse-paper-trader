@@ -54,3 +54,30 @@ NSE's own daily file: latest saved is 2026-12-16
 09:35  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  SBIN        orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  BEL         orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  ITC         orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  TCS         orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  ADANIENT    SHORT   26 @ 2406.60  stop 2425.35  target 2369.20  [orb30_2r: ORB30 down]
+09:50  OPEN  ETERNAL     SHORT   89 @ 402.45  stop 408.05  target 391.25  [learner via orb30_2r, expects +0.08R: short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market]
+09:50  OPEN  ETERNAL     SHORT   89 @ 402.45  stop 408.05  target 391.25  [orb30_2r: ORB30 down]
+09:50  OPEN  HINDALCO    SHORT   51 @ 920.55  stop 930.35  target 900.95  [learner via orb30_2r, expects +0.08R: short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market]
+09:50  OPEN  HINDALCO    SHORT   51 @ 920.55  stop 930.35  target 900.95  [orb30_2r: ORB30 down]
+09:50  OPEN  M&M         SHORT    6 @ 3424.20  stop 3497.15  target 3278.40  [learner via orb30_2r, expects +0.08R: short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market]
+09:50  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  MARUTI      learner   via orb30_2r (expects +0.08R): max 3 trades a day
+09:50  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  SHRIRAMFIN  learner   via orb30_2r (expects +0.09R): max 3 trades a day
+09:50  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  SBIN        orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day
