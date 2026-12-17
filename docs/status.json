@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 12:16 IST",
- "updated_ts": 1797489966,
+ "updated": "2026-12-17 12:26 IST",
+ "updated_ts": 1797490568,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -109,17 +109,6 @@
    "via": "orb30_2r",
    "setup": "short, before 10:30, with market, no gap, wide stop, after usual delivery, with yesterday's market",
    "score": 0.08
-  },
-  "vwap|BAJFINANCE": {
-   "strategy": "vwap",
-   "symbol": "BAJFINANCE",
-   "side": 1,
-   "qty": 92,
-   "entry": 1075.4,
-   "stop": 1070.8,
-   "target": 1084.6,
-   "entry_time": "10:20",
-   "note": "VWAP reclaim"
   },
   "orb60|CIPLA": {
    "strategy": "orb60",
@@ -315,14 +304,30 @@
    "net": -527.14,
    "r": -1.124,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "BAJFINANCE",
+   "side": 1,
+   "qty": 92,
+   "entry": 1075.4,
+   "stop": 1070.8,
+   "target": 1084.6,
+   "entry_time": "10:20",
+   "note": "VWAP reclaim",
+   "date": "2026-12-17",
+   "exit": 1084.6,
+   "exit_time": "12:25",
+   "reason": "target",
+   "gross": 806.66,
+   "charges": 82.31,
+   "net": 724.35,
+   "r": 1.712,
+   "mode": "live"
   }
  ],
- "today_net": 259.0,
+ "today_net": 983.0,
  "log": [
-  "10:20  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day",
-  "10:25  SKIP  DRREDDY     orb30_2r  ORB30 up: max 3 trades a day",
-  "10:25  SKIP  DRREDDY     orb60     ORB60 up: max 3 trades a day",
   "10:25  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
   "10:25  OPEN  ULTRACEMCO  SHORT    8 @ 11931.00  stop 11975.00  target 11843.00  [vwap: VWAP loss]",
   "10:35  SKIP  HDFCBANK    orb15     ORB15 up: max 3 trades a day",
@@ -378,12 +383,37 @@
   "12:10  SKIP  BAJFINANCE  orb60     ORB60 up: max 3 trades a day",
   "12:10  CLOSE INDIGO      stop       @ 5725.00  net Rs -527 [gap_go] (charges 42)",
   "12:10  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day",
-  "12:15  SKIP  M&M         vwap      VWAP loss: max 3 trades a day"
+  "12:15  SKIP  M&M         vwap      VWAP loss: max 3 trades a day",
+  "12:20  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
+  "12:25  CLOSE BAJFINANCE  target     @ 1084.60  net Rs +724 [vwap] (charges 82)",
+  "12:25  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day",
+  "12:25  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day"
  ],
- "all_trades": 587,
- "all_wins": 302,
- "all_net": -34287.0,
+ "all_trades": 588,
+ "all_wins": 303,
+ "all_net": -33563.0,
  "recent": [
+  {
+   "date": "2026-12-17",
+   "symbol": "BAJFINANCE",
+   "strategy": "vwap",
+   "side": "1",
+   "qty": "92",
+   "entry_time": "10:20",
+   "entry": "1075.4",
+   "stop": "1070.8",
+   "target": "1084.6",
+   "exit_time": "12:25",
+   "exit": "1084.6",
+   "reason": "target",
+   "gross": "806.66",
+   "charges": "82.31",
+   "net": "724.35",
+   "r": "1.712",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-17",
    "symbol": "INDIGO",
@@ -887,27 +917,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-16",
-   "symbol": "ETERNAL",
-   "strategy": "orb15",
-   "side": "1",
-   "qty": "169",
-   "entry_time": "09:35",
-   "entry": "413.3",
-   "stop": "410.35",
-   "target": "416.25",
-   "exit_time": "09:55",
-   "exit": "410.35",
-   "reason": "stop",
-   "gross": "-526.39",
-   "charges": "71.67",
-   "net": "-598.06",
-   "r": "-1.2",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -939,7 +948,7 @@
   "2026-12-14": -3609.0,
   "2026-12-15": -3154.0,
   "2026-12-16": -6041.0,
-  "2026-12-17": 259.0
+  "2026-12-17": 983.0
  },
  "by_strategy": {
   "orb15": {
@@ -989,12 +998,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 1,
-   "today_net": -471,
-   "open": 2,
-   "all_trades": 85,
-   "all_wins": 33,
-   "all_net": -8175
+   "today_trades": 2,
+   "today_net": 253,
+   "open": 1,
+   "all_trades": 86,
+   "all_wins": 34,
+   "all_net": -7451
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1306,10 +1315,10 @@
    },
    "vwap": {
     "days": 29,
-    "trades": 85,
-    "net": -8175,
-    "per_trade": -96,
-    "t": -1.6,
+    "trades": 86,
+    "net": -7451,
+    "per_trade": -87,
+    "t": -1.45,
     "drawdown": -8236,
     "passed": 1,
     "of": 7,
@@ -1325,25 +1334,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "85 of 150 trades"
+      "now": "86 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -96 a trade"
+      "now": "Rs -87 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.60"
+      "now": "t = -1.45"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -4407 then Rs -3768"
+      "now": "Rs -5017 then Rs -2434"
      },
      {
       "id": "drawdown",
