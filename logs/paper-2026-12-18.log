@@ -264,3 +264,19 @@ NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
   2026-12-18: saved. 1358 of 2803 shares rose (49.1%), Nifty 50 25,729 (+0.27%), 49.5% of the money traded was taken for delivery, India VIX 13.39.
 1 new. 114 days saved, 2026-07-08 to 2026-12-18.
 Latest day, 2026-12-18: 1358 of 2803 shares rose (49.1%), Nifty 50 25,729 (+0.27%), 49.5% of the money traded was taken for delivery, India VIX 13.39.
+PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
+Learner: model from 88 days of history
+NSE's own daily file: latest saved is 2026-12-18
+18:52  SKIP  BAJFINANCE  orb60     ORB60 up: past square-off
+18:52  SKIP  ULTRACEMCO  orb15     ORB15 up: past square-off
+18:52  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: past square-off
+18:52  SKIP  ULTRACEMCO  orb60     ORB60 up: past square-off
+2026-12-18: 17 closed (9 won), 0 still open, net Rs -1277 after charges
+  orb15     3 trades, net Rs -415
+  orb30_2r  3 trades, net Rs +616
+  orb60     3 trades, net Rs +790
+  gap_go    1 trades, net Rs -589
+  gap_fade  1 trades, net Rs -473
+  vwap      3 trades, net Rs -1210
+  trap90    3 trades, net Rs +4
+  learner   0 trades, net Rs +0

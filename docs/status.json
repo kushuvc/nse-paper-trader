@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18 18:52 IST",
- "updated_ts": 1797600139,
+ "updated_ts": 1797600170,
  "in_session": false,
  "strategies": [
   "orb15",
@@ -357,10 +357,6 @@
  ],
  "today_net": -1277.0,
  "log": [
-  "11:55  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day",
-  "11:55  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
-  "11:55  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day",
-  "12:00  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
   "12:00  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
   "12:05  SKIP  ITC         vwap      VWAP loss: max 3 trades a day",
   "12:10  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
@@ -416,7 +412,11 @@
   "15:29  SKIP  HINDUNILVR  orb60     ORB60 up: past square-off",
   "15:29  SKIP  ITC         orb30_2r  ORB30 up: past square-off",
   "15:29  SKIP  ITC         orb60     ORB60 up: past square-off",
-  "15:29  SKIP  TATASTEEL   vwap      VWAP reclaim: past square-off"
+  "15:29  SKIP  TATASTEEL   vwap      VWAP reclaim: past square-off",
+  "18:52  SKIP  BAJFINANCE  orb60     ORB60 up: past square-off",
+  "18:52  SKIP  ULTRACEMCO  orb15     ORB15 up: past square-off",
+  "18:52  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: past square-off",
+  "18:52  SKIP  ULTRACEMCO  orb60     ORB60 up: past square-off"
  ],
  "all_trades": 616,
  "all_wins": 317,
