@@ -62,3 +62,12 @@ NSE's own daily file: latest saved is 2026-12-17
 10:05  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day
 10:10  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day
 10:10  SKIP  BAJFINANCE  orb30_2r  ORB30 up: max 3 trades a day
+10:15  CLOSE BSE         stop       @ 4184.95  net Rs -473 [gap_fade] (charges 22)
+10:15  SKIP  BSE         orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  BSE         BUY      6 @ 4216.90  stop 4134.90  target 4298.90  [orb60: ORB60 up]
+10:20  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  MAXHEALTH   BUY     40 @ 1134.70  stop 1122.45  target 1146.95  [orb60: ORB60 up]
+10:20  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day
