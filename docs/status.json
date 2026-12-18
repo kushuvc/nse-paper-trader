@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 11:21 IST",
- "updated_ts": 1797573079,
+ "updated": "2026-12-18 11:31 IST",
+ "updated_ts": 1797573681,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -286,13 +286,6 @@
  ],
  "today_net": -2137.0,
  "log": [
-  "10:30  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day",
-  "10:30  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:30  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
-  "10:30  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:30  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
-  "10:30  OPEN  BAJAJ-AUTO  SHORT    9 @ 10373.00  stop 10400.00  target 10319.00  [vwap: VWAP loss]",
-  "10:30  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
   "10:30  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
   "10:30  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day",
   "10:30  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
@@ -345,7 +338,14 @@
   "11:05  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
   "11:10  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day",
   "11:20  CLOSE BAJAJ-AUTO  stop       @ 10400.00  net Rs -361 [vwap] (charges 80)",
-  "11:20  CLOSE HDFCLIFE    stop       @ 599.20  net Rs -423 [vwap] (charges 82)"
+  "11:20  CLOSE HDFCLIFE    stop       @ 599.20  net Rs -423 [vwap] (charges 82)",
+  "11:25  SKIP  BHARTIARTL  vwap      VWAP loss: max 3 trades a day",
+  "11:25  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 608,
  "all_wins": 312,
