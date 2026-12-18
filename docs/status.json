@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 11:31 IST",
- "updated_ts": 1797573681,
+ "updated": "2026-12-18 11:41 IST",
+ "updated_ts": 1797574282,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -13,17 +13,6 @@
  ],
  "date": "2026-12-18",
  "open": {
-  "gap_go|INDIGO": {
-   "strategy": "gap_go",
-   "symbol": "INDIGO",
-   "side": -1,
-   "qty": 13,
-   "entry": 5502.0,
-   "stop": 5539.5,
-   "target": 5427.0,
-   "entry_time": "09:30",
-   "note": "gap -3.8% and go"
-  },
   "orb15|ADANIPORTS": {
    "strategy": "orb15",
    "symbol": "ADANIPORTS",
@@ -282,20 +271,30 @@
    "net": -422.95,
    "r": -1.407,
    "mode": "live"
+  },
+  {
+   "strategy": "gap_go",
+   "symbol": "INDIGO",
+   "side": -1,
+   "qty": 13,
+   "entry": 5502.0,
+   "stop": 5539.5,
+   "target": 5427.0,
+   "entry_time": "09:30",
+   "note": "gap -3.8% and go",
+   "date": "2026-12-18",
+   "exit": 5539.5,
+   "exit_time": "11:35",
+   "reason": "stop",
+   "gross": -516.21,
+   "charges": 72.44,
+   "net": -588.65,
+   "r": -1.207,
+   "mode": "live"
   }
  ],
- "today_net": -2137.0,
+ "today_net": -2726.0,
  "log": [
-  "10:30  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
-  "10:30  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day",
-  "10:30  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
-  "10:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
-  "10:35  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:35  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:35  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day",
-  "10:35  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
-  "10:35  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day",
   "10:40  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day",
   "10:40  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day",
   "10:40  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day",
@@ -345,12 +344,43 @@
   "11:30  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
-  "11:30  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day"
+  "11:30  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
+  "11:35  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day",
+  "11:35  SKIP  HDFCBANK    orb15     ORB15 up: max 3 trades a day",
+  "11:35  SKIP  HDFCBANK    orb30_2r  ORB30 up: max 3 trades a day",
+  "11:35  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day",
+  "11:35  CLOSE INDIGO      stop       @ 5539.50  net Rs -589 [gap_go] (charges 72)",
+  "11:35  SKIP  INDIGO      orb30_2r  ORB30 up: max 3 trades a day",
+  "11:35  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day",
+  "11:35  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day",
+  "11:35  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
+  "11:35  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day"
  ],
- "all_trades": 608,
+ "all_trades": 609,
  "all_wins": 312,
- "all_net": -37352.0,
+ "all_net": -37940.0,
  "recent": [
+  {
+   "date": "2026-12-18",
+   "symbol": "INDIGO",
+   "strategy": "gap_go",
+   "side": "-1",
+   "qty": "13",
+   "entry_time": "09:30",
+   "entry": "5502.0",
+   "stop": "5539.5",
+   "target": "5427.0",
+   "exit_time": "11:35",
+   "exit": "5539.5",
+   "reason": "stop",
+   "gross": "-516.21",
+   "charges": "72.44",
+   "net": "-588.65",
+   "r": "-1.207",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-18",
    "symbol": "HDFCLIFE",
@@ -854,27 +884,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "ULTRACEMCO",
-   "strategy": "vwap",
-   "side": "-1",
-   "qty": "8",
-   "entry_time": "10:25",
-   "entry": "11931.0",
-   "stop": "11975.0",
-   "target": "11843.0",
-   "exit_time": "10:45",
-   "exit": "11975.0",
-   "reason": "stop",
-   "gross": "-390.25",
-   "charges": "80.86",
-   "net": "-471.11",
-   "r": "-1.338",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -907,7 +916,7 @@
   "2026-12-15": -3154.0,
   "2026-12-16": -6041.0,
   "2026-12-17": -669.0,
-  "2026-12-18": -2138.0
+  "2026-12-18": -2727.0
  },
  "by_strategy": {
   "orb15": {
@@ -939,12 +948,12 @@
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 1,
-   "all_trades": 70,
+   "today_trades": 1,
+   "today_net": -589,
+   "open": 0,
+   "all_trades": 71,
    "all_wins": 31,
-   "all_net": 296
+   "all_net": -292
   },
   "gap_fade": {
    "desc": "gap >=1% that reverses: target yesterday's close",
@@ -986,7 +995,7 @@
  "gate": {
   "ready": false,
   "passed": [],
-  "closest": "gap_go",
+  "closest": "gap_fade",
   "verdict": "No account has passed. 30 of the 60 days needed so far.",
   "days": 30,
   "rules": {
@@ -1163,13 +1172,13 @@
     ]
    },
    "gap_go": {
-    "days": 28,
-    "trades": 70,
-    "net": 296,
-    "per_trade": 4,
-    "t": -0.08,
+    "days": 29,
+    "trades": 71,
+    "net": -292,
+    "per_trade": -4,
+    "t": -0.19,
     "drawdown": -3483,
-    "passed": 2,
+    "passed": 1,
     "of": 7,
     "ready": false,
     "checks": [
@@ -1177,31 +1186,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "28 of 60 days"
+      "now": "29 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "70 of 150 trades"
+      "now": "71 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
-      "ok": true,
-      "now": "Rs +4 a trade"
+      "ok": false,
+      "now": "Rs -4 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.08"
+      "now": "t = -0.19"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -908 then Rs +1204"
+      "now": "Rs -908 then Rs +616"
      },
      {
       "id": "drawdown",
