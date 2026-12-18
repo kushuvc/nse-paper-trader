@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 09:31 IST",
- "updated_ts": 1797566462,
+ "updated": "2026-12-18 09:41 IST",
+ "updated_ts": 1797567063,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -35,28 +35,6 @@
    "entry_time": "09:30",
    "note": "gap +5.8% fading"
   },
-  "trap90|BAJFINANCE": {
-   "strategy": "trap90",
-   "symbol": "BAJFINANCE",
-   "side": 1,
-   "qty": 30,
-   "entry": 1075.4,
-   "stop": 1059.25,
-   "target": 1077.0,
-   "entry_time": "09:30",
-   "note": "tiny target, wide stop"
-  },
-  "trap90|CIPLA": {
-   "strategy": "trap90",
-   "symbol": "CIPLA",
-   "side": 1,
-   "qty": 21,
-   "entry": 1522.3,
-   "stop": 1499.45,
-   "target": 1524.6,
-   "entry_time": "09:30",
-   "note": "tiny target, wide stop"
-  },
   "gap_go|INDIGO": {
    "strategy": "gap_go",
    "symbol": "INDIGO",
@@ -67,10 +45,84 @@
    "target": 5427.0,
    "entry_time": "09:30",
    "note": "gap -3.8% and go"
+  },
+  "orb15|ADANIPORTS": {
+   "strategy": "orb15",
+   "symbol": "ADANIPORTS",
+   "side": -1,
+   "qty": 33,
+   "entry": 1834.7,
+   "stop": 1849.75,
+   "target": 1819.7,
+   "entry_time": "09:35",
+   "note": "ORB15 down"
+  },
+  "orb15|BAJAJFINSV": {
+   "strategy": "orb15",
+   "symbol": "BAJAJFINSV",
+   "side": -1,
+   "qty": 54,
+   "entry": 1845.5,
+   "stop": 1853.45,
+   "target": 1837.6,
+   "entry_time": "09:35",
+   "note": "ORB15 down"
+  },
+  "orb15|CIPLA": {
+   "strategy": "orb15",
+   "symbol": "CIPLA",
+   "side": 1,
+   "qty": 65,
+   "entry": 1526.6,
+   "stop": 1520.25,
+   "target": 1532.9,
+   "entry_time": "09:35",
+   "note": "ORB15 up"
   }
  },
- "closed": [],
- "today_net": 0,
+ "closed": [
+  {
+   "strategy": "trap90",
+   "symbol": "BAJFINANCE",
+   "side": 1,
+   "qty": 30,
+   "entry": 1075.4,
+   "stop": 1059.25,
+   "target": 1077.0,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop",
+   "date": "2026-12-18",
+   "exit": 1077.0,
+   "exit_time": "09:35",
+   "reason": "target",
+   "gross": 35.09,
+   "charges": 34.24,
+   "net": 0.85,
+   "r": 0.002,
+   "mode": "live"
+  },
+  {
+   "strategy": "trap90",
+   "symbol": "CIPLA",
+   "side": 1,
+   "qty": 21,
+   "entry": 1522.3,
+   "stop": 1499.45,
+   "target": 1524.6,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop",
+   "date": "2026-12-18",
+   "exit": 1524.6,
+   "exit_time": "09:35",
+   "reason": "target",
+   "gross": 35.5,
+   "charges": 33.93,
+   "net": 1.57,
+   "r": 0.003,
+   "mode": "live"
+  }
+ ],
+ "today_net": 2.0,
  "log": [
   "09:30  OPEN  ADANIENT    BUY     13 @ 2421.40  stop 2385.05  target 2425.05  [trap90: tiny target, wide stop]",
   "09:30  OPEN  BSE         SHORT    5 @ 4096.30  stop 4184.95  target 3947.50  [gap_fade: gap +5.8% fading]",
@@ -83,12 +135,71 @@
   "09:30  SKIP  SUNPHARMA   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  TATASTEEL   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day"
+  "09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day",
+  "09:35  OPEN  ADANIPORTS  SHORT   33 @ 1834.70  stop 1849.75  target 1819.70  [orb15: ORB15 down]",
+  "09:35  CLOSE BAJFINANCE  target     @ 1077.00  net Rs +1 [trap90] (charges 34)",
+  "09:35  OPEN  BAJAJFINSV  SHORT   54 @ 1845.50  stop 1853.45  target 1837.60  [orb15: ORB15 down]",
+  "09:35  CLOSE CIPLA       target     @ 1524.60  net Rs +2 [trap90] (charges 34)",
+  "09:35  OPEN  CIPLA       BUY     65 @ 1526.60  stop 1520.25  target 1532.90  [orb15: ORB15 up]",
+  "09:35  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day",
+  "09:35  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
+  "09:35  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day",
+  "09:35  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day",
+  "09:35  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
+  "09:35  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  INFY        orb15     ORB15 up: max 3 trades a day",
+  "09:40  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
+  "09:40  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day",
+  "09:40  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
+  "09:40  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day"
  ],
- "all_trades": 599,
- "all_wins": 308,
- "all_net": -35214.0,
+ "all_trades": 601,
+ "all_wins": 310,
+ "all_net": -35212.0,
  "recent": [
+  {
+   "date": "2026-12-18",
+   "symbol": "CIPLA",
+   "strategy": "trap90",
+   "side": "1",
+   "qty": "21",
+   "entry_time": "09:30",
+   "entry": "1522.3",
+   "stop": "1499.45",
+   "target": "1524.6",
+   "exit_time": "09:35",
+   "exit": "1524.6",
+   "reason": "target",
+   "gross": "35.5",
+   "charges": "33.93",
+   "net": "1.57",
+   "r": "0.003",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "BAJFINANCE",
+   "strategy": "trap90",
+   "side": "1",
+   "qty": "30",
+   "entry_time": "09:30",
+   "entry": "1075.4",
+   "stop": "1059.25",
+   "target": "1077.0",
+   "exit_time": "09:35",
+   "exit": "1077.0",
+   "reason": "target",
+   "gross": "35.09",
+   "charges": "34.24",
+   "net": "0.85",
+   "r": "0.002",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-17",
    "symbol": "SHRIRAMFIN",
@@ -571,48 +682,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-16",
-   "symbol": "ETERNAL",
-   "strategy": "learner",
-   "side": "-1",
-   "qty": "86",
-   "entry_time": "12:35",
-   "entry": "407.9",
-   "stop": "413.65",
-   "target": "396.4",
-   "exit_time": "15:15",
-   "exit": "406.85",
-   "reason": "square-off",
-   "gross": "76.29",
-   "charges": "37.16",
-   "net": "39.13",
-   "r": "0.079",
-   "mode": "live",
-   "via": "orb30_2r",
-   "setup": "short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market"
-  },
-  {
-   "date": "2026-12-16",
-   "symbol": "DRREDDY",
-   "strategy": "orb30_2r",
-   "side": "-1",
-   "qty": "31",
-   "entry_time": "09:50",
-   "entry": "1366.9",
-   "stop": "1383.0",
-   "target": "1334.7",
-   "exit_time": "15:15",
-   "exit": "1369.2",
-   "reason": "square-off",
-   "gross": "-88.26",
-   "charges": "44.96",
-   "net": "-133.22",
-   "r": "-0.267",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -644,14 +713,15 @@
   "2026-12-14": -3609.0,
   "2026-12-15": -3154.0,
   "2026-12-16": -6041.0,
-  "2026-12-17": -669.0
+  "2026-12-17": -669.0,
+  "2026-12-18": 3.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 87,
    "all_wins": 49,
    "all_net": -1937
@@ -703,12 +773,12 @@
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 87,
-   "all_wins": 73,
-   "all_net": -5795
+   "today_trades": 2,
+   "today_net": 2,
+   "open": 1,
+   "all_trades": 89,
+   "all_wins": 75,
+   "all_net": -5793
   },
   "learner": {
    "desc": "takes only the signals last night's model expects to profit",
@@ -724,8 +794,8 @@
   "ready": false,
   "passed": [],
   "closest": "gap_fade",
-  "verdict": "No account has passed. 29 of the 60 days needed so far.",
-  "days": 29,
+  "verdict": "No account has passed. 30 of the 60 days needed so far.",
+  "days": 30,
   "rules": {
    "min_days": 60,
    "min_trades": 150,
@@ -1065,11 +1135,11 @@
     ]
    },
    "trap90": {
-    "days": 29,
-    "trades": 87,
-    "net": -5795,
-    "per_trade": -67,
-    "t": -3.77,
+    "days": 30,
+    "trades": 89,
+    "net": -5793,
+    "per_trade": -65,
+    "t": -3.76,
     "drawdown": -5842,
     "passed": 1,
     "of": 7,
@@ -1079,31 +1149,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "29 of 60 days"
+      "now": "30 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "87 of 150 trades"
+      "now": "89 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -67 a trade"
+      "now": "Rs -65 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -3.77"
+      "now": "t = -3.76"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1619 then Rs -4176"
+      "now": "Rs -1618 then Rs -4175"
      },
      {
       "id": "drawdown",
