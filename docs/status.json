@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 12:36 IST",
- "updated_ts": 1797577567,
+ "updated": "2026-12-18 12:46 IST",
+ "updated_ts": 1797578169,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -313,8 +313,6 @@
  ],
  "today_net": -1506.0,
  "log": [
-  "11:00  SKIP  ASIANPAINT  orb60     ORB60 up: max 3 trades a day",
-  "11:00  SKIP  CIPLA       orb60     ORB60 up: max 3 trades a day",
   "11:00  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
   "11:05  SKIP  BEL         orb15     ORB15 up: max 3 trades a day",
   "11:05  SKIP  BEL         orb30_2r  ORB30 up: max 3 trades a day",
@@ -372,7 +370,9 @@
   "12:25  SKIP  DRREDDY     orb30_2r  ORB30 up: max 3 trades a day",
   "12:25  SKIP  DRREDDY     orb60     ORB60 up: max 3 trades a day",
   "12:25  SKIP  MAXHEALTH   vwap      VWAP reclaim: max 3 trades a day",
-  "12:25  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day"
+  "12:25  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day",
+  "12:45  SKIP  ITC         vwap      VWAP loss: max 3 trades a day",
+  "12:45  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 611,
  "all_wins": 314,
