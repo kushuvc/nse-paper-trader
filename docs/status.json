@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 14:56 IST",
- "updated_ts": 1797585989,
+ "updated": "2026-12-18 15:06 IST",
+ "updated_ts": 1797586591,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -322,7 +322,6 @@
  ],
  "today_net": -1052.0,
  "log": [
-  "11:45  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day",
   "11:45  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day",
   "11:45  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day",
   "11:45  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day",
@@ -381,7 +380,8 @@
   "14:50  SKIP  SHRIRAMFIN  vwap      VWAP loss: after 14:30",
   "14:55  SKIP  ICICIBANK   orb15     ORB15 down: after 14:30",
   "14:55  SKIP  ICICIBANK   orb30_2r  ORB30 down: after 14:30",
-  "14:55  SKIP  ICICIBANK   orb60     ORB60 down: after 14:30"
+  "14:55  SKIP  ICICIBANK   orb60     ORB60 down: after 14:30",
+  "15:00  SKIP  ADANIPORTS  vwap      VWAP loss: after 14:30"
  ],
  "all_trades": 612,
  "all_wins": 315,
