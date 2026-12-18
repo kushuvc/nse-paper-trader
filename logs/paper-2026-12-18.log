@@ -224,3 +224,8 @@ NSE's own daily file: latest saved is 2026-12-17
 14:55  SKIP  ICICIBANK   orb30_2r  ORB30 down: after 14:30
 14:55  SKIP  ICICIBANK   orb60     ORB60 down: after 14:30
 15:00  SKIP  ADANIPORTS  vwap      VWAP loss: after 14:30
+15:10  SKIP  INFY        vwap      VWAP reclaim: after 14:30
+15:15  CLOSE ADANIPORTS  square-off @ 1836.60  net Rs -151 [orb15] (charges 64)
+15:15  CLOSE HINDALCO    square-off @ 939.35  net Rs +314 [orb30_2r] (charges 45)
+15:15  CLOSE JSWSTEEL    square-off @ 1316.20  net Rs -426 [vwap] (charges 82)
+15:15  CLOSE MAXHEALTH   square-off @ 1137.30  net Rs +38 [orb60] (charges 48)
