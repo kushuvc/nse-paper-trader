@@ -229,3 +229,12 @@ NSE's own daily file: latest saved is 2026-12-17
 15:15  CLOSE HINDALCO    square-off @ 939.35  net Rs +314 [orb30_2r] (charges 45)
 15:15  CLOSE JSWSTEEL    square-off @ 1316.20  net Rs -426 [vwap] (charges 82)
 15:15  CLOSE MAXHEALTH   square-off @ 1137.30  net Rs +38 [orb60] (charges 48)
+2026-12-18: 17 closed (9 won), 0 still open, net Rs -1277 after charges
+  orb15     3 trades, net Rs -415
+  orb30_2r  3 trades, net Rs +616
+  orb60     3 trades, net Rs +790
+  gap_go    1 trades, net Rs -589
+  gap_fade  1 trades, net Rs -473
+  vwap      3 trades, net Rs -1210
+  trap90    3 trades, net Rs +4
+  learner   0 trades, net Rs +0
