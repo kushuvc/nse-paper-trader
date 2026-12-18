@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 13:16 IST",
- "updated_ts": 1797579973,
+ "updated": "2026-12-18 13:26 IST",
+ "updated_ts": 1797580575,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -313,12 +313,6 @@
  ],
  "today_net": -1506.0,
  "log": [
-  "11:05  SKIP  SBIN        orb60     ORB60 up: max 3 trades a day",
-  "11:05  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day",
-  "11:05  SKIP  TCS         orb60     ORB60 up: max 3 trades a day",
-  "11:05  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
-  "11:05  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
-  "11:10  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day",
   "11:20  CLOSE BAJAJ-AUTO  stop       @ 10400.00  net Rs -361 [vwap] (charges 80)",
   "11:20  CLOSE HDFCLIFE    stop       @ 599.20  net Rs -423 [vwap] (charges 82)",
   "11:25  SKIP  BHARTIARTL  vwap      VWAP loss: max 3 trades a day",
@@ -372,7 +366,13 @@
   "13:00  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day",
   "13:05  SKIP  MAXHEALTH   vwap      VWAP reclaim: max 3 trades a day",
   "13:10  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
-  "13:10  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day"
+  "13:10  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
+  "13:20  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
+  "13:20  SKIP  M&M         orb15     ORB15 down: max 3 trades a day",
+  "13:20  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day",
+  "13:20  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
+  "13:20  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
+  "13:25  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 611,
  "all_wins": 314,
