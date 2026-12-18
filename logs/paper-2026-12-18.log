@@ -174,14 +174,7 @@ NSE's own daily file: latest saved is 2026-12-17
 11:55  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day
 12:00  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day
 12:00  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day
-12:05  SKIP  ITC         vwap      VWAP loss: max 3 trades a day
-12:10  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day
-2026-12-18: 10 closed (4 won), 7 still open, net Rs -2726 after charges
-  orb15     2 trades, net Rs -264
-  orb30_2r  1 trades, net Rs -620
-  orb60     0 trades, net Rs +0
-  gap_go    1 trades, net Rs -589
-  gap_fade  1 trades, net Rs -473
-  vwap      2 trades, net Rs -783
-  trap90    3 trades, net Rs +4
-  learner   0 trades, net Rs +0
+Shift until 15:20 IST (started 12:16)
+NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
+0 new. 113 days saved, 2026-07-08 to 2026-12-17.
+Latest day, 2026-12-17: 1334 of 2808 shares rose (48.3%), Nifty 50 25,660 (-0.03%), 38.7% of the money traded was taken for delivery, India VIX 14.16.
