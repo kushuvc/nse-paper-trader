@@ -91,3 +91,15 @@ NSE's own daily file: latest saved is 2026-12-17
 10:30  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day
 10:30  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day
 10:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day
+10:35  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: max 3 trades a day
+10:35  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day
+10:35  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day
+10:35  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day
+10:35  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day
+10:35  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day
+10:40  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day
+10:40  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day
+10:40  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day
+10:40  SKIP  LT          orb15     ORB15 up: max 3 trades a day
+10:40  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day
+10:40  SKIP  LT          orb60     ORB60 up: max 3 trades a day
