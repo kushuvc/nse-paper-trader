@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 10:01 IST",
- "updated_ts": 1797568267,
+ "updated": "2026-12-18 10:11 IST",
+ "updated_ts": 1797568868,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -233,7 +233,14 @@
   "09:55  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day",
   "09:55  SKIP  NESTLEIND   orb30_2r  ORB30 up: max 3 trades a day",
   "10:00  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day",
-  "10:00  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day"
+  "10:00  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day",
+  "10:05  SKIP  APOLLOHOSP  orb15     ORB15 up: max 3 trades a day",
+  "10:05  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day",
+  "10:05  SKIP  INFY        orb30_2r  ORB30 up: max 3 trades a day",
+  "10:05  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day",
+  "10:05  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day",
+  "10:10  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day",
+  "10:10  SKIP  BAJFINANCE  orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 604,
  "all_wins": 312,
