@@ -211,3 +211,5 @@ NSE's own daily file: latest saved is 2026-12-17
 13:45  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day
 13:50  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day
 13:50  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day
+14:10  SKIP  INFY        vwap      VWAP reclaim: max 3 trades a day
+14:15  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day
