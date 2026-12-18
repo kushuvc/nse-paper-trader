@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 11:41 IST",
- "updated_ts": 1797574282,
+ "updated": "2026-12-18 11:51 IST",
+ "updated_ts": 1797574884,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -295,12 +295,6 @@
  ],
  "today_net": -2726.0,
  "log": [
-  "10:40  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day",
-  "10:40  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:40  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day",
-  "10:40  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
-  "10:40  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day",
-  "10:40  SKIP  LT          orb60     ORB60 up: max 3 trades a day",
   "10:45  SKIP  APOLLOHOSP  orb60     ORB60 up: max 3 trades a day",
   "10:45  SKIP  BAJAJFINSV  orb60     ORB60 up: max 3 trades a day",
   "10:45  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day",
@@ -354,7 +348,13 @@
   "11:35  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day",
   "11:35  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day",
   "11:35  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
-  "11:35  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day"
+  "11:35  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day",
+  "11:45  SKIP  BAJFINANCE  vwap      VWAP reclaim: max 3 trades a day",
+  "11:45  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day",
+  "11:45  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day",
+  "11:45  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day",
+  "11:45  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day",
+  "11:50  SKIP  MARUTI      orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 609,
  "all_wins": 312,
