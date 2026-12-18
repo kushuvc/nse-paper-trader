@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 09:21 IST",
- "updated_ts": 1797565860,
+ "updated": "2026-12-18 09:31 IST",
+ "updated_ts": 1797566462,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -12,10 +12,79 @@
   "trap90"
  ],
  "date": "2026-12-18",
- "open": {},
+ "open": {
+  "trap90|ADANIENT": {
+   "strategy": "trap90",
+   "symbol": "ADANIENT",
+   "side": 1,
+   "qty": 13,
+   "entry": 2421.4,
+   "stop": 2385.05,
+   "target": 2425.05,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  },
+  "gap_fade|BSE": {
+   "strategy": "gap_fade",
+   "symbol": "BSE",
+   "side": -1,
+   "qty": 5,
+   "entry": 4096.3,
+   "stop": 4184.95,
+   "target": 3947.5,
+   "entry_time": "09:30",
+   "note": "gap +5.8% fading"
+  },
+  "trap90|BAJFINANCE": {
+   "strategy": "trap90",
+   "symbol": "BAJFINANCE",
+   "side": 1,
+   "qty": 30,
+   "entry": 1075.4,
+   "stop": 1059.25,
+   "target": 1077.0,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  },
+  "trap90|CIPLA": {
+   "strategy": "trap90",
+   "symbol": "CIPLA",
+   "side": 1,
+   "qty": 21,
+   "entry": 1522.3,
+   "stop": 1499.45,
+   "target": 1524.6,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  },
+  "gap_go|INDIGO": {
+   "strategy": "gap_go",
+   "symbol": "INDIGO",
+   "side": -1,
+   "qty": 13,
+   "entry": 5502.0,
+   "stop": 5539.5,
+   "target": 5427.0,
+   "entry_time": "09:30",
+   "note": "gap -3.8% and go"
+  }
+ },
  "closed": [],
  "today_net": 0,
- "log": [],
+ "log": [
+  "09:30  OPEN  ADANIENT    BUY     13 @ 2421.40  stop 2385.05  target 2425.05  [trap90: tiny target, wide stop]",
+  "09:30  OPEN  BSE         SHORT    5 @ 4096.30  stop 4184.95  target 3947.50  [gap_fade: gap +5.8% fading]",
+  "09:30  OPEN  BAJFINANCE  BUY     30 @ 1075.40  stop 1059.25  target 1077.00  [trap90: tiny target, wide stop]",
+  "09:30  OPEN  CIPLA       BUY     21 @ 1522.30  stop 1499.45  target 1524.60  [trap90: tiny target, wide stop]",
+  "09:30  SKIP  COALINDIA   trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  INFY        trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  OPEN  INDIGO      SHORT   13 @ 5502.00  stop 5539.50  target 5427.00  [gap_go: gap -3.8% and go]",
+  "09:30  SKIP  NTPC        trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  SUNPHARMA   trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  TATASTEEL   trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day"
+ ],
  "all_trades": 599,
  "all_wins": 308,
  "all_net": -35214.0,
@@ -609,7 +678,7 @@
    "desc": "gap >=1% that continues: join, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 1,
    "all_trades": 70,
    "all_wins": 31,
    "all_net": 296
@@ -618,7 +687,7 @@
    "desc": "gap >=1% that reverses: target yesterday's close",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 1,
    "all_trades": 34,
    "all_wins": 16,
    "all_net": 1926
@@ -636,7 +705,7 @@
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 87,
    "all_wins": 73,
    "all_net": -5795
