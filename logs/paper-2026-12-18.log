@@ -138,3 +138,5 @@ NSE's own daily file: latest saved is 2026-12-17
 11:05  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day
 11:05  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day
 11:10  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day
+11:20  CLOSE BAJAJ-AUTO  stop       @ 10400.00  net Rs -361 [vwap] (charges 80)
+11:20  CLOSE HDFCLIFE    stop       @ 599.20  net Rs -423 [vwap] (charges 82)
