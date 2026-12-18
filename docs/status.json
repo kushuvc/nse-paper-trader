@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18 15:29 IST",
- "updated_ts": 1797587973,
+ "updated_ts": 1797587997,
  "in_session": false,
  "strategies": [
   "orb15",
@@ -357,11 +357,6 @@
  ],
  "today_net": -1277.0,
  "log": [
-  "11:55  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
-  "11:55  SKIP  BEL         vwap      VWAP loss: max 3 trades a day",
-  "11:55  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day",
-  "11:55  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
-  "11:55  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
   "11:55  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day",
   "11:55  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
   "11:55  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day",
@@ -416,7 +411,12 @@
   "15:15  CLOSE ADANIPORTS  square-off @ 1836.60  net Rs -151 [orb15] (charges 64)",
   "15:15  CLOSE HINDALCO    square-off @ 939.35  net Rs +314 [orb30_2r] (charges 45)",
   "15:15  CLOSE JSWSTEEL    square-off @ 1316.20  net Rs -426 [vwap] (charges 82)",
-  "15:15  CLOSE MAXHEALTH   square-off @ 1137.30  net Rs +38 [orb60] (charges 48)"
+  "15:15  CLOSE MAXHEALTH   square-off @ 1137.30  net Rs +38 [orb60] (charges 48)",
+  "15:29  SKIP  HINDUNILVR  orb30_2r  ORB30 up: past square-off",
+  "15:29  SKIP  HINDUNILVR  orb60     ORB60 up: past square-off",
+  "15:29  SKIP  ITC         orb30_2r  ORB30 up: past square-off",
+  "15:29  SKIP  ITC         orb60     ORB60 up: past square-off",
+  "15:29  SKIP  TATASTEEL   vwap      VWAP reclaim: past square-off"
  ],
  "all_trades": 616,
  "all_wins": 317,
