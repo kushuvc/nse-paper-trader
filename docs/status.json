@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 10:51 IST",
- "updated_ts": 1797571274,
+ "updated": "2026-12-18 11:01 IST",
+ "updated_ts": 1797571876,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -268,14 +268,6 @@
  ],
  "today_net": -1354.0,
  "log": [
-  "10:05  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day",
-  "10:05  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:10  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day",
-  "10:10  SKIP  BAJFINANCE  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:15  CLOSE BSE         stop       @ 4184.95  net Rs -473 [gap_fade] (charges 22)",
-  "10:15  SKIP  BSE         orb15     ORB15 up: max 3 trades a day",
-  "10:15  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day",
-  "10:15  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  OPEN  BSE         BUY      6 @ 4216.90  stop 4134.90  target 4298.90  [orb60: ORB60 up]",
   "10:20  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day",
   "10:20  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day",
@@ -327,7 +319,15 @@
   "10:45  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
   "10:50  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day",
   "10:50  SKIP  ONGC        orb60     ORB60 up: max 3 trades a day",
-  "10:50  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day"
+  "10:50  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day",
+  "10:55  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day",
+  "10:55  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day",
+  "10:55  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day",
+  "11:00  SKIP  ASIANPAINT  orb15     ORB15 up: max 3 trades a day",
+  "11:00  SKIP  ASIANPAINT  orb30_2r  ORB30 up: max 3 trades a day",
+  "11:00  SKIP  ASIANPAINT  orb60     ORB60 up: max 3 trades a day",
+  "11:00  SKIP  CIPLA       orb60     ORB60 up: max 3 trades a day",
+  "11:00  SKIP  INFY        vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 606,
  "all_wins": 312,
