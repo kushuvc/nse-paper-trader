@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 13:46 IST",
- "updated_ts": 1797840980,
+ "updated": "2026-12-21 13:56 IST",
+ "updated_ts": 1797841582,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -347,8 +347,6 @@
  ],
  "today_net": -540.0,
  "log": [
-  "11:20  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
-  "11:20  SKIP  KOTAKBANK   vwap      VWAP loss: max 3 trades a day",
   "11:20  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
   "11:20  CLOSE TRENT       target     @ 3275.80  net Rs +501 [gap_fade] (charges 28)",
   "11:25  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day",
@@ -406,7 +404,9 @@
   "13:40  SKIP  M&M         orb15     ORB15 up: max 3 trades a day",
   "13:40  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day",
   "13:45  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
-  "13:45  SKIP  TCS         vwap      VWAP loss: max 3 trades a day"
+  "13:45  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
+  "13:55  SKIP  ADANIENT    vwap      VWAP loss: max 3 trades a day",
+  "13:55  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 625,
  "all_wins": 323,
