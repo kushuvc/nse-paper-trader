@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 12:46 IST",
- "updated_ts": 1797837370,
+ "updated": "2026-12-21 12:56 IST",
+ "updated_ts": 1797837971,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -347,8 +347,6 @@
  ],
  "today_net": -540.0,
  "log": [
-  "10:45  CLOSE COALINDIA   target     @ 385.75  net Rs +213 [orb15] (charges 82)",
-  "10:45  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day",
   "10:45  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day",
   "10:45  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day",
   "10:55  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day",
@@ -406,7 +404,9 @@
   "12:40  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
   "12:45  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
   "12:45  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day",
-  "12:45  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day"
+  "12:45  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day",
+  "12:55  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day",
+  "12:55  SKIP  TCS         orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 625,
  "all_wins": 323,
