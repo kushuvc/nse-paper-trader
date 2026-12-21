@@ -58,3 +58,13 @@ NSE's own daily file: latest saved is 2026-12-18
 10:00  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day
 10:00  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day
 10:00  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day
+10:05  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day
+10:05  SKIP  TCS         orb15     ORB15 down: max 3 trades a day
+10:05  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day
+10:10  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day
+10:10  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day
+10:10  CLOSE CIPLA       stop       @ 1567.25  net Rs -596 [orb15] (charges 74)
+10:10  SKIP  COALINDIA   orb30_2r  ORB30 down: max 3 trades a day
+10:10  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day
