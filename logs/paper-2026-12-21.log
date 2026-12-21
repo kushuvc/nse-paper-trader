@@ -20,3 +20,16 @@ NSE's own daily file: latest saved is 2026-12-18
 09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day
 09:30  OPEN  TRENT       BUY      8 @ 3208.40  stop 3152.60  target 3275.80  [gap_fade: gap -2.7% fading]
 09:30  SKIP  TRENT       trap90    tiny target, wide stop: max 3 trades a day
+09:35  CLOSE BSE         target     @ 4362.05  net Rs +1 [trap90] (charges 32)
+09:35  CLOSE BAJAJ-AUTO  target     @ 10393.55  net Rs +1 [trap90] (charges 33)
+09:35  CLOSE BEL         target     @ 428.00  net Rs +2 [trap90] (charges 35)
+09:35  OPEN  CIPLA       SHORT   48 @ 1557.00  stop 1567.25  target 1546.80  [orb15: ORB15 down]
+09:35  OPEN  COALINDIA   SHORT  258 @ 387.05  stop 388.35  target 385.75  [orb15: ORB15 down]
+09:35  OPEN  JSWSTEEL    SHORT   70 @ 1309.20  stop 1316.25  target 1302.20  [orb15: ORB15 down]
+09:35  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
