@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 11:31 IST",
- "updated_ts": 1797832896,
+ "updated": "2026-12-21 11:41 IST",
+ "updated_ts": 1797833498,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,9 +324,6 @@
  ],
  "today_net": -822.0,
  "log": [
-  "10:20  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
-  "10:20  OPEN  HINDUNILVR  SHORT   46 @ 2159.80  stop 2168.35  target 2142.80  [vwap: VWAP loss]",
-  "10:20  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day",
   "10:20  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
   "10:20  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
@@ -383,7 +380,10 @@
   "11:30  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
-  "11:30  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day"
+  "11:30  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
+  "11:35  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day",
+  "11:35  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
+  "11:40  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 624,
  "all_wins": 322,
