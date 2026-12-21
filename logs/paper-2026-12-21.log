@@ -127,3 +127,8 @@ NSE's own daily file: latest saved is 2026-12-18
 11:05  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day
 11:10  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day
 11:10  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day
+11:15  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day
+11:20  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day
+11:20  SKIP  KOTAKBANK   vwap      VWAP loss: max 3 trades a day
+11:20  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day
+11:20  CLOSE TRENT       target     @ 3275.80  net Rs +501 [gap_fade] (charges 28)
