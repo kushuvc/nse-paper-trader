@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 09:51 IST",
- "updated_ts": 1797826882,
+ "updated": "2026-12-21 10:01 IST",
+ "updated_ts": 1797827484,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -133,6 +133,20 @@
    "target": 1214.1,
    "entry_time": "09:50",
    "note": "ORB30 down"
+  },
+  "learner|ADANIPORTS": {
+   "strategy": "learner",
+   "symbol": "ADANIPORTS",
+   "side": -1,
+   "qty": 14,
+   "entry": 1815.7,
+   "stop": 1850.85,
+   "target": 1745.5,
+   "entry_time": "09:55",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, before 10:30, with market, against gap, wide stop, after usual delivery, after a mixed market",
+   "score": 0.067
   }
  },
  "closed": [
@@ -242,7 +256,16 @@
   "09:50  OPEN  RELIANCE    SHORT   45 @ 1235.90  stop 1246.85  target 1214.10  [orb30_2r: ORB30 down]",
   "09:50  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
   "09:50  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day"
+  "09:50  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  OPEN  ADANIPORTS  SHORT   14 @ 1815.70  stop 1850.85  target 1745.50  [learner via orb30_2r, expects +0.07R: short, before 10:30, with market, against gap, wide stop, after usual delivery, after a mixed market]",
+  "09:55  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day",
+  "09:55  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day",
+  "10:00  SKIP  BSE         orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 619,
  "all_wins": 320,
