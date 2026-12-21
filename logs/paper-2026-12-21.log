@@ -132,3 +132,9 @@ NSE's own daily file: latest saved is 2026-12-18
 11:20  SKIP  KOTAKBANK   vwap      VWAP loss: max 3 trades a day
 11:20  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day
 11:20  CLOSE TRENT       target     @ 3275.80  net Rs +501 [gap_fade] (charges 28)
+11:25  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day
+11:25  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day
+11:30  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day
+11:30  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day
+11:30  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day
+11:30  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day

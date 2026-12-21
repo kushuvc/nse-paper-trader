@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 11:21 IST",
- "updated_ts": 1797832295,
+ "updated": "2026-12-21 11:31 IST",
+ "updated_ts": 1797832896,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,12 +324,6 @@
  ],
  "today_net": -822.0,
  "log": [
-  "10:15  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:20  OPEN  BSE         SHORT    9 @ 4284.50  stop 4339.85  target 4229.20  [orb60: ORB60 down]",
-  "10:20  OPEN  BAJFINANCE  SHORT   92 @ 1078.10  stop 1081.45  target 1071.50  [vwap: VWAP loss]",
-  "10:20  OPEN  COALINDIA   SHORT  258 @ 386.40  stop 388.05  target 384.75  [orb60: ORB60 down]",
-  "10:20  OPEN  EICHERMOT   SHORT   11 @ 8435.50  stop 8471.75  target 8399.25  [orb60: ORB60 down]",
-  "10:20  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
   "10:20  OPEN  HINDUNILVR  SHORT   46 @ 2159.80  stop 2168.35  target 2142.80  [vwap: VWAP loss]",
   "10:20  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day",
@@ -383,7 +377,13 @@
   "11:20  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
   "11:20  SKIP  KOTAKBANK   vwap      VWAP loss: max 3 trades a day",
   "11:20  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
-  "11:20  CLOSE TRENT       target     @ 3275.80  net Rs +501 [gap_fade] (charges 28)"
+  "11:20  CLOSE TRENT       target     @ 3275.80  net Rs +501 [gap_fade] (charges 28)",
+  "11:25  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day",
+  "11:25  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 624,
  "all_wins": 322,
