@@ -33,3 +33,19 @@ NSE's own daily file: latest saved is 2026-12-18
 09:40  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  ITC         orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  INFY        orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  ETERNAL     SHORT   76 @ 402.65  stop 409.15  target 389.65  [orb30_2r: ORB30 down]
+09:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  LT          orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  LT          SHORT   12 @ 4318.30  stop 4357.00  target 4240.90  [orb30_2r: ORB30 down]
+09:50  OPEN  RELIANCE    SHORT   45 @ 1235.90  stop 1246.85  target 1214.10  [orb30_2r: ORB30 down]
+09:50  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day

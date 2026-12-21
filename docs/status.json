@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 09:41 IST",
- "updated_ts": 1797826281,
+ "updated": "2026-12-21 09:51 IST",
+ "updated_ts": 1797826882,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -100,6 +100,39 @@
    "target": 1302.2,
    "entry_time": "09:35",
    "note": "ORB15 down"
+  },
+  "orb30_2r|ETERNAL": {
+   "strategy": "orb30_2r",
+   "symbol": "ETERNAL",
+   "side": -1,
+   "qty": 76,
+   "entry": 402.65,
+   "stop": 409.15,
+   "target": 389.65,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
+  },
+  "orb30_2r|LT": {
+   "strategy": "orb30_2r",
+   "symbol": "LT",
+   "side": -1,
+   "qty": 12,
+   "entry": 4318.3,
+   "stop": 4357.0,
+   "target": 4240.9,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
+  },
+  "orb30_2r|RELIANCE": {
+   "strategy": "orb30_2r",
+   "symbol": "RELIANCE",
+   "side": -1,
+   "qty": 45,
+   "entry": 1235.9,
+   "stop": 1246.85,
+   "target": 1214.1,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
   }
  },
  "closed": [
@@ -193,7 +226,23 @@
   "09:40  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day"
+  "09:40  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  INFY        orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day",
+  "09:50  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day",
+  "09:50  OPEN  ETERNAL     SHORT   76 @ 402.65  stop 409.15  target 389.65  [orb30_2r: ORB30 down]",
+  "09:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  LT          orb15     ORB15 down: max 3 trades a day",
+  "09:50  OPEN  LT          SHORT   12 @ 4318.30  stop 4357.00  target 4240.90  [orb30_2r: ORB30 down]",
+  "09:50  OPEN  RELIANCE    SHORT   45 @ 1235.90  stop 1246.85  target 1214.10  [orb30_2r: ORB30 down]",
+  "09:50  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 619,
  "all_wins": 320,
@@ -772,7 +821,7 @@
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 90,
    "all_wins": 41,
    "all_net": -6005
