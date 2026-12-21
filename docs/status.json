@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 10:51 IST",
- "updated_ts": 1797830491,
+ "updated": "2026-12-21 11:01 IST",
+ "updated_ts": 1797831092,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -315,13 +315,6 @@
  ],
  "today_net": -1323.0,
  "log": [
-  "10:00  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day",
-  "10:05  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:05  SKIP  TCS         orb15     ORB15 down: max 3 trades a day",
   "10:05  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
   "10:10  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day",
   "10:10  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
@@ -374,7 +367,14 @@
   "10:45  CLOSE COALINDIA   target     @ 385.75  net Rs +213 [orb15] (charges 82)",
   "10:45  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day",
   "10:45  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:45  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day"
+  "10:45  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day",
+  "10:55  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day",
+  "10:55  SKIP  BHARTIARTL  orb30_2r  ORB30 up: max 3 trades a day",
+  "10:55  SKIP  BHARTIARTL  orb60     ORB60 up: max 3 trades a day",
+  "10:55  SKIP  INFY        orb30_2r  ORB30 up: max 3 trades a day",
+  "10:55  SKIP  INFY        orb60     ORB60 up: max 3 trades a day",
+  "10:55  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day",
+  "11:00  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 623,
  "all_wins": 321,
