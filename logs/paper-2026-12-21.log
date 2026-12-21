@@ -204,3 +204,4 @@ NSE's own daily file: latest saved is 2026-12-18
 14:30  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day
 14:30  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day
 14:30  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day
+14:45  SKIP  ADANIENT    vwap      VWAP loss: after 14:30
