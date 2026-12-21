@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 11:41 IST",
- "updated_ts": 1797833498,
+ "updated": "2026-12-21 11:51 IST",
+ "updated_ts": 1797834099,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -158,6 +158,20 @@
    "target": 1315.4,
    "entry_time": "10:25",
    "note": "VWAP loss"
+  },
+  "learner|SBILIFE": {
+   "strategy": "learner",
+   "symbol": "SBILIFE",
+   "side": -1,
+   "qty": 24,
+   "entry": 1804.8,
+   "stop": 1825.5,
+   "target": 1763.4,
+   "entry_time": "11:50",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market",
+   "score": 0.06
   }
  },
  "closed": [
@@ -324,11 +338,6 @@
  ],
  "today_net": -822.0,
  "log": [
-  "10:20  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day",
-  "10:20  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
-  "10:20  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:20  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day",
-  "10:20  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
@@ -383,7 +392,12 @@
   "11:30  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
   "11:35  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day",
   "11:35  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
-  "11:40  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day"
+  "11:40  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day",
+  "11:50  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day",
+  "11:50  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day",
+  "11:50  OPEN  SBILIFE     SHORT   24 @ 1804.80  stop 1825.50  target 1763.40  [learner via orb30_2r, expects +0.06R: short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market]",
+  "11:50  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day",
+  "11:50  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 624,
  "all_wins": 322,
