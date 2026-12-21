@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21 12:11 IST",
- "updated_ts": 1797835302,
- "in_session": true,
+ "updated": "2026-12-21 12:15 IST",
+ "updated_ts": 1797835541,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -338,10 +338,6 @@
  ],
  "today_net": -822.0,
  "log": [
-  "10:25  OPEN  DRREDDY     SHORT   45 @ 1337.40  stop 1348.45  target 1315.40  [vwap: VWAP loss]",
-  "10:25  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
-  "10:25  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
-  "10:25  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
   "10:25  SKIP  ITC         orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  LT          orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day",
@@ -397,7 +393,11 @@
   "11:55  SKIP  BEL         vwap      VWAP reclaim: max 3 trades a day",
   "12:00  SKIP  ADANIENT    vwap      VWAP loss: max 3 trades a day",
   "12:00  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day",
-  "12:05  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day"
+  "12:05  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day",
+  "12:15  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
+  "12:15  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
+  "12:15  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day",
+  "12:15  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 624,
  "all_wins": 322,

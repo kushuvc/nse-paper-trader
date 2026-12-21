@@ -153,3 +153,16 @@ NSE's own daily file: latest saved is 2026-12-18
 12:00  SKIP  ADANIENT    vwap      VWAP loss: max 3 trades a day
 12:00  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day
 12:05  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day
+12:15  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day
+12:15  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day
+12:15  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day
+12:15  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day
+2026-12-21: 8 closed (5 won), 14 still open, net Rs -822 after charges
+  orb15     2 trades, net Rs -382
+  orb30_2r  0 trades, net Rs +0
+  orb60     0 trades, net Rs +0
+  gap_go    0 trades, net Rs +0
+  gap_fade  1 trades, net Rs +501
+  vwap      2 trades, net Rs -945
+  trap90    3 trades, net Rs +4
+  learner   0 trades, net Rs +0
