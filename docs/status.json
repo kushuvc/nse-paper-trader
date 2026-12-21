@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 16:37 IST",
- "updated_ts": 1797851258,
+ "updated": "2026-12-21 16:38 IST",
+ "updated_ts": 1797851281,
  "in_session": false,
  "strategies": [
   "orb15",
@@ -463,10 +463,6 @@
  ],
  "today_net": 755.0,
  "log": [
-  "12:40  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
-  "12:45  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
-  "12:45  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day",
-  "12:45  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day",
   "12:55  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day",
   "12:55  SKIP  TCS         orb30_2r  ORB30 down: max 3 trades a day",
   "13:05  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day",
@@ -522,7 +518,11 @@
   "15:20  SKIP  INDIGO      orb15     ORB15 up: past square-off",
   "15:20  SKIP  INDIGO      orb30_2r  ORB30 up: past square-off",
   "15:20  SKIP  INDIGO      orb60     ORB60 up: past square-off",
-  "15:20  SKIP  SHRIRAMFIN  vwap      VWAP loss: past square-off"
+  "15:20  SKIP  SHRIRAMFIN  vwap      VWAP loss: past square-off",
+  "16:37  SKIP  HDFCBANK    vwap      VWAP loss: past square-off",
+  "16:37  SKIP  ITC         vwap      VWAP loss: past square-off",
+  "16:37  SKIP  INFY        vwap      VWAP reclaim: past square-off",
+  "16:37  SKIP  POWERGRID   vwap      VWAP reclaim: past square-off"
  ],
  "all_trades": 638,
  "all_wins": 331,
