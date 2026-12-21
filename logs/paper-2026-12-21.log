@@ -146,3 +146,9 @@ NSE's own daily file: latest saved is 2026-12-18
 11:50  OPEN  SBILIFE     SHORT   24 @ 1804.80  stop 1825.50  target 1763.40  [learner via orb30_2r, expects +0.06R: short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market]
 11:50  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day
 11:50  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day
+11:55  SKIP  APOLLOHOSP  orb15     ORB15 up: max 3 trades a day
+11:55  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day
+11:55  SKIP  APOLLOHOSP  orb60     ORB60 up: max 3 trades a day
+11:55  SKIP  BEL         vwap      VWAP reclaim: max 3 trades a day
+12:00  SKIP  ADANIENT    vwap      VWAP loss: max 3 trades a day
+12:00  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day
