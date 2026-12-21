@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 14:26 IST",
- "updated_ts": 1797843387,
+ "updated": "2026-12-21 14:36 IST",
+ "updated_ts": 1797843989,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -347,10 +347,6 @@
  ],
  "today_net": -540.0,
  "log": [
-  "11:35  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day",
-  "11:35  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
-  "11:40  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day",
-  "11:50  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day",
   "11:50  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day",
   "11:50  OPEN  SBILIFE     SHORT   24 @ 1804.80  stop 1825.50  target 1763.40  [learner via orb30_2r, expects +0.06R: short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market]",
   "11:50  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day",
@@ -406,7 +402,11 @@
   "14:20  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day",
   "14:25  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
   "14:25  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day",
-  "14:25  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day"
+  "14:25  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
+  "14:30  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
+  "14:30  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day",
+  "14:30  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
+  "14:30  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 625,
  "all_wins": 323,
