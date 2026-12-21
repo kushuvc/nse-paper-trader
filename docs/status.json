@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 14:46 IST",
- "updated_ts": 1797844591,
+ "updated": "2026-12-21 14:56 IST",
+ "updated_ts": 1797845192,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -347,10 +347,6 @@
  ],
  "today_net": -540.0,
  "log": [
-  "11:50  OPEN  SBILIFE     SHORT   24 @ 1804.80  stop 1825.50  target 1763.40  [learner via orb30_2r, expects +0.06R: short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market]",
-  "11:50  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day",
-  "11:50  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day",
-  "11:55  SKIP  APOLLOHOSP  orb15     ORB15 up: max 3 trades a day",
   "11:55  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day",
   "11:55  SKIP  APOLLOHOSP  orb60     ORB60 up: max 3 trades a day",
   "11:55  SKIP  BEL         vwap      VWAP reclaim: max 3 trades a day",
@@ -406,7 +402,11 @@
   "14:30  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day",
   "14:30  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
   "14:30  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day",
-  "14:45  SKIP  ADANIENT    vwap      VWAP loss: after 14:30"
+  "14:45  SKIP  ADANIENT    vwap      VWAP loss: after 14:30",
+  "14:50  SKIP  ICICIBANK   orb15     ORB15 down: after 14:30",
+  "14:50  SKIP  ICICIBANK   orb30_2r  ORB30 down: after 14:30",
+  "14:50  SKIP  ICICIBANK   orb60     ORB60 down: after 14:30",
+  "14:55  SKIP  GRASIM      vwap      VWAP loss: after 14:30"
  ],
  "all_trades": 625,
  "all_wins": 323,
