@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 14:06 IST",
- "updated_ts": 1797842184,
+ "updated": "2026-12-21 14:16 IST",
+ "updated_ts": 1797842786,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -347,10 +347,6 @@
  ],
  "today_net": -540.0,
  "log": [
-  "11:20  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
-  "11:20  CLOSE TRENT       target     @ 3275.80  net Rs +501 [gap_fade] (charges 28)",
-  "11:25  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day",
-  "11:25  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
@@ -406,7 +402,11 @@
   "13:45  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day",
   "13:45  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
   "13:55  SKIP  ADANIENT    vwap      VWAP loss: max 3 trades a day",
-  "13:55  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day"
+  "13:55  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
+  "14:10  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
+  "14:15  SKIP  ADANIPORTS  learner   via orb60 (expects +0.08R): already holding this stock",
+  "14:15  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
+  "14:15  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 625,
  "all_wins": 323,
