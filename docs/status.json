@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21 15:16 IST",
- "updated_ts": 1797846396,
- "in_session": true,
+ "updated": "2026-12-21 15:20 IST",
+ "updated_ts": 1797846642,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -463,11 +463,6 @@
  ],
  "today_net": 755.0,
  "log": [
-  "12:25  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day",
-  "12:35  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
-  "12:35  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
-  "12:35  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day",
-  "12:40  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
   "12:40  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
   "12:45  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
   "12:45  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day",
@@ -522,7 +517,12 @@
   "15:15  SKIP  POWERGRID   vwap      VWAP loss: past square-off",
   "15:15  CLOSE RELIANCE    square-off @ 1230.20  net Rs +175 [orb30_2r] (charges 59)",
   "15:15  CLOSE SBILIFE     square-off @ 1792.00  net Rs +244 [learner] (charges 46)",
-  "15:15  CLOSE SHRIRAMFIN  square-off @ 885.55  net Rs -139 [gap_fade] (charges 46)"
+  "15:15  CLOSE SHRIRAMFIN  square-off @ 885.55  net Rs -139 [gap_fade] (charges 46)",
+  "15:20  SKIP  AXISBANK    vwap      VWAP loss: past square-off",
+  "15:20  SKIP  INDIGO      orb15     ORB15 up: past square-off",
+  "15:20  SKIP  INDIGO      orb30_2r  ORB30 up: past square-off",
+  "15:20  SKIP  INDIGO      orb60     ORB60 up: past square-off",
+  "15:20  SKIP  SHRIRAMFIN  vwap      VWAP loss: past square-off"
  ],
  "all_trades": 638,
  "all_wins": 331,

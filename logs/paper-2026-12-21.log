@@ -224,3 +224,17 @@ NSE's own daily file: latest saved is 2026-12-18
 15:15  CLOSE RELIANCE    square-off @ 1230.20  net Rs +175 [orb30_2r] (charges 59)
 15:15  CLOSE SBILIFE     square-off @ 1792.00  net Rs +244 [learner] (charges 46)
 15:15  CLOSE SHRIRAMFIN  square-off @ 885.55  net Rs -139 [gap_fade] (charges 46)
+15:20  SKIP  AXISBANK    vwap      VWAP loss: past square-off
+15:20  SKIP  INDIGO      orb15     ORB15 up: past square-off
+15:20  SKIP  INDIGO      orb30_2r  ORB30 up: past square-off
+15:20  SKIP  INDIGO      orb60     ORB60 up: past square-off
+15:20  SKIP  SHRIRAMFIN  vwap      VWAP loss: past square-off
+2026-12-21: 22 closed (14 won), 0 still open, net Rs +755 after charges
+  orb15     3 trades, net Rs -71
+  orb30_2r  3 trades, net Rs +414
+  orb60     3 trades, net Rs +339
+  gap_go    3 trades, net Rs -490
+  gap_fade  2 trades, net Rs +362
+  vwap      3 trades, net Rs -43
+  trap90    3 trades, net Rs +4
+  learner   2 trades, net Rs +239
