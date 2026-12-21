@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 11:01 IST",
- "updated_ts": 1797831092,
+ "updated": "2026-12-21 11:11 IST",
+ "updated_ts": 1797831693,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -315,11 +315,6 @@
  ],
  "today_net": -1323.0,
  "log": [
-  "10:05  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
-  "10:10  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day",
-  "10:10  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:10  CLOSE CIPLA       stop       @ 1567.25  net Rs -596 [orb15] (charges 74)",
-  "10:10  SKIP  COALINDIA   orb30_2r  ORB30 down: max 3 trades a day",
   "10:10  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
   "10:15  SKIP  BAJAJFINSV  orb30_2r  ORB30 down: max 3 trades a day",
   "10:15  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day",
@@ -374,7 +369,12 @@
   "10:55  SKIP  INFY        orb30_2r  ORB30 up: max 3 trades a day",
   "10:55  SKIP  INFY        orb60     ORB60 up: max 3 trades a day",
   "10:55  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day",
-  "11:00  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day"
+  "11:00  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day",
+  "11:05  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day",
+  "11:05  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day",
+  "11:05  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day",
+  "11:10  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day",
+  "11:10  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 623,
  "all_wins": 321,
