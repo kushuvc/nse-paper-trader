@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 12:16 IST",
- "updated_ts": 1797835565,
+ "updated": "2026-12-21 12:26 IST",
+ "updated_ts": 1797836167,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -134,17 +134,6 @@
    "entry": 386.4,
    "stop": 388.05,
    "target": 384.75,
-   "entry_time": "10:20",
-   "note": "ORB60 down"
-  },
-  "orb60|EICHERMOT": {
-   "strategy": "orb60",
-   "symbol": "EICHERMOT",
-   "side": -1,
-   "qty": 11,
-   "entry": 8435.5,
-   "stop": 8471.75,
-   "target": 8399.25,
    "entry_time": "10:20",
    "note": "ORB60 down"
   },
@@ -334,16 +323,30 @@
    "net": 501.27,
    "r": 1.123,
    "mode": "live"
+  },
+  {
+   "strategy": "orb60",
+   "symbol": "EICHERMOT",
+   "side": -1,
+   "qty": 11,
+   "entry": 8435.5,
+   "stop": 8471.75,
+   "target": 8399.25,
+   "entry_time": "10:20",
+   "note": "ORB60 down",
+   "date": "2026-12-21",
+   "exit": 8399.25,
+   "exit_time": "12:20",
+   "reason": "target",
+   "gross": 361.71,
+   "charges": 79.87,
+   "net": 281.84,
+   "r": 0.707,
+   "mode": "live"
   }
  ],
- "today_net": -822.0,
+ "today_net": -540.0,
  "log": [
-  "10:25  SKIP  ITC         orb60     ORB60 down: max 3 trades a day",
-  "10:25  SKIP  LT          orb60     ORB60 down: max 3 trades a day",
-  "10:25  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day",
-  "10:25  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day",
-  "10:30  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day",
-  "10:30  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
   "10:30  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
   "10:35  CLOSE BAJFINANCE  stop       @ 1081.45  net Rs -430 [vwap] (charges 82)",
   "10:40  CLOSE HINDUNILVR  stop       @ 2168.35  net Rs -515 [vwap] (charges 82)",
@@ -397,12 +400,39 @@
   "12:15  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
   "12:15  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
   "12:15  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day",
-  "12:15  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day"
+  "12:15  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day",
+  "12:20  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day",
+  "12:20  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
+  "12:20  CLOSE EICHERMOT   target     @ 8399.25  net Rs +282 [orb60] (charges 80)",
+  "12:20  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day",
+  "12:25  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day",
+  "12:25  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day"
  ],
- "all_trades": 624,
- "all_wins": 322,
- "all_net": -37314.0,
+ "all_trades": 625,
+ "all_wins": 323,
+ "all_net": -37032.0,
  "recent": [
+  {
+   "date": "2026-12-21",
+   "symbol": "EICHERMOT",
+   "strategy": "orb60",
+   "side": "-1",
+   "qty": "11",
+   "entry_time": "10:20",
+   "entry": "8435.5",
+   "stop": "8471.75",
+   "target": "8399.25",
+   "exit_time": "12:20",
+   "exit": "8399.25",
+   "reason": "target",
+   "gross": "361.71",
+   "charges": "79.87",
+   "net": "281.84",
+   "r": "0.707",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-21",
    "symbol": "TRENT",
@@ -906,27 +936,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "BAJFINANCE",
-   "strategy": "trap90",
-   "side": "1",
-   "qty": "30",
-   "entry_time": "09:30",
-   "entry": "1075.4",
-   "stop": "1059.25",
-   "target": "1077.0",
-   "exit_time": "09:35",
-   "exit": "1077.0",
-   "reason": "target",
-   "gross": "35.09",
-   "charges": "34.24",
-   "net": "0.85",
-   "r": "0.002",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -960,7 +969,7 @@
   "2026-12-16": -6041.0,
   "2026-12-17": -669.0,
   "2026-12-18": -1277.0,
-  "2026-12-21": -823.0
+  "2026-12-21": -541.0
  },
  "by_strategy": {
   "orb15": {
@@ -983,12 +992,12 @@
   },
   "orb60": {
    "desc": "first-hour range breakout, stop at mid, 1R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 90,
-   "all_wins": 41,
-   "all_net": -11251
+   "today_trades": 1,
+   "today_net": 282,
+   "open": 2,
+   "all_trades": 91,
+   "all_wins": 42,
+   "all_net": -10969
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
@@ -1161,11 +1170,11 @@
     ]
    },
    "orb60": {
-    "days": 30,
-    "trades": 90,
-    "net": -11251,
-    "per_trade": -125,
-    "t": -2.86,
+    "days": 31,
+    "trades": 91,
+    "net": -10969,
+    "per_trade": -121,
+    "t": -2.75,
     "drawdown": -13172,
     "passed": 0,
     "of": 7,
@@ -1175,31 +1184,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "30 of 60 days"
+      "now": "31 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "90 of 150 trades"
+      "now": "91 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -125 a trade"
+      "now": "Rs -121 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -2.86"
+      "now": "t = -2.75"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -5138 then Rs -6112"
+      "now": "Rs -5138 then Rs -5830"
      },
      {
       "id": "drawdown",
