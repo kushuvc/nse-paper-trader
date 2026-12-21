@@ -5,3 +5,18 @@ Latest day, 2026-12-18: 1358 of 2803 shares rose (49.1%), Nifty 50 25,729 (+0.27
 PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
 Learner: model from 89 days of history
 NSE's own daily file: latest saved is 2026-12-18
+09:30  OPEN  ADANIENT    SHORT   17 @ 2272.60  stop 2301.70  target 2214.40  [gap_go: gap -4.5% and go]
+09:30  OPEN  BSE         BUY      7 @ 4355.50  stop 4290.15  target 4362.05  [trap90: tiny target, wide stop]
+09:30  OPEN  BAJAJ-AUTO  BUY      3 @ 10378.00  stop 10222.30  target 10393.55  [trap90: tiny target, wide stop]
+09:30  OPEN  BEL         BUY     77 @ 427.35  stop 420.90  target 428.00  [trap90: tiny target, wide stop]
+09:30  OPEN  DRREDDY     SHORT   12 @ 1325.20  stop 1363.95  target 1247.80  [gap_go: gap -3.0% and go]
+09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HDFCBANK    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  INFY        trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  INDIGO      SHORT   17 @ 5501.00  stop 5530.00  target 5443.00  [gap_go: gap -1.5% and go]
+09:30  SKIP  KOTAKBANK   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  SHRIRAMFIN  SHORT   49 @ 884.00  stop 894.10  target 865.00  [gap_fade: gap +3.4% fading]
+09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  TRENT       BUY      8 @ 3208.40  stop 3152.60  target 3275.80  [gap_fade: gap -2.7% fading]
+09:30  SKIP  TRENT       trap90    tiny target, wide stop: max 3 trades a day

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 09:21 IST",
- "updated_ts": 1797825078,
+ "updated": "2026-12-21 09:31 IST",
+ "updated_ts": 1797825679,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -12,10 +12,115 @@
   "trap90"
  ],
  "date": "2026-12-21",
- "open": {},
+ "open": {
+  "gap_go|ADANIENT": {
+   "strategy": "gap_go",
+   "symbol": "ADANIENT",
+   "side": -1,
+   "qty": 17,
+   "entry": 2272.6,
+   "stop": 2301.7,
+   "target": 2214.4,
+   "entry_time": "09:30",
+   "note": "gap -4.5% and go"
+  },
+  "trap90|BSE": {
+   "strategy": "trap90",
+   "symbol": "BSE",
+   "side": 1,
+   "qty": 7,
+   "entry": 4355.5,
+   "stop": 4290.15,
+   "target": 4362.05,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  },
+  "trap90|BAJAJ-AUTO": {
+   "strategy": "trap90",
+   "symbol": "BAJAJ-AUTO",
+   "side": 1,
+   "qty": 3,
+   "entry": 10378.0,
+   "stop": 10222.3,
+   "target": 10393.55,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  },
+  "trap90|BEL": {
+   "strategy": "trap90",
+   "symbol": "BEL",
+   "side": 1,
+   "qty": 77,
+   "entry": 427.35,
+   "stop": 420.9,
+   "target": 428.0,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  },
+  "gap_go|DRREDDY": {
+   "strategy": "gap_go",
+   "symbol": "DRREDDY",
+   "side": -1,
+   "qty": 12,
+   "entry": 1325.2,
+   "stop": 1363.95,
+   "target": 1247.8,
+   "entry_time": "09:30",
+   "note": "gap -3.0% and go"
+  },
+  "gap_go|INDIGO": {
+   "strategy": "gap_go",
+   "symbol": "INDIGO",
+   "side": -1,
+   "qty": 17,
+   "entry": 5501.0,
+   "stop": 5530.0,
+   "target": 5443.0,
+   "entry_time": "09:30",
+   "note": "gap -1.5% and go"
+  },
+  "gap_fade|SHRIRAMFIN": {
+   "strategy": "gap_fade",
+   "symbol": "SHRIRAMFIN",
+   "side": -1,
+   "qty": 49,
+   "entry": 884.0,
+   "stop": 894.1,
+   "target": 865.0,
+   "entry_time": "09:30",
+   "note": "gap +3.4% fading"
+  },
+  "gap_fade|TRENT": {
+   "strategy": "gap_fade",
+   "symbol": "TRENT",
+   "side": 1,
+   "qty": 8,
+   "entry": 3208.4,
+   "stop": 3152.6,
+   "target": 3275.8,
+   "entry_time": "09:30",
+   "note": "gap -2.7% fading"
+  }
+ },
  "closed": [],
  "today_net": 0,
- "log": [],
+ "log": [
+  "09:30  OPEN  ADANIENT    SHORT   17 @ 2272.60  stop 2301.70  target 2214.40  [gap_go: gap -4.5% and go]",
+  "09:30  OPEN  BSE         BUY      7 @ 4355.50  stop 4290.15  target 4362.05  [trap90: tiny target, wide stop]",
+  "09:30  OPEN  BAJAJ-AUTO  BUY      3 @ 10378.00  stop 10222.30  target 10393.55  [trap90: tiny target, wide stop]",
+  "09:30  OPEN  BEL         BUY     77 @ 427.35  stop 420.90  target 428.00  [trap90: tiny target, wide stop]",
+  "09:30  OPEN  DRREDDY     SHORT   12 @ 1325.20  stop 1363.95  target 1247.80  [gap_go: gap -3.0% and go]",
+  "09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  HDFCBANK    trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  INFY        trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  OPEN  INDIGO      SHORT   17 @ 5501.00  stop 5530.00  target 5443.00  [gap_go: gap -1.5% and go]",
+  "09:30  SKIP  KOTAKBANK   trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  OPEN  SHRIRAMFIN  SHORT   49 @ 884.00  stop 894.10  target 865.00  [gap_fade: gap +3.4% fading]",
+  "09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  OPEN  TRENT       BUY      8 @ 3208.40  stop 3152.60  target 3275.80  [gap_fade: gap -2.7% fading]",
+  "09:30  SKIP  TRENT       trap90    tiny target, wide stop: max 3 trades a day"
+ ],
  "all_trades": 616,
  "all_wins": 317,
  "all_net": -36491.0,
@@ -610,7 +715,7 @@
    "desc": "gap >=1% that continues: join, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 71,
    "all_wins": 31,
    "all_net": -292
@@ -619,7 +724,7 @@
    "desc": "gap >=1% that reverses: target yesterday's close",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 2,
    "all_trades": 35,
    "all_wins": 16,
    "all_net": 1453
@@ -637,7 +742,7 @@
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 90,
    "all_wins": 76,
    "all_net": -5791
