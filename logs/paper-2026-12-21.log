@@ -181,3 +181,7 @@ NSE's own daily file: latest saved is 2026-12-18
 13:25  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day
 13:25  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day
 13:25  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
+13:35  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day
+13:35  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day
+13:35  SKIP  GRASIM      vwap      VWAP loss: max 3 trades a day
+13:35  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day
