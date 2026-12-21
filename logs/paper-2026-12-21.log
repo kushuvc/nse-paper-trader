@@ -93,3 +93,14 @@ NSE's own daily file: latest saved is 2026-12-18
 10:20  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day
 10:20  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day
 10:20  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day
+10:25  OPEN  DRREDDY     SHORT   45 @ 1337.40  stop 1348.45  target 1315.40  [vwap: VWAP loss]
+10:25  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  ITC         orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  LT          orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day
+10:25  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day
+10:30  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day
+10:30  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day
+10:30  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day

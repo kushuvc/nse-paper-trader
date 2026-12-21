@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 10:21 IST",
- "updated_ts": 1797828687,
+ "updated": "2026-12-21 10:31 IST",
+ "updated_ts": 1797829288,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -191,6 +191,17 @@
    "target": 2142.8,
    "entry_time": "10:20",
    "note": "VWAP loss"
+  },
+  "vwap|DRREDDY": {
+   "strategy": "vwap",
+   "symbol": "DRREDDY",
+   "side": -1,
+   "qty": 45,
+   "entry": 1337.4,
+   "stop": 1348.45,
+   "target": 1315.4,
+   "entry_time": "10:25",
+   "note": "VWAP loss"
   }
  },
  "closed": [
@@ -277,17 +288,6 @@
  ],
  "today_net": -591.0,
  "log": [
-  "09:45  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
-  "09:45  SKIP  INFY        orb15     ORB15 up: max 3 trades a day",
-  "09:45  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day",
-  "09:45  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day",
-  "09:45  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day",
-  "09:45  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day",
-  "09:50  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day",
-  "09:50  OPEN  ETERNAL     SHORT   76 @ 402.65  stop 409.15  target 389.65  [orb30_2r: ORB30 down]",
-  "09:50  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  LT          orb15     ORB15 down: max 3 trades a day",
   "09:50  OPEN  LT          SHORT   12 @ 4318.30  stop 4357.00  target 4240.90  [orb30_2r: ORB30 down]",
   "09:50  OPEN  RELIANCE    SHORT   45 @ 1235.90  stop 1246.85  target 1214.10  [orb30_2r: ORB30 down]",
   "09:50  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
@@ -336,7 +336,18 @@
   "10:20  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day",
   "10:20  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
-  "10:20  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day"
+  "10:20  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
+  "10:25  OPEN  DRREDDY     SHORT   45 @ 1337.40  stop 1348.45  target 1315.40  [vwap: VWAP loss]",
+  "10:25  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
+  "10:25  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:25  SKIP  ITC         orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  LT          orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day",
+  "10:25  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day",
+  "10:30  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day",
+  "10:30  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
+  "10:30  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 620,
  "all_wins": 320,
@@ -951,7 +962,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 2,
+   "open": 3,
    "all_trades": 90,
    "all_wins": 34,
    "all_net": -9268
