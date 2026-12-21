@@ -196,3 +196,7 @@ NSE's own daily file: latest saved is 2026-12-18
 14:15  SKIP  ADANIPORTS  learner   via orb60 (expects +0.08R): already holding this stock
 14:15  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day
 14:15  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day
+14:20  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day
+14:25  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day
+14:25  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day
+14:25  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day
