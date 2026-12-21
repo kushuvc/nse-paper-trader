@@ -106,3 +106,12 @@ NSE's own daily file: latest saved is 2026-12-18
 10:30  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day
 10:35  CLOSE BAJFINANCE  stop       @ 1081.45  net Rs -430 [vwap] (charges 82)
 10:40  CLOSE HINDUNILVR  stop       @ 2168.35  net Rs -515 [vwap] (charges 82)
+10:45  SKIP  BAJAJ-AUTO  orb15     ORB15 down: max 3 trades a day
+10:45  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day
+10:45  CLOSE COALINDIA   target     @ 385.75  net Rs +213 [orb15] (charges 82)
+10:45  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day
+10:45  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day
