@@ -210,3 +210,17 @@ NSE's own daily file: latest saved is 2026-12-18
 14:50  SKIP  ICICIBANK   orb60     ORB60 down: after 14:30
 14:55  SKIP  GRASIM      vwap      VWAP loss: after 14:30
 15:05  SKIP  M&M         vwap      VWAP reclaim: after 14:30
+15:10  CLOSE INDIGO      stop       @ 5530.00  net Rs -611 [gap_go] (charges 80)
+15:15  CLOSE ADANIENT    square-off @ 2268.00  net Rs +22 [gap_go] (charges 41)
+15:15  CLOSE ADANIPORTS  square-off @ 1813.40  net Rs -5 [learner] (charges 27)
+15:15  CLOSE BSE         square-off @ 4279.80  net Rs -14 [orb60] (charges 41)
+15:15  CLOSE COALINDIA   square-off @ 385.65  net Rs +71 [orb60] (charges 82)
+15:15  CLOSE DRREDDY     square-off @ 1315.00  net Rs +99 [gap_go] (charges 17)
+15:15  CLOSE DRREDDY     target     @ 1315.40  net Rs +903 [vwap] (charges 63)
+15:15  CLOSE ETERNAL     square-off @ 402.20  net Rs -10 [orb30_2r] (charges 32)
+15:15  CLOSE JSWSTEEL    square-off @ 1303.10  net Rs +311 [orb15] (charges 79)
+15:15  CLOSE LT          square-off @ 4291.30  net Rs +249 [orb30_2r] (charges 55)
+15:15  SKIP  POWERGRID   vwap      VWAP loss: past square-off
+15:15  CLOSE RELIANCE    square-off @ 1230.20  net Rs +175 [orb30_2r] (charges 59)
+15:15  CLOSE SBILIFE     square-off @ 1792.00  net Rs +244 [learner] (charges 46)
+15:15  CLOSE SHRIRAMFIN  square-off @ 885.55  net Rs -139 [gap_fade] (charges 46)
