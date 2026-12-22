@@ -76,3 +76,15 @@ NSE's own daily file: latest saved is 2026-12-21
 10:20  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day
 10:20  OPEN  TATACONSUM  SHORT   64 @ 1135.80  stop 1143.55  target 1128.05  [orb60: ORB60 down]
 10:20  OPEN  TITAN       BUY     20 @ 4767.50  stop 4756.75  target 4788.90  [vwap: VWAP reclaim]
+10:25  SKIP  ADANIENT    orb15     ORB15 up: max 3 trades a day
+10:25  SKIP  ADANIENT    orb30_2r  ORB30 up: max 3 trades a day
+10:25  OPEN  ADANIENT    BUY     41 @ 2281.50  stop 2269.50  target 2293.50  [orb60: ORB60 up]
+10:25  CLOSE APOLLOHOSP  stop (gap) @ 9618.00  net Rs -499 [orb15] (charges 81)
+10:25  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day
+10:25  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day
+10:30  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day
+10:30  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day
+10:30  OPEN  ETERNAL     SHORT  251 @ 398.00  stop 399.65  target 394.80  [vwap: VWAP loss]
+10:30  SKIP  TECHM       learner   via orb60 (expects +0.08R): already holding this stock
+10:30  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day
