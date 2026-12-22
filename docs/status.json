@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 13:06 IST",
- "updated_ts": 1797924973,
+ "updated": "2026-12-22 13:16 IST",
+ "updated_ts": 1797925575,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -98,17 +98,6 @@
    "via": "orb30_2r",
    "setup": "short, before 10:30, with market, against gap, wide stop, after low delivery, with yesterday's market",
    "score": 0.096
-  },
-  "vwap|ETERNAL": {
-   "strategy": "vwap",
-   "symbol": "ETERNAL",
-   "side": -1,
-   "qty": 251,
-   "entry": 398.0,
-   "stop": 399.65,
-   "target": 394.8,
-   "entry_time": "10:30",
-   "note": "VWAP loss"
   }
  },
  "closed": [
@@ -311,12 +300,30 @@
    "net": 391.31,
    "r": 0.796,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "ETERNAL",
+   "side": -1,
+   "qty": 251,
+   "entry": 398.0,
+   "stop": 399.65,
+   "target": 394.8,
+   "entry_time": "10:30",
+   "note": "VWAP loss",
+   "date": "2026-12-22",
+   "exit": 394.8,
+   "exit_time": "13:10",
+   "reason": "target",
+   "gross": 763.4,
+   "charges": 82.35,
+   "net": 681.05,
+   "r": 1.644,
+   "mode": "live"
   }
  ],
- "today_net": -1286.0,
+ "today_net": -605.0,
  "log": [
-  "11:20  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day",
-  "11:20  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day",
   "11:20  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day",
   "11:20  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day",
   "11:20  SKIP  LT          vwap      VWAP loss: max 3 trades a day",
@@ -374,12 +381,35 @@
   "12:45  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day",
   "12:55  SKIP  INFY        learner   via orb60 (expects +0.10R): already holding this stock",
   "12:55  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
-  "13:05  SKIP  JSWSTEEL    vwap      VWAP reclaim: max 3 trades a day"
+  "13:05  SKIP  JSWSTEEL    vwap      VWAP reclaim: max 3 trades a day",
+  "13:10  CLOSE ETERNAL     target     @ 394.80  net Rs +681 [vwap] (charges 82)",
+  "13:15  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day"
  ],
- "all_trades": 648,
- "all_wins": 336,
- "all_net": -37023.0,
+ "all_trades": 649,
+ "all_wins": 337,
+ "all_net": -36342.0,
  "recent": [
+  {
+   "date": "2026-12-22",
+   "symbol": "ETERNAL",
+   "strategy": "vwap",
+   "side": "-1",
+   "qty": "251",
+   "entry_time": "10:30",
+   "entry": "398.0",
+   "stop": "399.65",
+   "target": "394.8",
+   "exit_time": "13:10",
+   "exit": "394.8",
+   "reason": "target",
+   "gross": "763.4",
+   "charges": "82.35",
+   "net": "681.05",
+   "r": "1.644",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-22",
    "symbol": "ASIANPAINT",
@@ -883,27 +913,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-21",
-   "symbol": "TRENT",
-   "strategy": "gap_fade",
-   "side": "1",
-   "qty": "8",
-   "entry_time": "09:30",
-   "entry": "3208.4",
-   "stop": "3152.6",
-   "target": "3275.8",
-   "exit_time": "11:20",
-   "exit": "3275.8",
-   "reason": "target",
-   "gross": "528.83",
-   "charges": "27.56",
-   "net": "501.27",
-   "r": "1.123",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -938,7 +947,7 @@
   "2026-12-17": -669.0,
   "2026-12-18": -1277.0,
   "2026-12-21": 754.0,
-  "2026-12-22": -1286.0
+  "2026-12-22": -605.0
  },
  "by_strategy": {
   "orb15": {
@@ -988,12 +997,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 2,
-   "today_net": -69,
-   "open": 1,
-   "all_trades": 95,
-   "all_wins": 36,
-   "all_net": -9379
+   "today_trades": 3,
+   "today_net": 612,
+   "open": 0,
+   "all_trades": 96,
+   "all_wins": 37,
+   "all_net": -8698
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1305,10 +1314,10 @@
    },
    "vwap": {
     "days": 32,
-    "trades": 95,
-    "net": -9379,
-    "per_trade": -99,
-    "t": -1.84,
+    "trades": 96,
+    "net": -8698,
+    "per_trade": -91,
+    "t": -1.7,
     "drawdown": -10274,
     "passed": 0,
     "of": 7,
@@ -1324,25 +1333,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "95 of 150 trades"
+      "now": "96 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -99 a trade"
+      "now": "Rs -91 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.84"
+      "now": "t = -1.70"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -2761 then Rs -6618"
+      "now": "Rs -2021 then Rs -6677"
      },
      {
       "id": "drawdown",
