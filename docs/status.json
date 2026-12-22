@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 12:16 IST",
- "updated_ts": 1797921964,
+ "updated": "2026-12-22 12:26 IST",
+ "updated_ts": 1797922566,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -315,12 +315,6 @@
  ],
  "today_net": -1286.0,
  "log": [
-  "10:55  CLOSE TATACONSUM  target     @ 1128.05  net Rs +394 [orb60] (charges 73)",
-  "10:55  CLOSE TITAN       target     @ 4788.90  net Rs +309 [vwap] (charges 81)",
-  "10:55  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
-  "10:55  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:55  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day",
-  "11:00  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
   "11:00  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
   "11:00  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day",
   "11:05  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
@@ -374,7 +368,13 @@
   "12:15  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day",
   "12:15  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day",
   "12:15  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
-  "12:15  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day"
+  "12:15  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
+  "12:20  SKIP  ITC         orb60     ORB60 down: max 3 trades a day",
+  "12:20  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
+  "12:25  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day",
+  "12:25  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
+  "12:25  SKIP  BSE         orb60     ORB60 down: max 3 trades a day",
+  "12:25  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 648,
  "all_wins": 336,
