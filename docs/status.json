@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22 16:12 IST",
- "updated_ts": 1797936139,
+ "updated_ts": 1797936162,
  "in_session": false,
  "strategies": [
   "orb15",
@@ -386,9 +386,6 @@
  ],
  "today_net": -1081.0,
  "log": [
-  "12:15  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
-  "12:20  SKIP  ITC         orb60     ORB60 down: max 3 trades a day",
-  "12:20  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
   "12:25  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day",
   "12:25  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
   "12:25  SKIP  BSE         orb60     ORB60 down: max 3 trades a day",
@@ -445,7 +442,10 @@
   "15:15  CLOSE BHARTIARTL  square-off @ 1982.70  net Rs +233 [orb30_2r] (charges 44)",
   "15:15  CLOSE INFY        square-off @ 1111.20  net Rs -80 [learner] (charges 24)",
   "15:15  CLOSE JIOFIN      square-off @ 201.48  net Rs +150 [orb30_2r] (charges 39)",
-  "15:15  CLOSE TECHM       square-off @ 943.70  net Rs +10 [learner] (charges 27)"
+  "15:15  CLOSE TECHM       square-off @ 943.70  net Rs +10 [learner] (charges 27)",
+  "16:12  SKIP  KOTAKBANK   vwap      VWAP loss: past square-off",
+  "16:12  SKIP  M&M         vwap      VWAP reclaim: past square-off",
+  "16:12  SKIP  TRENT       vwap      VWAP loss: past square-off"
  ],
  "all_trades": 656,
  "all_wins": 340,
