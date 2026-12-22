@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 09:21 IST",
- "updated_ts": 1797911462,
+ "updated": "2026-12-22 09:31 IST",
+ "updated_ts": 1797912063,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -12,10 +12,51 @@
   "trap90"
  ],
  "date": "2026-12-22",
- "open": {},
+ "open": {
+  "trap90|BSE": {
+   "strategy": "trap90",
+   "symbol": "BSE",
+   "side": 1,
+   "qty": 7,
+   "entry": 4310.0,
+   "stop": 4245.35,
+   "target": 4316.45,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  },
+  "trap90|BAJFINANCE": {
+   "strategy": "trap90",
+   "symbol": "BAJFINANCE",
+   "side": 1,
+   "qty": 30,
+   "entry": 1086.0,
+   "stop": 1069.7,
+   "target": 1087.65,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  },
+  "trap90|BAJAJFINSV": {
+   "strategy": "trap90",
+   "symbol": "BAJAJFINSV",
+   "side": 1,
+   "qty": 18,
+   "entry": 1832.2,
+   "stop": 1804.7,
+   "target": 1834.95,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  }
+ },
  "closed": [],
  "today_net": 0,
- "log": [],
+ "log": [
+  "09:30  OPEN  BSE         BUY      7 @ 4310.00  stop 4245.35  target 4316.45  [trap90: tiny target, wide stop]",
+  "09:30  OPEN  BAJFINANCE  BUY     30 @ 1086.00  stop 1069.70  target 1087.65  [trap90: tiny target, wide stop]",
+  "09:30  OPEN  BAJAJFINSV  BUY     18 @ 1832.20  stop 1804.70  target 1834.95  [trap90: tiny target, wide stop]",
+  "09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day"
+ ],
  "all_trades": 638,
  "all_wins": 331,
  "all_net": -35737.0,
@@ -638,7 +679,7 @@
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 93,
    "all_wins": 79,
    "all_net": -5787

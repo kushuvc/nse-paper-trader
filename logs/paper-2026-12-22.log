@@ -5,3 +5,9 @@ Latest day, 2026-12-21: 769 of 2821 shares rose (27.5%), Nifty 50 25,563 (-0.65%
 PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
 Learner: model from 90 days of history
 NSE's own daily file: latest saved is 2026-12-21
+09:30  OPEN  BSE         BUY      7 @ 4310.00  stop 4245.35  target 4316.45  [trap90: tiny target, wide stop]
+09:30  OPEN  BAJFINANCE  BUY     30 @ 1086.00  stop 1069.70  target 1087.65  [trap90: tiny target, wide stop]
+09:30  OPEN  BAJAJFINSV  BUY     18 @ 1832.20  stop 1804.70  target 1834.95  [trap90: tiny target, wide stop]
+09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day
