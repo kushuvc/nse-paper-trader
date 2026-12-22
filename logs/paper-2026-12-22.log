@@ -178,3 +178,17 @@ NSE's own daily file: latest saved is 2026-12-21
 12:10  SKIP  M&M         orb15     ORB15 down: max 3 trades a day
 12:10  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day
 12:10  SKIP  M&M         orb60     ORB60 down: max 3 trades a day
+12:15  SKIP  INFY        vwap      VWAP loss: max 3 trades a day
+12:15  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day
+12:15  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day
+12:15  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day
+12:15  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day
+2026-12-22: 10 closed (5 won), 8 still open, net Rs -1286 after charges
+  orb15     3 trades, net Rs -859
+  orb30_2r  0 trades, net Rs +0
+  orb60     3 trades, net Rs +176
+  gap_go    0 trades, net Rs +0
+  gap_fade  0 trades, net Rs +0
+  vwap      2 trades, net Rs -69
+  trap90    2 trades, net Rs -535
+  learner   0 trades, net Rs +0
