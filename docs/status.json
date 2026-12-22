@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 12:36 IST",
- "updated_ts": 1797923168,
+ "updated": "2026-12-22 12:46 IST",
+ "updated_ts": 1797923770,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -315,13 +315,6 @@
  ],
  "today_net": -1286.0,
  "log": [
-  "11:10  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day",
-  "11:10  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day",
-  "11:10  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
-  "11:10  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day",
-  "11:10  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day",
-  "11:15  CLOSE BAJFINANCE  stop       @ 1069.70  net Rs -536 [trap90] (charges 34)",
-  "11:15  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day",
   "11:15  SKIP  BEL         orb60     ORB60 down: max 3 trades a day",
   "11:20  SKIP  AXISBANK    orb30_2r  ORB30 down: max 3 trades a day",
   "11:20  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day",
@@ -374,7 +367,14 @@
   "12:35  SKIP  LT          orb60     ORB60 down: max 3 trades a day",
   "12:35  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day",
   "12:35  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day",
-  "12:35  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day"
+  "12:35  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day",
+  "12:40  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
+  "12:40  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
+  "12:40  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
+  "12:40  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day",
+  "12:45  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
+  "12:45  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day",
+  "12:45  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 648,
  "all_wins": 336,
