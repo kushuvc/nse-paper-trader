@@ -62,3 +62,10 @@ NSE's own daily file: latest saved is 2026-12-21
 10:00  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day
 10:00  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day
 10:00  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  INFY        orb15     ORB15 down: max 3 trades a day
+10:05  OPEN  INFY        SHORT   20 @ 1108.80  stop 1132.70  target 1061.00  [learner via orb30_2r, expects +0.10R: short, before 10:30, with market, against gap, wide stop, after low delivery, with yesterday's market]
+10:05  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day
+10:10  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+10:10  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day
+10:10  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day
+10:10  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day

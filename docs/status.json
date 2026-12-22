@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 10:01 IST",
- "updated_ts": 1797913868,
+ "updated": "2026-12-22 10:11 IST",
+ "updated_ts": 1797914469,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -117,6 +117,20 @@
    "via": "orb30_2r",
    "setup": "short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market",
    "score": 0.121
+  },
+  "learner|INFY": {
+   "strategy": "learner",
+   "symbol": "INFY",
+   "side": -1,
+   "qty": 20,
+   "entry": 1108.8,
+   "stop": 1132.7,
+   "target": 1061.0,
+   "entry_time": "10:05",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, before 10:30, with market, against gap, wide stop, after low delivery, with yesterday's market",
+   "score": 0.096
   }
  },
  "closed": [
@@ -163,10 +177,6 @@
  ],
  "today_net": -590.0,
  "log": [
-  "09:30  OPEN  BSE         BUY      7 @ 4310.00  stop 4245.35  target 4316.45  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  BAJFINANCE  BUY     30 @ 1086.00  stop 1069.70  target 1087.65  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  BAJAJFINSV  BUY     18 @ 1832.20  stop 1804.70  target 1834.95  [trap90: tiny target, wide stop]",
-  "09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day",
   "09:35  OPEN  APOLLOHOSP  SHORT   10 @ 9580.00  stop 9614.25  target 9545.75  [orb15: ORB15 down]",
@@ -219,7 +229,14 @@
   "10:00  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
   "10:00  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day"
+  "10:00  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
+  "10:05  OPEN  INFY        SHORT   20 @ 1108.80  stop 1132.70  target 1061.00  [learner via orb30_2r, expects +0.10R: short, before 10:30, with market, against gap, wide stop, after low delivery, with yesterday's market]",
+  "10:05  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day",
+  "10:10  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day",
+  "10:10  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:10  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day",
+  "10:10  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 640,
  "all_wins": 332,
