@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 14:56 IST",
- "updated_ts": 1797931595,
+ "updated": "2026-12-22 15:06 IST",
+ "updated_ts": 1797932197,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,12 +324,6 @@
  ],
  "today_net": -605.0,
  "log": [
-  "11:50  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day",
-  "11:55  SKIP  LT          vwap      VWAP loss: max 3 trades a day",
-  "12:05  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
-  "12:05  SKIP  ITC         vwap      VWAP loss: max 3 trades a day",
-  "12:10  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day",
-  "12:10  CLOSE ASIANPAINT  target     @ 2499.15  net Rs +391 [orb60] (charges 72)",
   "12:10  SKIP  M&M         orb15     ORB15 down: max 3 trades a day",
   "12:10  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day",
   "12:10  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
@@ -383,7 +377,13 @@
   "14:30  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day",
   "14:50  SKIP  BAJFINANCE  vwap      VWAP loss: after 14:30",
   "14:50  SKIP  GRASIM      vwap      VWAP loss: after 14:30",
-  "14:55  SKIP  ADANIENT    vwap      VWAP loss: after 14:30"
+  "14:55  SKIP  ADANIENT    vwap      VWAP loss: after 14:30",
+  "15:00  SKIP  ONGC        vwap      VWAP loss: after 14:30",
+  "15:05  SKIP  ITC         vwap      VWAP loss: after 14:30",
+  "15:05  SKIP  JSWSTEEL    vwap      VWAP loss: after 14:30",
+  "15:05  SKIP  MARUTI      vwap      VWAP loss: after 14:30",
+  "15:05  SKIP  MAXHEALTH   vwap      VWAP loss: after 14:30",
+  "15:05  SKIP  RELIANCE    vwap      VWAP loss: after 14:30"
  ],
  "all_trades": 649,
  "all_wins": 337,
