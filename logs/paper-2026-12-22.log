@@ -28,3 +28,18 @@ NSE's own daily file: latest saved is 2026-12-21
 09:40  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day
+09:45  CLOSE BSE         stop       @ 4291.00  net Rs -591 [orb15] (charges 82)
+09:45  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  HDFCLIFE    orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  ADANIPORTS  SHORT   16 @ 1805.00  stop 1835.20  target 1744.60  [learner via orb30_2r, expects +0.12R: short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market]
+09:50  OPEN  ADANIPORTS  SHORT   16 @ 1805.00  stop 1835.20  target 1744.60  [orb30_2r: ORB30 down]
+09:50  OPEN  BHARTIARTL  SHORT   21 @ 1996.70  stop 2019.70  target 1950.70  [orb30_2r: ORB30 down]
+09:50  OPEN  JIOFIN      SHORT  184 @ 202.59  stop 205.30  target 197.25  [orb30_2r: ORB30 down]
+09:50  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day
+09:50  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  TECHM       SHORT   27 @ 945.45  stop 963.50  target 909.45  [learner via orb30_2r, expects +0.12R: short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market]
+09:50  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day

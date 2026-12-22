@@ -638,3 +638,4 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-21,SBILIFE,learner,-1,24,11:50,1804.8,1825.5,1763.4,15:15,1792.0,square-off,289.94,45.8,244.14,0.491,live,orb30_2r,"short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market"
 2026-12-21,SHRIRAMFIN,gap_fade,-1,49,09:30,884.0,894.1,865.0,15:15,885.55,square-off,-93.29,45.96,-139.25,-0.281,live,,
 2026-12-22,BSE,trap90,1,7,09:30,4310.0,4245.35,4316.45,09:35,4316.45,target,33.07,32.02,1.05,0.002,live,,
+2026-12-22,BSE,orb15,1,23,09:35,4311.4,4291.0,4331.8,09:45,4291.0,stop,-508.77,82.01,-590.78,-1.259,live,,

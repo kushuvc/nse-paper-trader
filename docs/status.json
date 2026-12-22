@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 09:41 IST",
- "updated_ts": 1797912665,
+ "updated": "2026-12-22 09:51 IST",
+ "updated_ts": 1797913266,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -57,16 +57,66 @@
    "entry_time": "09:35",
    "note": "ORB15 down"
   },
-  "orb15|BSE": {
-   "strategy": "orb15",
-   "symbol": "BSE",
-   "side": 1,
-   "qty": 23,
-   "entry": 4311.4,
-   "stop": 4291.0,
-   "target": 4331.8,
-   "entry_time": "09:35",
-   "note": "ORB15 up"
+  "learner|ADANIPORTS": {
+   "strategy": "learner",
+   "symbol": "ADANIPORTS",
+   "side": -1,
+   "qty": 16,
+   "entry": 1805.0,
+   "stop": 1835.2,
+   "target": 1744.6,
+   "entry_time": "09:50",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market",
+   "score": 0.121
+  },
+  "orb30_2r|ADANIPORTS": {
+   "strategy": "orb30_2r",
+   "symbol": "ADANIPORTS",
+   "side": -1,
+   "qty": 16,
+   "entry": 1805.0,
+   "stop": 1835.2,
+   "target": 1744.6,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
+  },
+  "orb30_2r|BHARTIARTL": {
+   "strategy": "orb30_2r",
+   "symbol": "BHARTIARTL",
+   "side": -1,
+   "qty": 21,
+   "entry": 1996.7,
+   "stop": 2019.7,
+   "target": 1950.7,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
+  },
+  "orb30_2r|JIOFIN": {
+   "strategy": "orb30_2r",
+   "symbol": "JIOFIN",
+   "side": -1,
+   "qty": 184,
+   "entry": 202.59,
+   "stop": 205.3,
+   "target": 197.25,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
+  },
+  "learner|TECHM": {
+   "strategy": "learner",
+   "symbol": "TECHM",
+   "side": -1,
+   "qty": 27,
+   "entry": 945.45,
+   "stop": 963.5,
+   "target": 909.45,
+   "entry_time": "09:50",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market",
+   "score": 0.121
   }
  },
  "closed": [
@@ -89,9 +139,29 @@
    "net": 1.05,
    "r": 0.002,
    "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "BSE",
+   "side": 1,
+   "qty": 23,
+   "entry": 4311.4,
+   "stop": 4291.0,
+   "target": 4331.8,
+   "entry_time": "09:35",
+   "note": "ORB15 up",
+   "date": "2026-12-22",
+   "exit": 4291.0,
+   "exit_time": "09:45",
+   "reason": "stop",
+   "gross": -508.77,
+   "charges": 82.01,
+   "net": -590.78,
+   "r": -1.259,
+   "mode": "live"
   }
  ],
- "today_net": 1.0,
+ "today_net": -590.0,
  "log": [
   "09:30  OPEN  BSE         BUY      7 @ 4310.00  stop 4245.35  target 4316.45  [trap90: tiny target, wide stop]",
   "09:30  OPEN  BAJFINANCE  BUY     30 @ 1086.00  stop 1069.70  target 1087.65  [trap90: tiny target, wide stop]",
@@ -115,12 +185,48 @@
   "09:40  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day"
+  "09:40  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day",
+  "09:45  CLOSE BSE         stop       @ 4291.00  net Rs -591 [orb15] (charges 82)",
+  "09:45  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  HDFCLIFE    orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day",
+  "09:50  OPEN  ADANIPORTS  SHORT   16 @ 1805.00  stop 1835.20  target 1744.60  [learner via orb30_2r, expects +0.12R: short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market]",
+  "09:50  OPEN  ADANIPORTS  SHORT   16 @ 1805.00  stop 1835.20  target 1744.60  [orb30_2r: ORB30 down]",
+  "09:50  OPEN  BHARTIARTL  SHORT   21 @ 1996.70  stop 2019.70  target 1950.70  [orb30_2r: ORB30 down]",
+  "09:50  OPEN  JIOFIN      SHORT  184 @ 202.59  stop 205.30  target 197.25  [orb30_2r: ORB30 down]",
+  "09:50  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
+  "09:50  OPEN  TECHM       SHORT   27 @ 945.45  stop 963.50  target 909.45  [learner via orb30_2r, expects +0.12R: short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market]",
+  "09:50  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day"
  ],
- "all_trades": 639,
+ "all_trades": 640,
  "all_wins": 332,
- "all_net": -35736.0,
+ "all_net": -36327.0,
  "recent": [
+  {
+   "date": "2026-12-22",
+   "symbol": "BSE",
+   "strategy": "orb15",
+   "side": "1",
+   "qty": "23",
+   "entry_time": "09:35",
+   "entry": "4311.4",
+   "stop": "4291.0",
+   "target": "4331.8",
+   "exit_time": "09:45",
+   "exit": "4291.0",
+   "reason": "stop",
+   "gross": "-508.77",
+   "charges": "82.01",
+   "net": "-590.78",
+   "r": "-1.259",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-22",
    "symbol": "BSE",
@@ -624,27 +730,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "JSWSTEEL",
-   "strategy": "vwap",
-   "side": "-1",
-   "qty": "76",
-   "entry_time": "10:25",
-   "entry": "1312.2",
-   "stop": "1317.95",
-   "target": "1300.8",
-   "exit_time": "15:15",
-   "exit": "1316.2",
-   "reason": "square-off",
-   "gross": "-343.95",
-   "charges": "82.36",
-   "net": "-426.31",
-   "r": "-0.976",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -679,23 +764,23 @@
   "2026-12-17": -669.0,
   "2026-12-18": -1277.0,
   "2026-12-21": 754.0,
-  "2026-12-22": 1.0
+  "2026-12-22": -590.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 93,
+   "today_trades": 1,
+   "today_net": -591,
+   "open": 2,
+   "all_trades": 94,
    "all_wins": 52,
-   "all_net": -2423
+   "all_net": -3014
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 93,
    "all_wins": 43,
    "all_net": -5591
@@ -770,11 +855,11 @@
   },
   "accounts": {
    "orb15": {
-    "days": 31,
-    "trades": 93,
-    "net": -2423,
-    "per_trade": -26,
-    "t": -0.81,
+    "days": 32,
+    "trades": 94,
+    "net": -3014,
+    "per_trade": -32,
+    "t": -0.94,
     "drawdown": -4689,
     "passed": 1,
     "of": 7,
@@ -784,31 +869,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "31 of 60 days"
+      "now": "32 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "93 of 150 trades"
+      "now": "94 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -26 a trade"
+      "now": "Rs -32 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.81"
+      "now": "t = -0.94"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1312 then Rs -1111"
+      "now": "Rs -934 then Rs -2080"
      },
      {
       "id": "drawdown",
