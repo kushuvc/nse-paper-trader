@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 12:46 IST",
- "updated_ts": 1797923770,
+ "updated": "2026-12-22 12:56 IST",
+ "updated_ts": 1797924372,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -315,8 +315,6 @@
  ],
  "today_net": -1286.0,
  "log": [
-  "11:15  SKIP  BEL         orb60     ORB60 down: max 3 trades a day",
-  "11:20  SKIP  AXISBANK    orb30_2r  ORB30 down: max 3 trades a day",
   "11:20  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day",
   "11:20  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day",
   "11:20  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day",
@@ -374,7 +372,9 @@
   "12:40  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day",
   "12:45  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
   "12:45  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day",
-  "12:45  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day"
+  "12:45  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day",
+  "12:55  SKIP  INFY        learner   via orb60 (expects +0.10R): already holding this stock",
+  "12:55  SKIP  INFY        orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 648,
  "all_wins": 336,
