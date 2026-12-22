@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 10:11 IST",
- "updated_ts": 1797914469,
+ "updated": "2026-12-22 10:21 IST",
+ "updated_ts": 1797915071,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -43,17 +43,6 @@
    "entry": 9580.0,
    "stop": 9614.25,
    "target": 9545.75,
-   "entry_time": "09:35",
-   "note": "ORB15 down"
-  },
-  "orb15|ASIANPAINT": {
-   "strategy": "orb15",
-   "symbol": "ASIANPAINT",
-   "side": -1,
-   "qty": 39,
-   "entry": 2532.5,
-   "stop": 2541.55,
-   "target": 2523.45,
    "entry_time": "09:35",
    "note": "ORB15 down"
   },
@@ -131,6 +120,39 @@
    "via": "orb30_2r",
    "setup": "short, before 10:30, with market, against gap, wide stop, after low delivery, with yesterday's market",
    "score": 0.096
+  },
+  "orb60|ASIANPAINT": {
+   "strategy": "orb60",
+   "symbol": "ASIANPAINT",
+   "side": -1,
+   "qty": 28,
+   "entry": 2516.7,
+   "stop": 2534.25,
+   "target": 2499.15,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
+  },
+  "orb60|TATACONSUM": {
+   "strategy": "orb60",
+   "symbol": "TATACONSUM",
+   "side": -1,
+   "qty": 64,
+   "entry": 1135.8,
+   "stop": 1143.55,
+   "target": 1128.05,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
+  },
+  "vwap|TITAN": {
+   "strategy": "vwap",
+   "symbol": "TITAN",
+   "side": 1,
+   "qty": 20,
+   "entry": 4767.5,
+   "stop": 4756.75,
+   "target": 4788.9,
+   "entry_time": "10:20",
+   "note": "VWAP reclaim"
   }
  },
  "closed": [
@@ -173,17 +195,30 @@
    "net": -590.78,
    "r": -1.259,
    "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "ASIANPAINT",
+   "side": -1,
+   "qty": 39,
+   "entry": 2532.5,
+   "stop": 2541.55,
+   "target": 2523.45,
+   "entry_time": "09:35",
+   "note": "ORB15 down",
+   "date": "2026-12-22",
+   "exit": 2523.45,
+   "exit_time": "10:15",
+   "reason": "target",
+   "gross": 313.51,
+   "charges": 81.98,
+   "net": 231.53,
+   "r": 0.656,
+   "mode": "live"
   }
  ],
- "today_net": -590.0,
+ "today_net": -358.0,
  "log": [
-  "09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:35  OPEN  APOLLOHOSP  SHORT   10 @ 9580.00  stop 9614.25  target 9545.75  [orb15: ORB15 down]",
-  "09:35  OPEN  ASIANPAINT  SHORT   39 @ 2532.50  stop 2541.55  target 2523.45  [orb15: ORB15 down]",
-  "09:35  CLOSE BSE         target     @ 4316.45  net Rs +1 [trap90] (charges 32)",
-  "09:35  OPEN  BSE         BUY     23 @ 4311.40  stop 4291.00  target 4331.80  [orb15: ORB15 up]",
-  "09:35  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day",
   "09:35  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
   "09:35  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day",
   "09:35  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day",
@@ -236,12 +271,40 @@
   "10:10  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day",
   "10:10  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
   "10:10  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day",
-  "10:10  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day"
+  "10:10  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day",
+  "10:15  CLOSE ASIANPAINT  target     @ 2523.45  net Rs +232 [orb15] (charges 82)",
+  "10:15  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:20  OPEN  ASIANPAINT  SHORT   28 @ 2516.70  stop 2534.25  target 2499.15  [orb60: ORB60 down]",
+  "10:20  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day",
+  "10:20  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:20  OPEN  TATACONSUM  SHORT   64 @ 1135.80  stop 1143.55  target 1128.05  [orb60: ORB60 down]",
+  "10:20  OPEN  TITAN       BUY     20 @ 4767.50  stop 4756.75  target 4788.90  [vwap: VWAP reclaim]"
  ],
- "all_trades": 640,
- "all_wins": 332,
- "all_net": -36327.0,
+ "all_trades": 641,
+ "all_wins": 333,
+ "all_net": -36095.0,
  "recent": [
+  {
+   "date": "2026-12-22",
+   "symbol": "ASIANPAINT",
+   "strategy": "orb15",
+   "side": "-1",
+   "qty": "39",
+   "entry_time": "09:35",
+   "entry": "2532.5",
+   "stop": "2541.55",
+   "target": "2523.45",
+   "exit_time": "10:15",
+   "exit": "2523.45",
+   "reason": "target",
+   "gross": "313.51",
+   "charges": "81.98",
+   "net": "231.53",
+   "r": "0.656",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-22",
    "symbol": "BSE",
@@ -745,27 +808,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "MAXHEALTH",
-   "strategy": "orb60",
-   "side": "1",
-   "qty": "40",
-   "entry_time": "10:20",
-   "entry": "1134.7",
-   "stop": "1122.45",
-   "target": "1146.95",
-   "exit_time": "15:15",
-   "exit": "1137.3",
-   "reason": "square-off",
-   "gross": "85.83",
-   "charges": "48.2",
-   "net": "37.63",
-   "r": "0.077",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -800,17 +842,17 @@
   "2026-12-17": -669.0,
   "2026-12-18": -1277.0,
   "2026-12-21": 754.0,
-  "2026-12-22": -590.0
+  "2026-12-22": -358.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 1,
-   "today_net": -591,
-   "open": 2,
-   "all_trades": 94,
-   "all_wins": 52,
-   "all_net": -3014
+   "today_trades": 2,
+   "today_net": -359,
+   "open": 1,
+   "all_trades": 95,
+   "all_wins": 53,
+   "all_net": -2783
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
@@ -825,7 +867,7 @@
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 2,
    "all_trades": 93,
    "all_wins": 43,
    "all_net": -10911
@@ -852,7 +894,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 1,
    "all_trades": 93,
    "all_wins": 35,
    "all_net": -9310
@@ -892,10 +934,10 @@
   "accounts": {
    "orb15": {
     "days": 32,
-    "trades": 94,
-    "net": -3014,
-    "per_trade": -32,
-    "t": -0.94,
+    "trades": 95,
+    "net": -2783,
+    "per_trade": -29,
+    "t": -0.86,
     "drawdown": -4689,
     "passed": 1,
     "of": 7,
@@ -911,25 +953,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "94 of 150 trades"
+      "now": "95 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -32 a trade"
+      "now": "Rs -29 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.94"
+      "now": "t = -0.86"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -934 then Rs -2080"
+      "now": "Rs -934 then Rs -1849"
      },
      {
       "id": "drawdown",
