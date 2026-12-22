@@ -171,24 +171,7 @@ NSE's own daily file: latest saved is 2026-12-21
 11:50  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
 11:50  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day
 11:55  SKIP  LT          vwap      VWAP loss: max 3 trades a day
-12:05  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day
-12:05  SKIP  ITC         vwap      VWAP loss: max 3 trades a day
-12:10  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day
-12:10  CLOSE ASIANPAINT  target     @ 2499.15  net Rs +391 [orb60] (charges 72)
-12:10  SKIP  M&M         orb15     ORB15 down: max 3 trades a day
-12:10  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day
-12:10  SKIP  M&M         orb60     ORB60 down: max 3 trades a day
-12:15  SKIP  INFY        vwap      VWAP loss: max 3 trades a day
-12:15  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day
-12:15  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day
-12:15  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day
-12:15  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day
-2026-12-22: 10 closed (5 won), 8 still open, net Rs -1286 after charges
-  orb15     3 trades, net Rs -859
-  orb30_2r  0 trades, net Rs +0
-  orb60     3 trades, net Rs +176
-  gap_go    0 trades, net Rs +0
-  gap_fade  0 trades, net Rs +0
-  vwap      2 trades, net Rs -69
-  trap90    2 trades, net Rs -535
-  learner   0 trades, net Rs +0
+Shift until 15:20 IST (started 12:16)
+NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
+0 new. 115 days saved, 2026-07-08 to 2026-12-21.
+Latest day, 2026-12-21: 769 of 2821 shares rose (27.5%), Nifty 50 25,563 (-0.65%), 44.5% of the money traded was taken for delivery, India VIX 13.62.
