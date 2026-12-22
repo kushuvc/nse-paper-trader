@@ -184,3 +184,17 @@ NSE's own daily file: latest saved is 2026-12-21
 12:25  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day
 12:25  SKIP  BSE         orb60     ORB60 down: max 3 trades a day
 12:25  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day
+12:30  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day
+12:35  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day
+12:35  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day
+12:35  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day
+12:35  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day
+12:35  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day
+12:35  SKIP  EICHERMOT   orb60     ORB60 down: max 3 trades a day
+12:35  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day
+12:35  SKIP  LT          orb15     ORB15 down: max 3 trades a day
+12:35  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day
+12:35  SKIP  LT          orb60     ORB60 down: max 3 trades a day
+12:35  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day
+12:35  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day
+12:35  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day
