@@ -213,3 +213,5 @@ NSE's own daily file: latest saved is 2026-12-21
 13:20  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day
 13:35  SKIP  BSE         vwap      VWAP reclaim: max 3 trades a day
 13:35  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day
+13:50  SKIP  BSE         vwap      VWAP loss: max 3 trades a day
+13:55  SKIP  JSWSTEEL    vwap      VWAP reclaim: max 3 trades a day
