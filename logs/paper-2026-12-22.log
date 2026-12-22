@@ -11,3 +11,20 @@ NSE's own daily file: latest saved is 2026-12-21
 09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day
+09:35  OPEN  APOLLOHOSP  SHORT   10 @ 9580.00  stop 9614.25  target 9545.75  [orb15: ORB15 down]
+09:35  OPEN  ASIANPAINT  SHORT   39 @ 2532.50  stop 2541.55  target 2523.45  [orb15: ORB15 down]
+09:35  CLOSE BSE         target     @ 4316.45  net Rs +1 [trap90] (charges 32)
+09:35  OPEN  BSE         BUY     23 @ 4311.40  stop 4291.00  target 4331.80  [orb15: ORB15 up]
+09:35  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ITC         orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day
