@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 11:41 IST",
- "updated_ts": 1797919884,
+ "updated": "2026-12-22 11:51 IST",
+ "updated_ts": 1797920485,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -306,10 +306,6 @@
  ],
  "today_net": -1678.0,
  "log": [
-  "10:35  SKIP  TATASTEEL   learner   via orb30_2r (expects +0.11R): max 3 trades a day",
-  "10:35  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:35  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
-  "10:40  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day",
   "10:40  SKIP  HCLTECH     learner   via orb30_2r (expects +0.11R): max 3 trades a day",
   "10:40  SKIP  HCLTECH     orb30_2r  ORB30 down: max 3 trades a day",
   "10:40  SKIP  HCLTECH     learner   via orb60 (expects +0.10R): max 3 trades a day",
@@ -365,7 +361,11 @@
   "11:40  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
   "11:40  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day",
   "11:40  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day",
-  "11:40  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day"
+  "11:40  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day",
+  "11:45  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day",
+  "11:45  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
+  "11:50  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
+  "11:50  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 647,
  "all_wins": 335,
