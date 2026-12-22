@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 11:51 IST",
- "updated_ts": 1797920485,
+ "updated": "2026-12-22 12:01 IST",
+ "updated_ts": 1797921087,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -306,7 +306,6 @@
  ],
  "today_net": -1678.0,
  "log": [
-  "10:40  SKIP  HCLTECH     learner   via orb30_2r (expects +0.11R): max 3 trades a day",
   "10:40  SKIP  HCLTECH     orb30_2r  ORB30 down: max 3 trades a day",
   "10:40  SKIP  HCLTECH     learner   via orb60 (expects +0.10R): max 3 trades a day",
   "10:40  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day",
@@ -365,7 +364,8 @@
   "11:45  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day",
   "11:45  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
   "11:50  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
-  "11:50  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day"
+  "11:50  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day",
+  "11:55  SKIP  LT          vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 647,
  "all_wins": 335,
