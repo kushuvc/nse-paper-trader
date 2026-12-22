@@ -171,3 +171,10 @@ NSE's own daily file: latest saved is 2026-12-21
 11:50  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
 11:50  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day
 11:55  SKIP  LT          vwap      VWAP loss: max 3 trades a day
+12:05  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day
+12:05  SKIP  ITC         vwap      VWAP loss: max 3 trades a day
+12:10  SKIP  APOLLOHOSP  vwap      VWAP loss: max 3 trades a day
+12:10  CLOSE ASIANPAINT  target     @ 2499.15  net Rs +391 [orb60] (charges 72)
+12:10  SKIP  M&M         orb15     ORB15 down: max 3 trades a day
+12:10  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day
+12:10  SKIP  M&M         orb60     ORB60 down: max 3 trades a day
