@@ -121,3 +121,5 @@ NSE's own daily file: latest saved is 2026-12-21
 10:40  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day
 10:40  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day
 10:40  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day
+10:50  SKIP  BSE         vwap      VWAP reclaim: max 3 trades a day
+10:50  CLOSE BAJAJ-AUTO  stop       @ 10288.00  net Rs -378 [vwap] (charges 80)
