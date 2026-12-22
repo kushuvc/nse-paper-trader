@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 11:11 IST",
- "updated_ts": 1797918079,
+ "updated": "2026-12-22 11:21 IST",
+ "updated_ts": 1797918680,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -13,17 +13,6 @@
  ],
  "date": "2026-12-22",
  "open": {
-  "trap90|BAJFINANCE": {
-   "strategy": "trap90",
-   "symbol": "BAJFINANCE",
-   "side": 1,
-   "qty": 30,
-   "entry": 1086.0,
-   "stop": 1069.7,
-   "target": 1087.65,
-   "entry_time": "09:30",
-   "note": "tiny target, wide stop"
-  },
   "trap90|BAJAJFINSV": {
    "strategy": "trap90",
    "symbol": "BAJAJFINSV",
@@ -293,21 +282,30 @@
    "net": -609.34,
    "r": -1.238,
    "mode": "live"
+  },
+  {
+   "strategy": "trap90",
+   "symbol": "BAJFINANCE",
+   "side": 1,
+   "qty": 30,
+   "entry": 1086.0,
+   "stop": 1069.7,
+   "target": 1087.65,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop",
+   "date": "2026-12-22",
+   "exit": 1069.7,
+   "exit_time": "11:15",
+   "reason": "stop",
+   "gross": -501.93,
+   "charges": 34.24,
+   "net": -536.17,
+   "r": -1.096,
+   "mode": "live"
   }
  ],
- "today_net": -1142.0,
+ "today_net": -1678.0,
  "log": [
-  "10:35  OPEN  BAJAJ-AUTO  SHORT    9 @ 10259.00  stop 10288.00  target 10201.00  [vwap: VWAP loss]",
-  "10:35  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day",
-  "10:35  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
-  "10:35  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
-  "10:35  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  MARUTI      orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day",
-  "10:35  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day",
-  "10:35  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day",
   "10:35  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day",
   "10:35  SKIP  TCS         orb15     ORB15 down: max 3 trades a day",
   "10:35  SKIP  TCS         learner   via orb30_2r (expects +0.11R): max 3 trades a day",
@@ -356,12 +354,44 @@
   "11:10  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day",
   "11:10  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
   "11:10  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day",
-  "11:10  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day"
+  "11:10  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day",
+  "11:15  CLOSE BAJFINANCE  stop       @ 1069.70  net Rs -536 [trap90] (charges 34)",
+  "11:15  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day",
+  "11:15  SKIP  BEL         orb60     ORB60 down: max 3 trades a day",
+  "11:20  SKIP  AXISBANK    orb30_2r  ORB30 down: max 3 trades a day",
+  "11:20  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day",
+  "11:20  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day",
+  "11:20  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day",
+  "11:20  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day",
+  "11:20  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day",
+  "11:20  SKIP  LT          vwap      VWAP loss: max 3 trades a day",
+  "11:20  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day"
  ],
- "all_trades": 646,
+ "all_trades": 647,
  "all_wins": 335,
- "all_net": -36878.0,
+ "all_net": -37415.0,
  "recent": [
+  {
+   "date": "2026-12-22",
+   "symbol": "BAJFINANCE",
+   "strategy": "trap90",
+   "side": "1",
+   "qty": "30",
+   "entry_time": "09:30",
+   "entry": "1086.0",
+   "stop": "1069.7",
+   "target": "1087.65",
+   "exit_time": "11:15",
+   "exit": "1069.7",
+   "reason": "stop",
+   "gross": "-501.93",
+   "charges": "34.24",
+   "net": "-536.17",
+   "r": "-1.096",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-22",
    "symbol": "ADANIENT",
@@ -865,27 +895,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-21",
-   "symbol": "HINDUNILVR",
-   "strategy": "vwap",
-   "side": "-1",
-   "qty": "46",
-   "entry_time": "10:20",
-   "entry": "2159.8",
-   "stop": "2168.35",
-   "target": "2142.8",
-   "exit_time": "10:40",
-   "exit": "2168.35",
-   "reason": "stop",
-   "gross": "-433.12",
-   "charges": "82.24",
-   "net": "-515.36",
-   "r": "-1.31",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -920,7 +929,7 @@
   "2026-12-17": -669.0,
   "2026-12-18": -1277.0,
   "2026-12-21": 754.0,
-  "2026-12-22": -1141.0
+  "2026-12-22": -1677.0
  },
  "by_strategy": {
   "orb15": {
@@ -979,12 +988,12 @@
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
-   "today_trades": 1,
-   "today_net": 1,
-   "open": 2,
-   "all_trades": 94,
+   "today_trades": 2,
+   "today_net": -535,
+   "open": 1,
+   "all_trades": 95,
    "all_wins": 80,
-   "all_net": -5786
+   "all_net": -6322
   },
   "learner": {
    "desc": "takes only the signals last night's model expects to profit",
@@ -1342,11 +1351,11 @@
    },
    "trap90": {
     "days": 32,
-    "trades": 94,
-    "net": -5786,
-    "per_trade": -62,
-    "t": -3.74,
-    "drawdown": -5842,
+    "trades": 95,
+    "net": -6322,
+    "per_trade": -67,
+    "t": -3.91,
+    "drawdown": -6369,
     "passed": 1,
     "of": 7,
     "ready": false,
@@ -1361,31 +1370,31 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "94 of 150 trades"
+      "now": "95 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -62 a trade"
+      "now": "Rs -67 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -3.74"
+      "now": "t = -3.91"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -2155 then Rs -3631"
+      "now": "Rs -2155 then Rs -4167"
      },
      {
       "id": "drawdown",
       "need": "Worst losing run under Rs 10,000",
       "ok": true,
-      "now": "Rs -5842"
+      "now": "Rs -6369"
      },
      {
       "id": "history",
