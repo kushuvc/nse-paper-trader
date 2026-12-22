@@ -648,3 +648,10 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-22,BAJFINANCE,trap90,1,30,09:30,1086.0,1069.7,1087.65,11:15,1069.7,stop,-501.93,34.24,-536.17,-1.096,live,,
 2026-12-22,ASIANPAINT,orb60,-1,28,10:20,2516.7,2534.25,2499.15,12:10,2499.15,target,463.31,72.0,391.31,0.796,live,,
 2026-12-22,ETERNAL,vwap,-1,251,10:30,398.0,399.65,394.8,13:10,394.8,target,763.4,82.35,681.05,1.644,live,,
+2026-12-22,ADANIPORTS,learner,-1,16,09:50,1805.0,1835.2,1744.6,15:15,1815.8,square-off,-184.39,30.7,-215.09,-0.445,live,orb30_2r,"short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market"
+2026-12-22,ADANIPORTS,orb30_2r,-1,16,09:50,1805.0,1835.2,1744.6,15:15,1815.8,square-off,-184.39,30.7,-215.09,-0.445,live,,
+2026-12-22,BAJAJFINSV,trap90,1,18,09:30,1832.2,1804.7,1834.95,15:15,1815.0,square-off,-322.73,34.77,-357.5,-0.722,live,,
+2026-12-22,BHARTIARTL,orb30_2r,-1,21,09:50,1996.7,2019.7,1950.7,15:15,1982.7,square-off,277.29,44.34,232.95,0.482,live,,
+2026-12-22,INFY,learner,-1,20,10:05,1108.8,1132.7,1061.0,15:15,1111.2,square-off,-56.88,23.54,-80.42,-0.168,live,orb30_2r,"short, before 10:30, with market, against gap, wide stop, after low delivery, with yesterday's market"
+2026-12-22,JIOFIN,orb30_2r,-1,184,09:50,202.59,205.3,197.25,15:15,201.48,square-off,189.37,39.44,149.93,0.301,live,,
+2026-12-22,TECHM,learner,-1,27,09:50,945.45,963.5,909.45,15:15,943.7,square-off,37.05,27.05,10.0,0.021,live,orb30_2r,"short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market"

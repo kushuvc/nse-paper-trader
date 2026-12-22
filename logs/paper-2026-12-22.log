@@ -230,3 +230,10 @@ NSE's own daily file: latest saved is 2026-12-21
 15:05  SKIP  MARUTI      vwap      VWAP loss: after 14:30
 15:05  SKIP  MAXHEALTH   vwap      VWAP loss: after 14:30
 15:05  SKIP  RELIANCE    vwap      VWAP loss: after 14:30
+15:15  CLOSE ADANIPORTS  square-off @ 1815.80  net Rs -215 [learner] (charges 31)
+15:15  CLOSE ADANIPORTS  square-off @ 1815.80  net Rs -215 [orb30_2r] (charges 31)
+15:15  CLOSE BAJAJFINSV  square-off @ 1815.00  net Rs -358 [trap90] (charges 35)
+15:15  CLOSE BHARTIARTL  square-off @ 1982.70  net Rs +233 [orb30_2r] (charges 44)
+15:15  CLOSE INFY        square-off @ 1111.20  net Rs -80 [learner] (charges 24)
+15:15  CLOSE JIOFIN      square-off @ 201.48  net Rs +150 [orb30_2r] (charges 39)
+15:15  CLOSE TECHM       square-off @ 943.70  net Rs +10 [learner] (charges 27)
