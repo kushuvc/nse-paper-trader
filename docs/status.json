@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 14:26 IST",
- "updated_ts": 1797929789,
+ "updated": "2026-12-22 14:36 IST",
+ "updated_ts": 1797930391,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -324,7 +324,6 @@
  ],
  "today_net": -605.0,
  "log": [
-  "11:40  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day",
   "11:45  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day",
   "11:45  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
   "11:50  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
@@ -383,7 +382,8 @@
   "14:05  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day",
   "14:20  SKIP  HDFCLIFE    vwap      VWAP loss: max 3 trades a day",
   "14:20  SKIP  ITC         vwap      VWAP loss: max 3 trades a day",
-  "14:20  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day"
+  "14:20  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
+  "14:30  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 649,
  "all_wins": 337,
