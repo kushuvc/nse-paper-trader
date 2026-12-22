@@ -131,3 +131,20 @@ NSE's own daily file: latest saved is 2026-12-21
 11:00  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day
 11:00  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day
 11:00  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day
+11:05  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day
+11:05  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day
+11:10  CLOSE ADANIENT    stop       @ 2269.50  net Rs -609 [orb60] (charges 80)
+11:10  SKIP  ADANIENT    vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  BEL         orb15     ORB15 down: max 3 trades a day
+11:10  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day
+11:10  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  HDFCLIFE    orb60     ORB60 down: max 3 trades a day
+11:10  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  NTPC        vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day
+11:10  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day
+11:10  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day
