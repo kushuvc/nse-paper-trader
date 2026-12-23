@@ -128,3 +128,20 @@ NSE's own daily file: latest saved is 2026-12-22
 10:40  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day
 10:40  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day
 10:40  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day
+10:45  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day
+10:45  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day
+10:45  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day
+10:45  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day
+10:50  SKIP  BSE         vwap      VWAP reclaim: max 3 trades a day
+10:50  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day
+10:50  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day
+10:50  SKIP  BAJFINANCE  orb30_2r  ORB30 up: max 3 trades a day
+10:50  SKIP  BAJFINANCE  orb60     ORB60 up: max 3 trades a day
+10:50  SKIP  CIPLA       orb60     ORB60 up: max 3 trades a day
+10:50  CLOSE HDFCLIFE    stop       @ 584.85  net Rs -498 [vwap] (charges 82)
+10:50  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day
+10:50  SKIP  NESTLEIND   orb30_2r  ORB30 up: max 3 trades a day
+10:50  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day
+10:50  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day
+10:50  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day
+10:50  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day
