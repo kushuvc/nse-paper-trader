@@ -47,3 +47,20 @@ NSE's own daily file: latest saved is 2026-12-22
 09:40  SKIP  CIPLA       orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  DRREDDY     orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  BAJAJ-AUTO  orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  BAJAJFINSV  orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  ADANIPORTS  orb15     ORB15 up: max 3 trades a day
+09:50  CLOSE ASIANPAINT  stop       @ 2465.35  net Rs -499 [orb15] (charges 82)
+09:50  OPEN  BAJAJ-AUTO  BUY      5 @ 10383.00  stop 10293.00  target 10563.00  [orb30_2r: ORB30 up]
+09:50  OPEN  BAJAJFINSV  BUY     23 @ 1830.00  stop 1809.00  target 1872.00  [orb30_2r: ORB30 up]
+09:50  OPEN  DRREDDY     BUY      9 @ 1351.10  stop 1297.30  target 1458.70  [orb30_2r: ORB30 up]
+09:50  SKIP  ETERNAL     orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  ETERNAL     orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  M&M         orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  ONGC        orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day

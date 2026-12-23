@@ -655,3 +655,4 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-22,INFY,learner,-1,20,10:05,1108.8,1132.7,1061.0,15:15,1111.2,square-off,-56.88,23.54,-80.42,-0.168,live,orb30_2r,"short, before 10:30, with market, against gap, wide stop, after low delivery, with yesterday's market"
 2026-12-22,JIOFIN,orb30_2r,-1,184,09:50,202.59,205.3,197.25,15:15,201.48,square-off,189.37,39.44,149.93,0.301,live,,
 2026-12-22,TECHM,learner,-1,27,09:50,945.45,963.5,909.45,15:15,943.7,square-off,37.05,27.05,10.0,0.021,live,orb30_2r,"short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market"
+2026-12-23,ASIANPAINT,orb15,-1,40,09:35,2455.9,2465.35,2446.5,09:50,2465.35,stop,-417.37,81.84,-499.21,-1.321,live,,
