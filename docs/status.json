@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 13:26 IST",
- "updated_ts": 1798012579,
+ "updated": "2026-12-23 13:36 IST",
+ "updated_ts": 1798013180,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -255,11 +255,6 @@
  ],
  "today_net": -1579.0,
  "log": [
-  "11:05  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
-  "11:05  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day",
-  "11:05  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day",
-  "11:10  CLOSE ADANIENT    stop       @ 2264.15  net Rs -468 [vwap] (charges 82)",
-  "11:15  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day",
   "11:15  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
   "11:15  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
   "11:15  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
@@ -314,7 +309,12 @@
   "13:10  SKIP  TCS         orb15     ORB15 down: max 3 trades a day",
   "13:10  SKIP  TCS         orb30_2r  ORB30 down: max 3 trades a day",
   "13:10  SKIP  TCS         orb60     ORB60 down: max 3 trades a day",
-  "13:15  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day"
+  "13:15  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
+  "13:30  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
+  "13:35  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day",
+  "13:35  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
+  "13:35  SKIP  SBIN        vwap      VWAP loss: max 3 trades a day",
+  "13:35  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 664,
  "all_wins": 343,
