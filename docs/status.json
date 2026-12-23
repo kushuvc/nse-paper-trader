@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 12:16 IST",
- "updated_ts": 1798008365,
+ "updated": "2026-12-23 12:26 IST",
+ "updated_ts": 1798008967,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -255,11 +255,6 @@
  ],
  "today_net": -1579.0,
  "log": [
-  "10:40  CLOSE ETERNAL     target     @ 402.70  net Rs +376 [orb60] (charges 77)",
-  "10:40  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day",
-  "10:40  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:40  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day",
-  "10:45  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
   "10:45  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day",
   "10:45  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day",
   "10:45  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day",
@@ -314,7 +309,12 @@
   "12:00  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day",
   "12:05  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
   "12:10  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day",
-  "12:15  CLOSE LT          stop       @ 4258.90  net Rs -394 [vwap] (charges 82)"
+  "12:15  CLOSE LT          stop       @ 4258.90  net Rs -394 [vwap] (charges 82)",
+  "12:25  SKIP  ASIANPAINT  orb60     ORB60 up: max 3 trades a day",
+  "12:25  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
+  "12:25  SKIP  TMPV        orb15     ORB15 up: max 3 trades a day",
+  "12:25  SKIP  TMPV        orb30_2r  ORB30 up: max 3 trades a day",
+  "12:25  SKIP  TMPV        orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 664,
  "all_wins": 343,
