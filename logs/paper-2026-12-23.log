@@ -206,3 +206,7 @@ NSE's own daily file: latest saved is 2026-12-22
 12:45  SKIP  INFY        vwap      VWAP loss: max 3 trades a day
 12:45  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day
 12:45  SKIP  TCS         vwap      VWAP loss: max 3 trades a day
+12:55  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day
+12:55  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day
+12:55  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day
+12:55  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day
