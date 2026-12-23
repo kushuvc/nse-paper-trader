@@ -245,3 +245,6 @@ NSE's own daily file: latest saved is 2026-12-22
 14:50  SKIP  APOLLOHOSP  vwap      VWAP loss: after 14:30
 14:50  SKIP  COALINDIA   vwap      VWAP loss: after 14:30
 14:50  SKIP  HINDALCO    vwap      VWAP loss: after 14:30
+15:00  SKIP  SBILIFE     orb15     ORB15 down: after 14:30
+15:00  SKIP  SBILIFE     orb30_2r  ORB30 down: after 14:30
+15:00  SKIP  SBILIFE     orb60     ORB60 down: after 14:30
