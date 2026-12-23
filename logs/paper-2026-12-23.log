@@ -248,3 +248,10 @@ NSE's own daily file: latest saved is 2026-12-22
 15:00  SKIP  SBILIFE     orb15     ORB15 down: after 14:30
 15:00  SKIP  SBILIFE     orb30_2r  ORB30 down: after 14:30
 15:00  SKIP  SBILIFE     orb60     ORB60 down: after 14:30
+15:15  CLOSE ADANIENT    square-off @ 2250.20  net Rs -353 [trap90] (charges 34)
+15:15  CLOSE BAJAJFINSV  square-off @ 1820.50  net Rs -280 [orb30_2r] (charges 44)
+15:15  CLOSE BEL         square-off @ 419.00  net Rs +174 [orb60] (charges 72)
+15:15  CLOSE DRREDDY     square-off @ 1341.10  net Rs -108 [orb30_2r] (charges 13)
+15:15  SKIP  KOTAKBANK   vwap      VWAP loss: past square-off
+15:15  SKIP  NTPC        orb60     ORB60 down: past square-off
+15:15  SKIP  SBIN        vwap      VWAP loss: past square-off
