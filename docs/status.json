@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 12:01 IST",
- "updated_ts": 1798007489,
+ "updated": "2026-12-23 12:11 IST",
+ "updated_ts": 1798008091,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -246,8 +246,6 @@
  ],
  "today_net": -1184.0,
  "log": [
-  "10:35  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day",
-  "10:40  SKIP  COALINDIA   orb30_2r  ORB30 down: max 3 trades a day",
   "10:40  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day",
   "10:40  CLOSE ETERNAL     target     @ 402.70  net Rs +376 [orb60] (charges 77)",
   "10:40  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day",
@@ -305,7 +303,9 @@
   "12:00  SKIP  BSE         vwap      VWAP reclaim: max 3 trades a day",
   "12:00  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day",
   "12:00  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day",
-  "12:00  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day"
+  "12:00  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day",
+  "12:05  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
+  "12:10  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 663,
  "all_wins": 343,
