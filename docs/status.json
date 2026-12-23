@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 10:01 IST",
- "updated_ts": 1798000270,
+ "updated": "2026-12-23 10:11 IST",
+ "updated_ts": 1798000872,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -135,13 +135,6 @@
  ],
  "today_net": -498.0,
  "log": [
-  "09:30  SKIP  ETERNAL     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  GRASIM      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ICICIBANK   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ITC         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  JIOFIN      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  KOTAKBANK   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  LT          trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  MAXHEALTH   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  NTPC        trap90    tiny target, wide stop: max 3 trades a day",
@@ -194,7 +187,14 @@
   "10:00  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
   "10:00  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day",
   "10:00  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day"
+  "10:00  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day",
+  "10:05  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day",
+  "10:05  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day",
+  "10:05  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
+  "10:05  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
+  "10:10  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 658,
  "all_wins": 341,
