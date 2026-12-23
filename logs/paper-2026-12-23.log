@@ -100,3 +100,24 @@ NSE's own daily file: latest saved is 2026-12-22
 10:20  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day
 10:20  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day
 10:20  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day
+10:25  CLOSE APOLLOHOSP  stop       @ 9490.95  net Rs -476 [trap90] (charges 30)
+10:25  CLOSE APOLLOHOSP  target     @ 9496.50  net Rs +379 [orb15] (charges 71)
+10:25  SKIP  APOLLOHOSP  orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day
+10:25  OPEN  HDFCLIFE    SHORT  171 @ 582.65  stop 584.85  target 578.25  [vwap: VWAP loss]
+10:25  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+10:25  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day
+10:25  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day
+10:25  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day
+10:30  OPEN  ADANIENT    BUY     44 @ 2272.00  stop 2264.15  target 2287.60  [vwap: VWAP reclaim]
+10:30  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day
+10:30  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day
+10:30  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day
+10:30  OPEN  LT          SHORT   23 @ 4247.00  stop 4258.90  target 4223.20  [vwap: VWAP loss]
+10:30  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day
