@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 11:41 IST",
- "updated_ts": 1798006286,
+ "updated": "2026-12-23 11:51 IST",
+ "updated_ts": 1798006888,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -246,13 +246,6 @@
  ],
  "today_net": -1184.0,
  "log": [
-  "10:25  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day",
-  "10:25  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
-  "10:25  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day",
-  "10:25  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:25  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
-  "10:30  OPEN  ADANIENT    BUY     44 @ 2272.00  stop 2264.15  target 2287.60  [vwap: VWAP reclaim]",
-  "10:30  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
   "10:30  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
   "10:30  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
   "10:30  OPEN  LT          SHORT   23 @ 4247.00  stop 4258.90  target 4223.20  [vwap: VWAP loss]",
@@ -305,7 +298,14 @@
   "11:20  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day",
   "11:25  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day",
   "11:25  SKIP  BHARTIARTL  vwap      VWAP loss: max 3 trades a day",
-  "11:40  SKIP  BSE         vwap      VWAP loss: max 3 trades a day"
+  "11:40  SKIP  BSE         vwap      VWAP loss: max 3 trades a day",
+  "11:45  SKIP  ONGC        orb60     ORB60 up: max 3 trades a day",
+  "11:45  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day",
+  "11:45  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
+  "11:45  SKIP  TMPV        vwap      VWAP reclaim: max 3 trades a day",
+  "11:50  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
+  "11:50  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
+  "11:50  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 663,
  "all_wins": 343,
