@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 11:51 IST",
- "updated_ts": 1798006888,
+ "updated": "2026-12-23 12:01 IST",
+ "updated_ts": 1798007489,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -246,10 +246,6 @@
  ],
  "today_net": -1184.0,
  "log": [
-  "10:30  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:30  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
-  "10:30  OPEN  LT          SHORT   23 @ 4247.00  stop 4258.90  target 4223.20  [vwap: VWAP loss]",
-  "10:30  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day",
   "10:35  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day",
   "10:40  SKIP  COALINDIA   orb30_2r  ORB30 down: max 3 trades a day",
   "10:40  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day",
@@ -305,7 +301,11 @@
   "11:45  SKIP  TMPV        vwap      VWAP reclaim: max 3 trades a day",
   "11:50  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
   "11:50  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
-  "11:50  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day"
+  "11:50  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
+  "12:00  SKIP  BSE         vwap      VWAP reclaim: max 3 trades a day",
+  "12:00  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day",
+  "12:00  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day",
+  "12:00  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 663,
  "all_wins": 343,
