@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 10:51 IST",
- "updated_ts": 1798003278,
+ "updated": "2026-12-23 11:01 IST",
+ "updated_ts": 1798003880,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -237,12 +237,6 @@
  ],
  "today_net": -717.0,
  "log": [
-  "10:15  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day",
-  "10:15  SKIP  HCLTECH     orb30_2r  ORB30 down: max 3 trades a day",
-  "10:15  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
-  "10:15  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day",
-  "10:20  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day",
-  "10:20  OPEN  BEL         SHORT  166 @ 420.65  stop 423.65  target 417.70  [orb60: ORB60 down]",
   "10:20  OPEN  ETERNAL     BUY    212 @ 400.40  stop 398.05  target 402.70  [orb60: ORB60 up]",
   "10:20  OPEN  KOTAKBANK   SHORT  172 @ 511.15  stop 514.05  target 508.25  [orb60: ORB60 down]",
   "10:20  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day",
@@ -296,7 +290,13 @@
   "10:50  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day",
   "10:50  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day",
   "10:50  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day",
-  "10:50  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day"
+  "10:50  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
+  "10:55  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
+  "10:55  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
+  "10:55  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
+  "10:55  SKIP  ITC         orb60     ORB60 up: max 3 trades a day",
+  "11:00  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day",
+  "11:00  SKIP  ONGC        vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 662,
  "all_wins": 343,
