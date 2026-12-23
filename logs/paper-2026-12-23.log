@@ -255,3 +255,12 @@ NSE's own daily file: latest saved is 2026-12-22
 15:15  SKIP  KOTAKBANK   vwap      VWAP loss: past square-off
 15:15  SKIP  NTPC        orb60     ORB60 down: past square-off
 15:15  SKIP  SBIN        vwap      VWAP loss: past square-off
+2026-12-23: 15 closed (5 won), 0 still open, net Rs -2822 after charges
+  orb15     3 trades, net Rs -658
+  orb30_2r  3 trades, net Rs -913
+  orb60     3 trades, net Rs +936
+  gap_go    0 trades, net Rs +0
+  gap_fade  0 trades, net Rs +0
+  vwap      3 trades, net Rs -1361
+  trap90    3 trades, net Rs -827
+  learner   0 trades, net Rs +0
