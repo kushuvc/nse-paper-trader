@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 12:36 IST",
- "updated_ts": 1798009569,
+ "updated": "2026-12-23 12:46 IST",
+ "updated_ts": 1798010171,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -255,15 +255,6 @@
  ],
  "today_net": -1579.0,
  "log": [
-  "10:50  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day",
-  "10:50  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day",
-  "10:50  SKIP  BAJFINANCE  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:50  SKIP  BAJFINANCE  orb60     ORB60 up: max 3 trades a day",
-  "10:50  SKIP  CIPLA       orb60     ORB60 up: max 3 trades a day",
-  "10:50  CLOSE HDFCLIFE    stop       @ 584.85  net Rs -498 [vwap] (charges 82)",
-  "10:50  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
-  "10:50  SKIP  NESTLEIND   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:50  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day",
   "10:50  SKIP  POWERGRID   vwap      VWAP reclaim: max 3 trades a day",
   "10:50  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day",
   "10:50  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
@@ -314,7 +305,16 @@
   "12:30  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day",
   "12:30  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day",
   "12:30  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
-  "12:35  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day"
+  "12:35  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day",
+  "12:40  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
+  "12:40  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
+  "12:45  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day",
+  "12:45  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day",
+  "12:45  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day",
+  "12:45  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day",
+  "12:45  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
+  "12:45  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
+  "12:45  SKIP  TCS         vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 664,
  "all_wins": 343,
