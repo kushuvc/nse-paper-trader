@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 09:51 IST",
- "updated_ts": 1797999669,
+ "updated": "2026-12-23 10:01 IST",
+ "updated_ts": 1798000270,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -21,17 +21,6 @@
    "entry": 2272.1,
    "stop": 2238.0,
    "target": 2275.5,
-   "entry_time": "09:30",
-   "note": "tiny target, wide stop"
-  },
-  "trap90|ADANIPORTS": {
-   "strategy": "trap90",
-   "symbol": "ADANIPORTS",
-   "side": 1,
-   "qty": 18,
-   "entry": 1824.0,
-   "stop": 1796.6,
-   "target": 1826.75,
    "entry_time": "09:30",
    "note": "tiny target, wide stop"
   },
@@ -122,20 +111,30 @@
    "net": -499.21,
    "r": -1.321,
    "mode": "live"
+  },
+  {
+   "strategy": "trap90",
+   "symbol": "ADANIPORTS",
+   "side": 1,
+   "qty": 18,
+   "entry": 1824.0,
+   "stop": 1796.6,
+   "target": 1826.75,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop",
+   "date": "2026-12-23",
+   "exit": 1826.75,
+   "exit_time": "09:55",
+   "reason": "target",
+   "gross": 36.36,
+   "charges": 34.85,
+   "net": 1.51,
+   "r": 0.003,
+   "mode": "live"
   }
  ],
- "today_net": -499.0,
+ "today_net": -498.0,
  "log": [
-  "09:30  OPEN  ADANIENT    BUY     14 @ 2272.10  stop 2238.00  target 2275.50  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  ADANIPORTS  BUY     18 @ 1824.00  stop 1796.60  target 1826.75  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  APOLLOHOSP  BUY      3 @ 9635.50  stop 9490.95  target 9649.95  [trap90: tiny target, wide stop]",
-  "09:30  SKIP  AXISBANK    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BSE         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BAJFINANCE  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BAJAJFINSV  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  CIPLA       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  DRREDDY     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  ETERNAL     trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  GRASIM      trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  ICICIBANK   trap90    tiny target, wide stop: max 3 trades a day",
@@ -184,12 +183,44 @@
   "09:50  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day",
   "09:50  SKIP  ONGC        orb30_2r  ORB30 up: max 3 trades a day",
   "09:50  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day",
-  "09:50  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day"
+  "09:50  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day",
+  "09:55  CLOSE ADANIPORTS  target     @ 1826.75  net Rs +2 [trap90] (charges 35)",
+  "09:55  SKIP  CIPLA       orb30_2r  ORB30 up: max 3 trades a day",
+  "09:55  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
+  "09:55  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
+  "10:00  SKIP  APOLLOHOSP  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  ITC         orb15     ORB15 up: max 3 trades a day",
+  "10:00  SKIP  ITC         orb30_2r  ORB30 up: max 3 trades a day",
+  "10:00  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
+  "10:00  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day",
+  "10:00  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day"
  ],
- "all_trades": 657,
- "all_wins": 340,
- "all_net": -37317.0,
+ "all_trades": 658,
+ "all_wins": 341,
+ "all_net": -37315.0,
  "recent": [
+  {
+   "date": "2026-12-23",
+   "symbol": "ADANIPORTS",
+   "strategy": "trap90",
+   "side": "1",
+   "qty": "18",
+   "entry_time": "09:30",
+   "entry": "1824.0",
+   "stop": "1796.6",
+   "target": "1826.75",
+   "exit_time": "09:55",
+   "exit": "1826.75",
+   "reason": "target",
+   "gross": "36.36",
+   "charges": "34.85",
+   "net": "1.51",
+   "r": "0.003",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-23",
    "symbol": "ASIANPAINT",
@@ -693,27 +724,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-21",
-   "symbol": "ETERNAL",
-   "strategy": "orb30_2r",
-   "side": "-1",
-   "qty": "76",
-   "entry_time": "09:50",
-   "entry": "402.65",
-   "stop": "409.15",
-   "target": "389.65",
-   "exit_time": "15:15",
-   "exit": "402.2",
-   "reason": "square-off",
-   "gross": "21.97",
-   "charges": "32.44",
-   "net": "-10.47",
-   "r": "-0.021",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -749,7 +759,7 @@
   "2026-12-18": -1277.0,
   "2026-12-21": 754.0,
   "2026-12-22": -1079.0,
-  "2026-12-23": -499.0
+  "2026-12-23": -497.0
  },
  "by_strategy": {
   "orb15": {
@@ -808,12 +818,12 @@
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 96,
-   "all_wins": 80,
-   "all_net": -6679
+   "today_trades": 1,
+   "today_net": 2,
+   "open": 2,
+   "all_trades": 97,
+   "all_wins": 81,
+   "all_net": -6678
   },
   "learner": {
    "desc": "takes only the signals last night's model expects to profit",
@@ -1170,11 +1180,11 @@
     ]
    },
    "trap90": {
-    "days": 32,
-    "trades": 96,
-    "net": -6679,
-    "per_trade": -70,
-    "t": -4.07,
+    "days": 33,
+    "trades": 97,
+    "net": -6678,
+    "per_trade": -69,
+    "t": -4.06,
     "drawdown": -6726,
     "passed": 1,
     "of": 7,
@@ -1184,31 +1194,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "32 of 60 days"
+      "now": "33 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "96 of 150 trades"
+      "now": "97 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -70 a trade"
+      "now": "Rs -69 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -4.07"
+      "now": "t = -4.06"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -2154 then Rs -4526"
+      "now": "Rs -2154 then Rs -4524"
      },
      {
       "id": "drawdown",
