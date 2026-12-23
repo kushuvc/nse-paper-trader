@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 14:46 IST",
- "updated_ts": 1798017393,
+ "updated": "2026-12-23 14:56 IST",
+ "updated_ts": 1798017995,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -282,9 +282,6 @@
  ],
  "today_net": -2256.0,
  "log": [
-  "12:00  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day",
-  "12:00  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day",
-  "12:00  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day",
   "12:05  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day",
   "12:10  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day",
   "12:15  CLOSE LT          stop       @ 4258.90  net Rs -394 [vwap] (charges 82)",
@@ -341,7 +338,10 @@
   "14:20  SKIP  SHRIRAMFIN  orb30_2r  ORB30 up: max 3 trades a day",
   "14:20  SKIP  SHRIRAMFIN  orb60     ORB60 up: max 3 trades a day",
   "14:30  SKIP  AXISBANK    orb60     ORB60 up: max 3 trades a day",
-  "14:35  SKIP  RELIANCE    vwap      VWAP loss: after 14:30"
+  "14:35  SKIP  RELIANCE    vwap      VWAP loss: after 14:30",
+  "14:50  SKIP  APOLLOHOSP  vwap      VWAP loss: after 14:30",
+  "14:50  SKIP  COALINDIA   vwap      VWAP loss: after 14:30",
+  "14:50  SKIP  HINDALCO    vwap      VWAP loss: after 14:30"
  ],
  "all_trades": 667,
  "all_wins": 344,
