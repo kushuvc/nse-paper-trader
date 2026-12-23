@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 11:11 IST",
- "updated_ts": 1798004481,
+ "updated": "2026-12-23 11:21 IST",
+ "updated_ts": 1798005083,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -246,14 +246,6 @@
  ],
  "today_net": -1184.0,
  "log": [
-  "10:20  SKIP  TRENT       orb60     ORB60 down: max 3 trades a day",
-  "10:25  CLOSE APOLLOHOSP  stop       @ 9490.95  net Rs -476 [trap90] (charges 30)",
-  "10:25  CLOSE APOLLOHOSP  target     @ 9496.50  net Rs +379 [orb15] (charges 71)",
-  "10:25  SKIP  APOLLOHOSP  orb60     ORB60 down: max 3 trades a day",
-  "10:25  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
-  "10:25  OPEN  HDFCLIFE    SHORT  171 @ 582.65  stop 584.85  target 578.25  [vwap: VWAP loss]",
-  "10:25  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day",
-  "10:25  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
   "10:25  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day",
@@ -305,7 +297,15 @@
   "11:05  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
   "11:05  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day",
   "11:05  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day",
-  "11:10  CLOSE ADANIENT    stop       @ 2264.15  net Rs -468 [vwap] (charges 82)"
+  "11:10  CLOSE ADANIENT    stop       @ 2264.15  net Rs -468 [vwap] (charges 82)",
+  "11:15  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day",
+  "11:15  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
+  "11:15  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
+  "11:15  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
+  "11:15  SKIP  LT          orb60     ORB60 down: max 3 trades a day",
+  "11:20  SKIP  ASIANPAINT  vwap      VWAP reclaim: max 3 trades a day",
+  "11:20  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
+  "11:20  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 663,
  "all_wins": 343,
