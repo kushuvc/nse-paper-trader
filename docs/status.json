@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 14:56 IST",
- "updated_ts": 1798104392,
+ "updated": "2026-12-24 15:06 IST",
+ "updated_ts": 1798104994,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -305,7 +305,6 @@
  ],
  "today_net": -830.0,
  "log": [
-  "11:00  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
   "11:05  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day",
   "11:05  SKIP  COALINDIA   vwap      VWAP reclaim: max 3 trades a day",
   "11:05  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day",
@@ -364,7 +363,8 @@
   "14:35  SKIP  SBILIFE     orb30_2r  ORB30 down: after 14:30",
   "14:35  SKIP  SBILIFE     orb60     ORB60 down: after 14:30",
   "14:45  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: after 14:30",
-  "14:50  SKIP  HINDALCO    vwap      VWAP reclaim: after 14:30"
+  "14:50  SKIP  HINDALCO    vwap      VWAP reclaim: after 14:30",
+  "15:00  SKIP  LT          vwap      VWAP loss: after 14:30"
  ],
  "all_trades": 683,
  "all_wins": 352,
