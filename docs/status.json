@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 12:36 IST",
- "updated_ts": 1798095968,
+ "updated": "2026-12-24 12:46 IST",
+ "updated_ts": 1798096569,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -278,10 +278,6 @@
  ],
  "today_net": -1535.0,
  "log": [
-  "10:35  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day",
-  "10:35  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
-  "10:35  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
-  "10:40  SKIP  GRASIM      vwap      VWAP loss: max 3 trades a day",
   "10:45  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
   "10:45  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
   "10:45  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day",
@@ -337,7 +333,11 @@
   "12:25  SKIP  LT          vwap      VWAP loss: max 3 trades a day",
   "12:25  SKIP  M&M         vwap      VWAP loss: max 3 trades a day",
   "12:25  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
-  "12:30  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day"
+  "12:30  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
+  "12:40  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
+  "12:40  SKIP  BSE         orb60     ORB60 down: max 3 trades a day",
+  "12:40  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
+  "12:45  SKIP  SHRIRAMFIN  vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 680,
  "all_wins": 350,
