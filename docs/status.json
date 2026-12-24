@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 16:22 IST",
- "updated_ts": 1798109555,
+ "updated": "2026-12-24 16:23 IST",
+ "updated_ts": 1798109583,
  "in_session": false,
  "strategies": [
   "orb15",
@@ -340,7 +340,6 @@
  ],
  "today_net": -736.0,
  "log": [
-  "11:10  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  TMPV        vwap      VWAP reclaim: max 3 trades a day",
   "11:15  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day",
   "11:15  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
@@ -399,7 +398,8 @@
   "15:15  CLOSE ADANIPORTS  square-off @ 1800.80  net Rs -217 [orb60] (charges 40)",
   "15:15  CLOSE ASIANPAINT  square-off @ 2468.80  net Rs +324 [orb30_2r] (charges 42)",
   "15:15  CLOSE EICHERMOT   square-off @ 8344.00  net Rs -91 [learner] (charges 44)",
-  "15:20  SKIP  APOLLOHOSP  vwap      VWAP loss: past square-off"
+  "15:20  SKIP  APOLLOHOSP  vwap      VWAP loss: past square-off",
+  "16:22  SKIP  HDFCBANK    vwap      VWAP loss: past square-off"
  ],
  "all_trades": 687,
  "all_wins": 354,
