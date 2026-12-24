@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 09:41 IST",
- "updated_ts": 1798085467,
+ "updated": "2026-12-24 09:51 IST",
+ "updated_ts": 1798086068,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -24,16 +24,38 @@
    "entry_time": "09:35",
    "note": "ORB15 up"
   },
-  "orb15|ASIANPAINT": {
-   "strategy": "orb15",
+  "orb30_2r|ADANIPORTS": {
+   "strategy": "orb30_2r",
+   "symbol": "ADANIPORTS",
+   "side": -1,
+   "qty": 18,
+   "entry": 1807.7,
+   "stop": 1834.45,
+   "target": 1754.3,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
+  },
+  "orb30_2r|ASIANPAINT": {
+   "strategy": "orb30_2r",
    "symbol": "ASIANPAINT",
    "side": -1,
-   "qty": 39,
-   "entry": 2503.0,
-   "stop": 2514.85,
-   "target": 2491.2,
-   "entry_time": "09:35",
-   "note": "ORB15 down"
+   "qty": 16,
+   "entry": 2492.7,
+   "stop": 2523.0,
+   "target": 2432.1,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
+  },
+  "orb30_2r|BEL": {
+   "strategy": "orb30_2r",
+   "symbol": "BEL",
+   "side": -1,
+   "qty": 105,
+   "entry": 421.75,
+   "stop": 426.5,
+   "target": 412.25,
+   "entry_time": "09:50",
+   "note": "ORB30 down"
   }
  },
  "closed": [
@@ -116,23 +138,30 @@
    "net": 1.09,
    "r": 0.003,
    "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "ASIANPAINT",
+   "side": -1,
+   "qty": 39,
+   "entry": 2503.0,
+   "stop": 2514.85,
+   "target": 2491.2,
+   "entry_time": "09:35",
+   "note": "ORB15 down",
+   "date": "2026-12-24",
+   "exit": 2491.2,
+   "exit_time": "09:50",
+   "reason": "target",
+   "gross": 421.25,
+   "charges": 81.57,
+   "net": 339.68,
+   "r": 0.735,
+   "mode": "live"
   }
  ],
- "today_net": -575.0,
+ "today_net": -235.0,
  "log": [
-  "09:30  OPEN  ADANIENT    BUY     14 @ 2295.00  stop 2260.55  target 2298.45  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  ADANIPORTS  BUY     18 @ 1824.40  stop 1797.00  target 1827.15  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  APOLLOHOSP  BUY      3 @ 9570.00  stop 9426.45  target 9584.35  [trap90: tiny target, wide stop]",
-  "09:30  SKIP  AXISBANK    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BSE         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BAJAJFINSV  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  CIPLA       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  COALINDIA   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  GRASIM      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  HINDALCO    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ICICIBANK   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  INDIGO      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  JSWSTEEL    trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  JIOFIN      trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  KOTAKBANK   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  MAXHEALTH   trap90    tiny target, wide stop: max 3 trades a day",
@@ -165,12 +194,60 @@
   "09:40  CLOSE APOLLOHOSP  target     @ 9584.35  net Rs +1 [trap90] (charges 30)",
   "09:40  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  LT          orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day"
+  "09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
+  "09:45  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  ADANIPORTS  SHORT   18 @ 1807.70  stop 1834.45  target 1754.30  [orb30_2r: ORB30 down]",
+  "09:50  CLOSE ASIANPAINT  target     @ 2491.20  net Rs +340 [orb15] (charges 82)",
+  "09:50  OPEN  ASIANPAINT  SHORT   16 @ 2492.70  stop 2523.00  target 2432.10  [orb30_2r: ORB30 down]",
+  "09:50  SKIP  BEL         orb15     ORB15 down: max 3 trades a day",
+  "09:50  OPEN  BEL         SHORT  105 @ 421.75  stop 426.50  target 412.25  [orb30_2r: ORB30 down]",
+  "09:50  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  HCLTECH     orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  TCS         orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  TCS         orb30_2r  ORB30 down: max 3 trades a day",
+  "09:50  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
+  "09:50  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day"
  ],
- "all_trades": 675,
- "all_wins": 348,
- "all_net": -40214.0,
+ "all_trades": 676,
+ "all_wins": 349,
+ "all_net": -39874.0,
  "recent": [
+  {
+   "date": "2026-12-24",
+   "symbol": "ASIANPAINT",
+   "strategy": "orb15",
+   "side": "-1",
+   "qty": "39",
+   "entry_time": "09:35",
+   "entry": "2503.0",
+   "stop": "2514.85",
+   "target": "2491.2",
+   "exit_time": "09:50",
+   "exit": "2491.2",
+   "reason": "target",
+   "gross": "421.25",
+   "charges": "81.57",
+   "net": "339.68",
+   "r": "0.735",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-24",
    "symbol": "APOLLOHOSP",
@@ -674,27 +751,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-22",
-   "symbol": "ADANIPORTS",
-   "strategy": "orb30_2r",
-   "side": "-1",
-   "qty": "16",
-   "entry_time": "09:50",
-   "entry": "1805.0",
-   "stop": "1835.2",
-   "target": "1744.6",
-   "exit_time": "15:15",
-   "exit": "1815.8",
-   "reason": "square-off",
-   "gross": "-184.39",
-   "charges": "30.7",
-   "net": "-215.09",
-   "r": "-0.445",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -731,23 +787,23 @@
   "2026-12-21": 754.0,
   "2026-12-22": -1079.0,
   "2026-12-23": -2821.0,
-  "2026-12-24": -575.0
+  "2026-12-24": -235.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 1,
-   "today_net": -578,
-   "open": 2,
-   "all_trades": 100,
-   "all_wins": 54,
-   "all_net": -4519
+   "today_trades": 2,
+   "today_net": -239,
+   "open": 1,
+   "all_trades": 101,
+   "all_wins": 55,
+   "all_net": -4179
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 99,
    "all_wins": 45,
    "all_net": -6336
@@ -823,10 +879,10 @@
   "accounts": {
    "orb15": {
     "days": 34,
-    "trades": 100,
-    "net": -4519,
-    "per_trade": -45,
-    "t": -1.28,
+    "trades": 101,
+    "net": -4179,
+    "per_trade": -41,
+    "t": -1.2,
     "drawdown": -5633,
     "passed": 1,
     "of": 7,
@@ -842,25 +898,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "100 of 150 trades"
+      "now": "101 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -45 a trade"
+      "now": "Rs -41 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.28"
+      "now": "t = -1.20"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1361 then Rs -3158"
+      "now": "Rs -1361 then Rs -2818"
      },
      {
       "id": "drawdown",
