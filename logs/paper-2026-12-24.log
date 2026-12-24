@@ -86,3 +86,11 @@ NSE's own daily file: latest saved is 2026-12-23
 10:00  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day
 10:00  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day
 10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  BAJAJFINSV  orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  M&M         orb15     ORB15 down: max 3 trades a day
+10:05  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
+10:05  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day
+10:05  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day
+10:10  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day
+10:10  SKIP  APOLLOHOSP  orb30_2r  ORB30 down: max 3 trades a day

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 10:01 IST",
- "updated_ts": 1798086669,
+ "updated": "2026-12-24 10:11 IST",
+ "updated_ts": 1798087271,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -162,14 +162,6 @@
  ],
  "today_net": -235.0,
  "log": [
-  "09:30  SKIP  SBIN        trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  SUNPHARMA   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TMPV        trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TATASTEEL   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:35  CLOSE ADANIENT    target     @ 2298.45  net Rs +1 [trap90] (charges 34)",
-  "09:35  OPEN  ADANIENT    BUY     11 @ 2319.80  stop 2275.30  target 2364.25  [orb15: ORB15 up]",
   "09:35  CLOSE ADANIPORTS  target     @ 1827.15  net Rs +2 [trap90] (charges 35)",
   "09:35  OPEN  ADANIPORTS  BUY     34 @ 1832.50  stop 1818.15  target 1846.85  [orb15: ORB15 up]",
   "09:35  OPEN  ASIANPAINT  SHORT   39 @ 2503.00  stop 2514.85  target 2491.20  [orb15: ORB15 down]",
@@ -221,7 +213,15 @@
   "10:00  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
   "10:00  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day"
+  "10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  BAJAJFINSV  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  M&M         orb15     ORB15 down: max 3 trades a day",
+  "10:05  SKIP  M&M         orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day",
+  "10:05  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day",
+  "10:10  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day",
+  "10:10  SKIP  APOLLOHOSP  orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 676,
  "all_wins": 349,
