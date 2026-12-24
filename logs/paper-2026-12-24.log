@@ -218,3 +218,5 @@ NSE's own daily file: latest saved is 2026-12-23
 13:25  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day
 13:35  CLOSE ASIANPAINT  target     @ 2473.70  net Rs +383 [orb60] (charges 73)
 13:35  SKIP  LT          vwap      VWAP loss: max 3 trades a day
+13:40  CLOSE BEL         target     @ 412.25  net Rs +933 [orb30_2r] (charges 47)
+13:40  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day
