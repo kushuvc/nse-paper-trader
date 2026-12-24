@@ -94,3 +94,36 @@ NSE's own daily file: latest saved is 2026-12-23
 10:05  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day
 10:10  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day
 10:10  SKIP  APOLLOHOSP  orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day
+10:20  OPEN  ADANIPORTS  SHORT   21 @ 1793.10  stop 1816.40  target 1769.85  [orb60: ORB60 down]
+10:20  OPEN  ASIANPAINT  SHORT   29 @ 2490.40  stop 2507.10  target 2473.70  [orb60: ORB60 down]
+10:20  SKIP  AXISBANK    orb15     ORB15 down: max 3 trades a day
+10:20  SKIP  AXISBANK    orb30_2r  ORB30 down: max 3 trades a day
+10:20  OPEN  AXISBANK    SHORT   62 @ 1390.70  stop 1398.75  target 1382.70  [orb60: ORB60 down]
+10:20  SKIP  BAJFINANCE  orb15     ORB15 down: max 3 trades a day
+10:20  SKIP  BAJFINANCE  orb30_2r  ORB30 down: max 3 trades a day
+10:20  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  ITC         orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  INFY        orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  MARUTI      orb60     ORB60 down: max 3 trades a day
+10:20  OPEN  NTPC        BUY    243 @ 319.80  stop 317.75  target 323.80  [vwap: VWAP reclaim]
+10:20  OPEN  NESTLEIND   SHORT   77 @ 1282.90  stop 1286.85  target 1275.10  [vwap: VWAP loss]
+10:20  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day
+10:20  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day
+10:20  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  TCS         orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day
+10:20  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day
+10:20  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day
