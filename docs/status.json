@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 12:16 IST",
- "updated_ts": 1798094764,
+ "updated": "2026-12-24 12:26 IST",
+ "updated_ts": 1798095366,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -278,13 +278,6 @@
  ],
  "today_net": -1535.0,
  "log": [
-  "10:35  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day",
-  "10:35  OPEN  EICHERMOT   SHORT    5 @ 8338.00  stop 8425.00  target 8164.00  [learner via orb30_2r, expects +0.05R: short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market]",
-  "10:35  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:35  SKIP  EICHERMOT   orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
-  "10:35  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
-  "10:35  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
   "10:35  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
   "10:35  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day",
   "10:35  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
@@ -337,7 +330,14 @@
   "11:55  SKIP  BAJAJ-AUTO  orb60     ORB60 up: max 3 trades a day",
   "11:55  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
   "11:55  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
-  "11:55  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day"
+  "11:55  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day",
+  "12:20  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day",
+  "12:20  SKIP  JIOFIN      vwap      VWAP loss: max 3 trades a day",
+  "12:20  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day",
+  "12:20  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day",
+  "12:25  SKIP  LT          vwap      VWAP loss: max 3 trades a day",
+  "12:25  SKIP  M&M         vwap      VWAP loss: max 3 trades a day",
+  "12:25  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 680,
  "all_wins": 350,
