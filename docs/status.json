@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 12:56 IST",
- "updated_ts": 1798097171,
+ "updated": "2026-12-24 13:06 IST",
+ "updated_ts": 1798097773,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -65,17 +65,6 @@
    "entry": 2490.4,
    "stop": 2507.1,
    "target": 2473.7,
-   "entry_time": "10:20",
-   "note": "ORB60 down"
-  },
-  "orb60|AXISBANK": {
-   "strategy": "orb60",
-   "symbol": "AXISBANK",
-   "side": -1,
-   "qty": 62,
-   "entry": 1390.7,
-   "stop": 1398.75,
-   "target": 1382.7,
    "entry_time": "10:20",
    "note": "ORB60 down"
   },
@@ -274,12 +263,30 @@
    "net": -425.75,
    "r": -1.4,
    "mode": "live"
+  },
+  {
+   "strategy": "orb60",
+   "symbol": "AXISBANK",
+   "side": -1,
+   "qty": 62,
+   "entry": 1390.7,
+   "stop": 1398.75,
+   "target": 1382.7,
+   "entry_time": "10:20",
+   "note": "ORB60 down",
+   "date": "2026-12-24",
+   "exit": 1398.75,
+   "exit_time": "13:00",
+   "reason": "stop",
+   "gross": -533.69,
+   "charges": 77.62,
+   "net": -611.31,
+   "r": -1.225,
+   "mode": "live"
   }
  ],
- "today_net": -1535.0,
+ "today_net": -2146.0,
  "log": [
-  "10:45  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
-  "10:45  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day",
   "10:45  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
   "10:45  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
   "10:50  CLOSE ADANIENT    stop       @ 2275.30  net Rs -526 [orb15] (charges 27)",
@@ -337,12 +344,35 @@
   "12:40  SKIP  BSE         orb60     ORB60 down: max 3 trades a day",
   "12:40  SKIP  EICHERMOT   vwap      VWAP loss: max 3 trades a day",
   "12:45  SKIP  SHRIRAMFIN  vwap      VWAP reclaim: max 3 trades a day",
-  "12:50  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day"
+  "12:50  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
+  "13:00  CLOSE AXISBANK    stop       @ 1398.75  net Rs -611 [orb60] (charges 78)",
+  "13:00  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day"
  ],
- "all_trades": 680,
+ "all_trades": 681,
  "all_wins": 350,
- "all_net": -41174.0,
+ "all_net": -41786.0,
  "recent": [
+  {
+   "date": "2026-12-24",
+   "symbol": "AXISBANK",
+   "strategy": "orb60",
+   "side": "-1",
+   "qty": "62",
+   "entry_time": "10:20",
+   "entry": "1390.7",
+   "stop": "1398.75",
+   "target": "1382.7",
+   "exit_time": "13:00",
+   "exit": "1398.75",
+   "reason": "stop",
+   "gross": "-533.69",
+   "charges": "77.62",
+   "net": "-611.31",
+   "r": "-1.225",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-24",
    "symbol": "NESTLEIND",
@@ -846,27 +876,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-22",
-   "symbol": "TECHM",
-   "strategy": "learner",
-   "side": "-1",
-   "qty": "27",
-   "entry_time": "09:50",
-   "entry": "945.45",
-   "stop": "963.5",
-   "target": "909.45",
-   "exit_time": "15:15",
-   "exit": "943.7",
-   "reason": "square-off",
-   "gross": "37.05",
-   "charges": "27.05",
-   "net": "10.0",
-   "r": "0.021",
-   "mode": "live",
-   "via": "orb30_2r",
-   "setup": "short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market"
   }
  ],
  "by_day": {
@@ -903,7 +912,7 @@
   "2026-12-21": 754.0,
   "2026-12-22": -1079.0,
   "2026-12-23": -2821.0,
-  "2026-12-24": -1535.0
+  "2026-12-24": -2146.0
  },
  "by_strategy": {
   "orb15": {
@@ -926,12 +935,12 @@
   },
   "orb60": {
    "desc": "first-hour range breakout, stop at mid, 1R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 99,
+   "today_trades": 1,
+   "today_net": -611,
+   "open": 2,
+   "all_trades": 100,
    "all_wins": 48,
-   "all_net": -9799
+   "all_net": -10410
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
@@ -1104,11 +1113,11 @@
     ]
    },
    "orb60": {
-    "days": 33,
-    "trades": 99,
-    "net": -9799,
-    "per_trade": -99,
-    "t": -2.36,
+    "days": 34,
+    "trades": 100,
+    "net": -10410,
+    "per_trade": -104,
+    "t": -2.49,
     "drawdown": -13172,
     "passed": 0,
     "of": 7,
@@ -1118,31 +1127,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "33 of 60 days"
+      "now": "34 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "99 of 150 trades"
+      "now": "100 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -99 a trade"
+      "now": "Rs -104 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -2.36"
+      "now": "t = -2.49"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3986 then Rs -5813"
+      "now": "Rs -3611 then Rs -6799"
      },
      {
       "id": "drawdown",
