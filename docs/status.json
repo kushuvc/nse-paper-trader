@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 13:16 IST",
- "updated_ts": 1798098375,
+ "updated": "2026-12-24 13:26 IST",
+ "updated_ts": 1798098977,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -287,7 +287,6 @@
  ],
  "today_net": -2146.0,
  "log": [
-  "10:45  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
   "10:45  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
   "10:50  CLOSE ADANIENT    stop       @ 2275.30  net Rs -526 [orb15] (charges 27)",
   "10:50  SKIP  APOLLOHOSP  orb60     ORB60 down: max 3 trades a day",
@@ -346,7 +345,8 @@
   "12:45  SKIP  SHRIRAMFIN  vwap      VWAP reclaim: max 3 trades a day",
   "12:50  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
   "13:00  CLOSE AXISBANK    stop       @ 1398.75  net Rs -611 [orb60] (charges 78)",
-  "13:00  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day"
+  "13:00  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day",
+  "13:25  SKIP  SBILIFE     vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 681,
  "all_wins": 350,
