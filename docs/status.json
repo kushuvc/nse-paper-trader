@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 14:16 IST",
- "updated_ts": 1798101985,
+ "updated": "2026-12-24 14:26 IST",
+ "updated_ts": 1798102587,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -305,7 +305,6 @@
  ],
  "today_net": -830.0,
  "log": [
-  "11:00  SKIP  BSE         orb15     ORB15 down: max 3 trades a day",
   "11:00  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day",
   "11:00  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day",
   "11:00  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
@@ -364,7 +363,8 @@
   "13:40  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day",
   "13:50  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day",
   "13:55  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
-  "13:55  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day"
+  "13:55  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day",
+  "14:20  SKIP  COALINDIA   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 683,
  "all_wins": 352,

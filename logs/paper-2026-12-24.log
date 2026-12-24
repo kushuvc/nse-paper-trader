@@ -223,3 +223,4 @@ NSE's own daily file: latest saved is 2026-12-23
 13:50  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day
 13:55  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day
 13:55  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day
+14:20  SKIP  COALINDIA   vwap      VWAP reclaim: max 3 trades a day
