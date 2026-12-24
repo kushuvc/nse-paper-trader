@@ -170,3 +170,6 @@ NSE's own daily file: latest saved is 2026-12-23
 11:10  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day
 11:10  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day
 11:10  SKIP  TMPV        vwap      VWAP reclaim: max 3 trades a day
+11:15  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day
+11:15  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day
+11:20  CLOSE NESTLEIND   stop       @ 1286.85  net Rs -426 [vwap] (charges 82)

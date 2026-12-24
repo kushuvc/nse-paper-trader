@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 11:11 IST",
- "updated_ts": 1798090880,
+ "updated": "2026-12-24 11:21 IST",
+ "updated_ts": 1798091481,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -78,17 +78,6 @@
    "target": 1382.7,
    "entry_time": "10:20",
    "note": "ORB60 down"
-  },
-  "vwap|NESTLEIND": {
-   "strategy": "vwap",
-   "symbol": "NESTLEIND",
-   "side": -1,
-   "qty": 77,
-   "entry": 1282.9,
-   "stop": 1286.85,
-   "target": 1275.1,
-   "entry_time": "10:20",
-   "note": "VWAP loss"
   },
   "learner|EICHERMOT": {
    "strategy": "learner",
@@ -265,13 +254,30 @@
    "net": -603.57,
    "r": -1.212,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "NESTLEIND",
+   "side": -1,
+   "qty": 77,
+   "entry": 1282.9,
+   "stop": 1286.85,
+   "target": 1275.1,
+   "entry_time": "10:20",
+   "note": "VWAP loss",
+   "date": "2026-12-24",
+   "exit": 1286.85,
+   "exit_time": "11:20",
+   "reason": "stop",
+   "gross": -343.72,
+   "charges": 82.03,
+   "net": -425.75,
+   "r": -1.4,
+   "mode": "live"
   }
  ],
- "today_net": -1109.0,
+ "today_net": -1535.0,
  "log": [
-  "10:20  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day",
-  "10:20  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
-  "10:20  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  ITC         orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  MARUTI      orb60     ORB60 down: max 3 trades a day",
@@ -328,12 +334,36 @@
   "11:10  SKIP  HINDALCO    vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day",
-  "11:10  SKIP  TMPV        vwap      VWAP reclaim: max 3 trades a day"
+  "11:10  SKIP  TMPV        vwap      VWAP reclaim: max 3 trades a day",
+  "11:15  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day",
+  "11:15  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
+  "11:20  CLOSE NESTLEIND   stop       @ 1286.85  net Rs -426 [vwap] (charges 82)"
  ],
- "all_trades": 679,
+ "all_trades": 680,
  "all_wins": 350,
- "all_net": -40749.0,
+ "all_net": -41174.0,
  "recent": [
+  {
+   "date": "2026-12-24",
+   "symbol": "NESTLEIND",
+   "strategy": "vwap",
+   "side": "-1",
+   "qty": "77",
+   "entry_time": "10:20",
+   "entry": "1282.9",
+   "stop": "1286.85",
+   "target": "1275.1",
+   "exit_time": "11:20",
+   "exit": "1286.85",
+   "reason": "stop",
+   "gross": "-343.72",
+   "charges": "82.03",
+   "net": "-425.75",
+   "r": "-1.4",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-24",
    "symbol": "NTPC",
@@ -837,27 +867,6 @@
    "mode": "live",
    "via": "orb30_2r",
    "setup": "short, before 10:30, with market, against gap, wide stop, after usual delivery, with yesterday's market"
-  },
-  {
-   "date": "2026-12-22",
-   "symbol": "JIOFIN",
-   "strategy": "orb30_2r",
-   "side": "-1",
-   "qty": "184",
-   "entry_time": "09:50",
-   "entry": "202.59",
-   "stop": "205.3",
-   "target": "197.25",
-   "exit_time": "15:15",
-   "exit": "201.48",
-   "reason": "square-off",
-   "gross": "189.37",
-   "charges": "39.44",
-   "net": "149.93",
-   "r": "0.301",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -894,7 +903,7 @@
   "2026-12-21": 754.0,
   "2026-12-22": -1079.0,
   "2026-12-23": -2821.0,
-  "2026-12-24": -1109.0
+  "2026-12-24": -1535.0
  },
  "by_strategy": {
   "orb15": {
@@ -944,12 +953,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 2,
-   "today_net": -348,
-   "open": 1,
-   "all_trades": 101,
+   "today_trades": 3,
+   "today_net": -774,
+   "open": 0,
+   "all_trades": 102,
    "all_wins": 38,
-   "all_net": -10407
+   "all_net": -10832
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1261,11 +1270,11 @@
    },
    "vwap": {
     "days": 34,
-    "trades": 101,
-    "net": -10407,
-    "per_trade": -103,
-    "t": -1.96,
-    "drawdown": -10467,
+    "trades": 102,
+    "net": -10832,
+    "per_trade": -106,
+    "t": -2.06,
+    "drawdown": -10893,
     "passed": 0,
     "of": 7,
     "ready": false,
@@ -1280,31 +1289,31 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "101 of 150 trades"
+      "now": "102 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -103 a trade"
+      "now": "Rs -106 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.96"
+      "now": "t = -2.06"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1979 then Rs -8428"
+      "now": "Rs -2539 then Rs -8294"
      },
      {
       "id": "drawdown",
       "need": "Worst losing run under Rs 10,000",
       "ok": false,
-      "now": "Rs -10467"
+      "now": "Rs -10893"
      },
      {
       "id": "history",
