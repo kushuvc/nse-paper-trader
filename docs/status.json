@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 13:46 IST",
- "updated_ts": 1798100180,
+ "updated": "2026-12-24 13:56 IST",
+ "updated_ts": 1798100782,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -305,9 +305,6 @@
  ],
  "today_net": -830.0,
  "log": [
-  "10:50  CLOSE ONGC        target     @ 215.95  net Rs +256 [vwap] (charges 82)",
-  "10:50  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
-  "10:55  CLOSE NTPC        stop       @ 317.75  net Rs -604 [vwap] (charges 74)",
   "11:00  SKIP  BSE         orb15     ORB15 down: max 3 trades a day",
   "11:00  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day",
   "11:00  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day",
@@ -364,7 +361,10 @@
   "13:35  CLOSE ASIANPAINT  target     @ 2473.70  net Rs +383 [orb60] (charges 73)",
   "13:35  SKIP  LT          vwap      VWAP loss: max 3 trades a day",
   "13:40  CLOSE BEL         target     @ 412.25  net Rs +933 [orb30_2r] (charges 47)",
-  "13:40  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day"
+  "13:40  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day",
+  "13:50  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day",
+  "13:55  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
+  "13:55  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 683,
  "all_wins": 352,
