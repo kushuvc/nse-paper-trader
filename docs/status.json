@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 09:51 IST",
- "updated_ts": 1798086068,
+ "updated": "2026-12-24 10:01 IST",
+ "updated_ts": 1798086669,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -162,14 +162,6 @@
  ],
  "today_net": -235.0,
  "log": [
-  "09:30  SKIP  JIOFIN      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  KOTAKBANK   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  MAXHEALTH   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  NTPC        trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  POWERGRID   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  RELIANCE    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  SBILIFE     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  SHRIRAMFIN  trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  SBIN        trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  SUNPHARMA   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day",
@@ -221,7 +213,15 @@
   "09:50  SKIP  TCS         orb15     ORB15 down: max 3 trades a day",
   "09:50  SKIP  TCS         orb30_2r  ORB30 down: max 3 trades a day",
   "09:50  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day"
+  "09:50  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day",
+  "09:55  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 676,
  "all_wins": 349,
