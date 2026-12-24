@@ -155,3 +155,10 @@ NSE's own daily file: latest saved is 2026-12-23
 10:50  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day
 10:50  CLOSE ONGC        target     @ 215.95  net Rs +256 [vwap] (charges 82)
 10:50  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day
+10:55  CLOSE NTPC        stop       @ 317.75  net Rs -604 [vwap] (charges 74)
+11:00  SKIP  BSE         orb15     ORB15 down: max 3 trades a day
+11:00  SKIP  ETERNAL     orb60     ORB60 down: max 3 trades a day
+11:00  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day
+11:00  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day
+11:00  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day
+11:00  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day
