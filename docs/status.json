@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 11:21 IST",
- "updated_ts": 1798091481,
+ "updated": "2026-12-24 11:31 IST",
+ "updated_ts": 1798092082,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -278,13 +278,6 @@
  ],
  "today_net": -1535.0,
  "log": [
-  "10:20  SKIP  ITC         orb60     ORB60 down: max 3 trades a day",
-  "10:20  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
-  "10:20  SKIP  MARUTI      orb60     ORB60 down: max 3 trades a day",
-  "10:20  OPEN  NTPC        BUY    243 @ 319.80  stop 317.75  target 323.80  [vwap: VWAP reclaim]",
-  "10:20  OPEN  NESTLEIND   SHORT   77 @ 1282.90  stop 1286.85  target 1275.10  [vwap: VWAP loss]",
-  "10:20  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day",
-  "10:20  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day",
   "10:20  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day",
   "10:20  SKIP  TCS         orb60     ORB60 down: max 3 trades a day",
@@ -337,7 +330,14 @@
   "11:10  SKIP  TMPV        vwap      VWAP reclaim: max 3 trades a day",
   "11:15  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day",
   "11:15  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
-  "11:20  CLOSE NESTLEIND   stop       @ 1286.85  net Rs -426 [vwap] (charges 82)"
+  "11:20  CLOSE NESTLEIND   stop       @ 1286.85  net Rs -426 [vwap] (charges 82)",
+  "11:25  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day",
+  "11:25  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day",
+  "11:25  SKIP  GRASIM      orb60     ORB60 up: max 3 trades a day",
+  "11:30  SKIP  HINDALCO    orb30_2r  ORB30 up: max 3 trades a day",
+  "11:30  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day",
+  "11:30  SKIP  SHRIRAMFIN  vwap      VWAP reclaim: max 3 trades a day",
+  "11:30  SKIP  TCS         vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 680,
  "all_wins": 350,
