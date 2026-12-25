@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-24",
- "built": "2026-12-25 02:00",
+ "built": "2026-12-26 01:57",
  "history_days": 94,
  "first_day": "2026-08-10",
  "strategies": {
@@ -10,7 +10,7 @@
    "shrunk_r": -0.239,
    "setups_allowed": 17,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 20
+   "setups_allowed_yesterday": 17
   },
   "orb30_2r": {
    "trades": 4188,
@@ -18,7 +18,7 @@
    "shrunk_r": -0.095,
    "setups_allowed": 38,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 42
+   "setups_allowed_yesterday": 38
   },
   "orb60": {
    "trades": 3822,
@@ -26,7 +26,7 @@
    "shrunk_r": -0.175,
    "setups_allowed": 21,
    "setups_total": 1458,
-   "setups_allowed_yesterday": 17
+   "setups_allowed_yesterday": 21
   },
   "gap_go": {
    "trades": 296,
@@ -76,9 +76,7 @@
   "orb30_2r against market: -0.24 R a trade over 449 trades (strategy average -0.10 R) -> avoid"
  ],
  "changes": [
-  "orb15: now takes 17 of 1458 setups (was 20)",
-  "orb30_2r: now takes 38 of 1458 setups (was 42)",
-  "orb60: now takes 21 of 1458 setups (was 17)"
+  "No change in what it would take tomorrow."
  ],
  "last_day": {
   "date": "2026-12-24",
