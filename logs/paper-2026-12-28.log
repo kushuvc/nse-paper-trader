@@ -35,3 +35,10 @@ NSE's own daily file: latest saved is 2026-12-24
 09:40  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  ITC         orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  BAJAJFINSV  orb15     ORB15 up: max 3 trades a day
+09:50  CLOSE APOLLOHOSP  stop       @ 9477.00  net Rs -498 [orb15] (charges 80)
+09:50  SKIP  BSE         orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  BSE         SHORT    6 @ 4176.00  stop 4256.15  target 4015.80  [orb30_2r: ORB30 down]
+09:50  OPEN  ITC         BUY    227 @ 296.70  stop 294.50  target 301.00  [orb30_2r: ORB30 up]
+09:50  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  SHRIRAMFIN  SHORT   41 @ 860.90  stop 873.00  target 836.70  [orb30_2r: ORB30 down]
