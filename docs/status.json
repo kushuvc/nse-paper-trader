@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 11:51 IST",
- "updated_ts": 1798438887,
+ "updated": "2026-12-28 12:01 IST",
+ "updated_ts": 1798439488,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -295,8 +295,6 @@
  ],
  "today_net": -920.0,
  "log": [
-  "10:30  SKIP  APOLLOHOSP  orb60     ORB60 up: max 3 trades a day",
-  "10:30  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
   "10:30  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day",
   "10:35  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day",
   "10:35  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day",
@@ -354,7 +352,9 @@
   "11:45  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day",
   "11:45  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
   "11:50  CLOSE ITC         stop       @ 294.50  net Rs -597 [orb30_2r] (charges 71)",
-  "11:50  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day"
+  "11:50  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day",
+  "11:55  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
+  "12:00  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 697,
  "all_wins": 360,
