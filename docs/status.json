@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 14:26 IST",
- "updated_ts": 1798448193,
+ "updated": "2026-12-28 14:36 IST",
+ "updated_ts": 1798448794,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -304,9 +304,6 @@
  ],
  "today_net": -1523.0,
  "log": [
-  "11:20  CLOSE BAJFINANCE  target     @ 1088.35  net Rs +407 [orb60] (charges 64)",
-  "11:20  SKIP  DRREDDY     orb30_2r  ORB30 up: max 3 trades a day",
-  "11:20  SKIP  DRREDDY     orb60     ORB60 up: max 3 trades a day",
   "11:20  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
   "11:20  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
   "11:20  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day",
@@ -363,7 +360,10 @@
   "13:40  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day",
   "14:05  CLOSE ASIANPAINT  stop       @ 2463.40  net Rs -604 [orb60] (charges 76)",
   "14:20  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day",
-  "14:20  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day"
+  "14:20  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day",
+  "14:30  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day",
+  "14:30  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
+  "14:30  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 698,
  "all_wins": 360,
