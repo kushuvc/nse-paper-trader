@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 14:56 IST",
- "updated_ts": 1798449998,
+ "updated": "2026-12-28 15:06 IST",
+ "updated_ts": 1798450599,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -304,7 +304,6 @@
  ],
  "today_net": -1523.0,
  "log": [
-  "11:20  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day",
   "11:20  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
@@ -363,7 +362,8 @@
   "14:30  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
   "14:30  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
   "14:50  SKIP  TMPV        vwap      VWAP loss: after 14:30",
-  "14:55  SKIP  CIPLA       vwap      VWAP reclaim: after 14:30"
+  "14:55  SKIP  CIPLA       vwap      VWAP reclaim: after 14:30",
+  "15:00  SKIP  LT          vwap      VWAP loss: after 14:30"
  ],
  "all_trades": 698,
  "all_wins": 360,
