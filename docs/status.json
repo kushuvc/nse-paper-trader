@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 11:01 IST",
- "updated_ts": 1798435879,
+ "updated": "2026-12-28 11:11 IST",
+ "updated_ts": 1798436480,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -277,11 +277,6 @@
  ],
  "today_net": -730.0,
  "log": [
-  "10:20  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day",
-  "10:20  SKIP  ITC         orb60     ORB60 up: max 3 trades a day",
-  "10:20  SKIP  INDIGO      orb15     ORB15 up: max 3 trades a day",
-  "10:20  SKIP  INDIGO      orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day",
   "10:20  SKIP  MAXHEALTH   orb60     ORB60 up: max 3 trades a day",
   "10:20  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day",
   "10:20  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day",
@@ -336,7 +331,12 @@
   "10:55  SKIP  MARUTI      orb60     ORB60 up: max 3 trades a day",
   "11:00  SKIP  ADANIPORTS  orb15     ORB15 up: max 3 trades a day",
   "11:00  SKIP  ADANIPORTS  orb30_2r  ORB30 up: max 3 trades a day",
-  "11:00  SKIP  ADANIPORTS  orb60     ORB60 up: max 3 trades a day"
+  "11:00  SKIP  ADANIPORTS  orb60     ORB60 up: max 3 trades a day",
+  "11:05  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day",
+  "11:05  SKIP  HDFCBANK    orb15     ORB15 up: max 3 trades a day",
+  "11:05  SKIP  HDFCBANK    orb30_2r  ORB30 up: max 3 trades a day",
+  "11:05  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day",
+  "11:10  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 695,
  "all_wins": 359,
