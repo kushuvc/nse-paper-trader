@@ -212,3 +212,10 @@ NSE's own daily file: latest saved is 2026-12-24
 14:50  SKIP  TMPV        vwap      VWAP loss: after 14:30
 14:55  SKIP  CIPLA       vwap      VWAP reclaim: after 14:30
 15:00  SKIP  LT          vwap      VWAP loss: after 14:30
+15:10  SKIP  ADANIENT    vwap      VWAP loss: after 14:30
+15:15  CLOSE BSE         square-off @ 4222.00  net Rs -313 [orb30_2r] (charges 27)
+15:15  CLOSE BAJAJFINSV  square-off @ 1818.60  net Rs -233 [orb60] (charges 68)
+15:15  CLOSE DRREDDY     square-off @ 1352.80  net Rs -117 [orb15] (charges 27)
+15:15  CLOSE HDFCLIFE    square-off @ 588.00  net Rs +466 [vwap] (charges 72)
+15:15  CLOSE SHRIRAMFIN  square-off @ 859.10  net Rs +22 [orb30_2r] (charges 37)
+15:15  CLOSE TATACONSUM  square-off @ 1118.60  net Rs +612 [gap_go] (charges 69)

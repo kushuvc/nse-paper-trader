@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 15:06 IST",
- "updated_ts": 1798450599,
+ "updated": "2026-12-28 15:16 IST",
+ "updated_ts": 1798451201,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -12,74 +12,7 @@
   "trap90"
  ],
  "date": "2026-12-28",
- "open": {
-  "gap_go|TATACONSUM": {
-   "strategy": "gap_go",
-   "symbol": "TATACONSUM",
-   "side": -1,
-   "qty": 58,
-   "entry": 1130.8,
-   "stop": 1139.35,
-   "target": 1113.8,
-   "entry_time": "09:30",
-   "note": "gap -1.0% and go"
-  },
-  "orb15|DRREDDY": {
-   "strategy": "orb15",
-   "symbol": "DRREDDY",
-   "side": 1,
-   "qty": 19,
-   "entry": 1357.0,
-   "stop": 1331.8,
-   "target": 1382.15,
-   "entry_time": "09:35",
-   "note": "ORB15 up"
-  },
-  "orb30_2r|BSE": {
-   "strategy": "orb30_2r",
-   "symbol": "BSE",
-   "side": -1,
-   "qty": 6,
-   "entry": 4176.0,
-   "stop": 4256.15,
-   "target": 4015.8,
-   "entry_time": "09:50",
-   "note": "ORB30 down"
-  },
-  "orb30_2r|SHRIRAMFIN": {
-   "strategy": "orb30_2r",
-   "symbol": "SHRIRAMFIN",
-   "side": -1,
-   "qty": 41,
-   "entry": 860.9,
-   "stop": 873.0,
-   "target": 836.7,
-   "entry_time": "09:50",
-   "note": "ORB30 down"
-  },
-  "orb60|BAJAJFINSV": {
-   "strategy": "orb60",
-   "symbol": "BAJAJFINSV",
-   "side": 1,
-   "qty": 35,
-   "entry": 1822.6,
-   "stop": 1808.35,
-   "target": 1836.8,
-   "entry_time": "10:20",
-   "note": "ORB60 up"
-  },
-  "vwap|HDFCLIFE": {
-   "strategy": "vwap",
-   "symbol": "HDFCLIFE",
-   "side": 1,
-   "qty": 119,
-   "entry": 583.25,
-   "stop": 579.05,
-   "target": 591.55,
-   "entry_time": "10:20",
-   "note": "VWAP reclaim"
-  }
- },
+ "open": {},
  "closed": [
   {
    "strategy": "trap90",
@@ -300,17 +233,130 @@
    "net": -603.5,
    "r": -1.219,
    "mode": "live"
+  },
+  {
+   "strategy": "orb30_2r",
+   "symbol": "BSE",
+   "side": -1,
+   "qty": 6,
+   "entry": 4176.0,
+   "stop": 4256.15,
+   "target": 4015.8,
+   "entry_time": "09:50",
+   "note": "ORB30 down",
+   "date": "2026-12-28",
+   "exit": 4222.0,
+   "exit_time": "15:15",
+   "reason": "square-off",
+   "gross": -286.08,
+   "charges": 26.69,
+   "net": -312.77,
+   "r": -0.65,
+   "mode": "live"
+  },
+  {
+   "strategy": "orb60",
+   "symbol": "BAJAJFINSV",
+   "side": 1,
+   "qty": 35,
+   "entry": 1822.6,
+   "stop": 1808.35,
+   "target": 1836.8,
+   "entry_time": "10:20",
+   "note": "ORB60 up",
+   "date": "2026-12-28",
+   "exit": 1818.6,
+   "exit_time": "15:15",
+   "reason": "square-off",
+   "gross": -165.49,
+   "charges": 67.55,
+   "net": -233.04,
+   "r": -0.467,
+   "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "DRREDDY",
+   "side": 1,
+   "qty": 19,
+   "entry": 1357.0,
+   "stop": 1331.8,
+   "target": 1382.15,
+   "entry_time": "09:35",
+   "note": "ORB15 up",
+   "date": "2026-12-28",
+   "exit": 1352.8,
+   "exit_time": "15:15",
+   "reason": "square-off",
+   "gross": -90.1,
+   "charges": 27.29,
+   "net": -117.39,
+   "r": -0.245,
+   "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "HDFCLIFE",
+   "side": 1,
+   "qty": 119,
+   "entry": 583.25,
+   "stop": 579.05,
+   "target": 591.55,
+   "entry_time": "10:20",
+   "note": "VWAP reclaim",
+   "date": "2026-12-28",
+   "exit": 588.0,
+   "exit_time": "15:15",
+   "reason": "square-off",
+   "gross": 537.37,
+   "charges": 71.82,
+   "net": 465.55,
+   "r": 0.931,
+   "mode": "live"
+  },
+  {
+   "strategy": "orb30_2r",
+   "symbol": "SHRIRAMFIN",
+   "side": -1,
+   "qty": 41,
+   "entry": 860.9,
+   "stop": 873.0,
+   "target": 836.7,
+   "entry_time": "09:50",
+   "note": "ORB30 down",
+   "date": "2026-12-28",
+   "exit": 859.1,
+   "exit_time": "15:15",
+   "reason": "square-off",
+   "gross": 59.7,
+   "charges": 37.4,
+   "net": 22.3,
+   "r": 0.045,
+   "mode": "live"
+  },
+  {
+   "strategy": "gap_go",
+   "symbol": "TATACONSUM",
+   "side": -1,
+   "qty": 58,
+   "entry": 1130.8,
+   "stop": 1139.35,
+   "target": 1113.8,
+   "entry_time": "09:30",
+   "note": "gap -1.0% and go",
+   "date": "2026-12-28",
+   "exit": 1118.6,
+   "exit_time": "15:15",
+   "reason": "square-off",
+   "gross": 681.51,
+   "charges": 69.25,
+   "net": 612.26,
+   "r": 1.235,
+   "mode": "live"
   }
  ],
- "today_net": -1523.0,
+ "today_net": -1086.0,
  "log": [
-  "11:20  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
-  "11:30  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
-  "11:30  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
-  "11:40  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day",
-  "11:40  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
-  "11:40  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day",
-  "11:40  SKIP  LT          orb60     ORB60 up: max 3 trades a day",
   "11:40  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
   "11:40  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
   "11:45  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
@@ -363,12 +409,145 @@
   "14:30  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
   "14:50  SKIP  TMPV        vwap      VWAP loss: after 14:30",
   "14:55  SKIP  CIPLA       vwap      VWAP reclaim: after 14:30",
-  "15:00  SKIP  LT          vwap      VWAP loss: after 14:30"
+  "15:00  SKIP  LT          vwap      VWAP loss: after 14:30",
+  "15:10  SKIP  ADANIENT    vwap      VWAP loss: after 14:30",
+  "15:15  CLOSE BSE         square-off @ 4222.00  net Rs -313 [orb30_2r] (charges 27)",
+  "15:15  CLOSE BAJAJFINSV  square-off @ 1818.60  net Rs -233 [orb60] (charges 68)",
+  "15:15  CLOSE DRREDDY     square-off @ 1352.80  net Rs -117 [orb15] (charges 27)",
+  "15:15  CLOSE HDFCLIFE    square-off @ 588.00  net Rs +466 [vwap] (charges 72)",
+  "15:15  CLOSE SHRIRAMFIN  square-off @ 859.10  net Rs +22 [orb30_2r] (charges 37)",
+  "15:15  CLOSE TATACONSUM  square-off @ 1118.60  net Rs +612 [gap_go] (charges 69)"
  ],
- "all_trades": 698,
- "all_wins": 360,
- "all_net": -41899.0,
+ "all_trades": 704,
+ "all_wins": 363,
+ "all_net": -41462.0,
  "recent": [
+  {
+   "date": "2026-12-28",
+   "symbol": "TATACONSUM",
+   "strategy": "gap_go",
+   "side": "-1",
+   "qty": "58",
+   "entry_time": "09:30",
+   "entry": "1130.8",
+   "stop": "1139.35",
+   "target": "1113.8",
+   "exit_time": "15:15",
+   "exit": "1118.6",
+   "reason": "square-off",
+   "gross": "681.51",
+   "charges": "69.25",
+   "net": "612.26",
+   "r": "1.235",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "SHRIRAMFIN",
+   "strategy": "orb30_2r",
+   "side": "-1",
+   "qty": "41",
+   "entry_time": "09:50",
+   "entry": "860.9",
+   "stop": "873.0",
+   "target": "836.7",
+   "exit_time": "15:15",
+   "exit": "859.1",
+   "reason": "square-off",
+   "gross": "59.7",
+   "charges": "37.4",
+   "net": "22.3",
+   "r": "0.045",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "HDFCLIFE",
+   "strategy": "vwap",
+   "side": "1",
+   "qty": "119",
+   "entry_time": "10:20",
+   "entry": "583.25",
+   "stop": "579.05",
+   "target": "591.55",
+   "exit_time": "15:15",
+   "exit": "588.0",
+   "reason": "square-off",
+   "gross": "537.37",
+   "charges": "71.82",
+   "net": "465.55",
+   "r": "0.931",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "DRREDDY",
+   "strategy": "orb15",
+   "side": "1",
+   "qty": "19",
+   "entry_time": "09:35",
+   "entry": "1357.0",
+   "stop": "1331.8",
+   "target": "1382.15",
+   "exit_time": "15:15",
+   "exit": "1352.8",
+   "reason": "square-off",
+   "gross": "-90.1",
+   "charges": "27.29",
+   "net": "-117.39",
+   "r": "-0.245",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "BAJAJFINSV",
+   "strategy": "orb60",
+   "side": "1",
+   "qty": "35",
+   "entry_time": "10:20",
+   "entry": "1822.6",
+   "stop": "1808.35",
+   "target": "1836.8",
+   "exit_time": "15:15",
+   "exit": "1818.6",
+   "reason": "square-off",
+   "gross": "-165.49",
+   "charges": "67.55",
+   "net": "-233.04",
+   "r": "-0.467",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "BSE",
+   "strategy": "orb30_2r",
+   "side": "-1",
+   "qty": "6",
+   "entry_time": "09:50",
+   "entry": "4176.0",
+   "stop": "4256.15",
+   "target": "4015.8",
+   "exit_time": "15:15",
+   "exit": "4222.0",
+   "reason": "square-off",
+   "gross": "-286.08",
+   "charges": "26.69",
+   "net": "-312.77",
+   "r": "-0.65",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-28",
    "symbol": "ASIANPAINT",
@@ -767,132 +946,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-24",
-   "symbol": "NTPC",
-   "strategy": "vwap",
-   "side": "1",
-   "qty": "243",
-   "entry_time": "10:20",
-   "entry": "319.8",
-   "stop": "317.75",
-   "target": "323.8",
-   "exit_time": "10:55",
-   "exit": "317.75",
-   "reason": "stop",
-   "gross": "-529.13",
-   "charges": "74.44",
-   "net": "-603.57",
-   "r": "-1.212",
-   "mode": "live",
-   "via": "",
-   "setup": ""
-  },
-  {
-   "date": "2026-12-24",
-   "symbol": "ONGC",
-   "strategy": "vwap",
-   "side": "-1",
-   "qty": "461",
-   "entry_time": "10:25",
-   "entry": "216.77",
-   "stop": "217.2",
-   "target": "215.95",
-   "exit_time": "10:50",
-   "exit": "215.95",
-   "reason": "target",
-   "gross": "338.12",
-   "charges": "82.39",
-   "net": "255.73",
-   "r": "1.29",
-   "mode": "live",
-   "via": "",
-   "setup": ""
-  },
-  {
-   "date": "2026-12-24",
-   "symbol": "ADANIENT",
-   "strategy": "orb15",
-   "side": "1",
-   "qty": "11",
-   "entry_time": "09:35",
-   "entry": "2319.8",
-   "stop": "2275.3",
-   "target": "2364.25",
-   "exit_time": "10:50",
-   "exit": "2275.3",
-   "reason": "stop",
-   "gross": "-499.61",
-   "charges": "26.75",
-   "net": "-526.36",
-   "r": "-1.075",
-   "mode": "live",
-   "via": "",
-   "setup": ""
-  },
-  {
-   "date": "2026-12-24",
-   "symbol": "ASIANPAINT",
-   "strategy": "orb15",
-   "side": "-1",
-   "qty": "39",
-   "entry_time": "09:35",
-   "entry": "2503.0",
-   "stop": "2514.85",
-   "target": "2491.2",
-   "exit_time": "09:50",
-   "exit": "2491.2",
-   "reason": "target",
-   "gross": "421.25",
-   "charges": "81.57",
-   "net": "339.68",
-   "r": "0.735",
-   "mode": "live",
-   "via": "",
-   "setup": ""
-  },
-  {
-   "date": "2026-12-24",
-   "symbol": "APOLLOHOSP",
-   "strategy": "trap90",
-   "side": "1",
-   "qty": "3",
-   "entry_time": "09:30",
-   "entry": "9570.0",
-   "stop": "9426.45",
-   "target": "9584.35",
-   "exit_time": "09:40",
-   "exit": "9584.35",
-   "reason": "target",
-   "gross": "31.56",
-   "charges": "30.47",
-   "net": "1.09",
-   "r": "0.003",
-   "mode": "live",
-   "via": "",
-   "setup": ""
-  },
-  {
-   "date": "2026-12-24",
-   "symbol": "ADANIPORTS",
-   "strategy": "orb15",
-   "side": "1",
-   "qty": "34",
-   "entry_time": "09:35",
-   "entry": "1832.5",
-   "stop": "1818.15",
-   "target": "1846.85",
-   "exit_time": "09:40",
-   "exit": "1818.15",
-   "reason": "stop",
-   "gross": "-512.72",
-   "charges": "65.76",
-   "net": "-578.48",
-   "r": "-1.186",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -930,44 +983,44 @@
   "2026-12-22": -1079.0,
   "2026-12-23": -2821.0,
   "2026-12-24": -737.0,
-  "2026-12-28": -1522.0
+  "2026-12-28": -1085.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 2,
-   "today_net": -1090,
-   "open": 1,
-   "all_trades": 104,
+   "today_trades": 3,
+   "today_net": -1207,
+   "open": 0,
+   "all_trades": 105,
    "all_wins": 55,
-   "all_net": -5795
+   "all_net": -5912
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
-   "today_trades": 1,
-   "today_net": -597,
-   "open": 2,
-   "all_trades": 103,
-   "all_wins": 48,
-   "all_net": -5599
+   "today_trades": 3,
+   "today_net": -888,
+   "open": 0,
+   "all_trades": 105,
+   "all_wins": 49,
+   "all_net": -5889
   },
   "orb60": {
    "desc": "first-hour range breakout, stop at mid, 1R",
-   "today_trades": 2,
-   "today_net": -197,
-   "open": 1,
-   "all_trades": 104,
+   "today_trades": 3,
+   "today_net": -430,
+   "open": 0,
+   "all_trades": 105,
    "all_wins": 50,
-   "all_net": -10441
+   "all_net": -10674
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 1,
-   "all_trades": 74,
-   "all_wins": 33,
-   "all_net": -782
+   "today_trades": 1,
+   "today_net": 612,
+   "open": 0,
+   "all_trades": 75,
+   "all_wins": 34,
+   "all_net": -170
   },
   "gap_fade": {
    "desc": "gap >=1% that reverses: target yesterday's close",
@@ -980,12 +1033,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 2,
-   "today_net": -65,
-   "open": 1,
-   "all_trades": 104,
-   "all_wins": 39,
-   "all_net": -10897
+   "today_trades": 3,
+   "today_net": 400,
+   "open": 0,
+   "all_trades": 105,
+   "all_wins": 40,
+   "all_net": -10432
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1022,11 +1075,11 @@
   "accounts": {
    "orb15": {
     "days": 35,
-    "trades": 104,
-    "net": -5795,
+    "trades": 105,
+    "net": -5912,
     "per_trade": -56,
-    "t": -1.54,
-    "drawdown": -6909,
+    "t": -1.57,
+    "drawdown": -7026,
     "passed": 1,
     "of": 7,
     "ready": false,
@@ -1041,7 +1094,7 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "104 of 150 trades"
+      "now": "105 of 150 trades"
      },
      {
       "id": "profit",
@@ -1053,19 +1106,19 @@
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.54"
+      "now": "t = -1.57"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -1235 then Rs -4560"
+      "now": "Rs -1235 then Rs -4678"
      },
      {
       "id": "drawdown",
       "need": "Worst losing run under Rs 10,000",
       "ok": true,
-      "now": "Rs -6909"
+      "now": "Rs -7026"
      },
      {
       "id": "history",
@@ -1077,10 +1130,10 @@
    },
    "orb30_2r": {
     "days": 35,
-    "trades": 103,
-    "net": -5599,
-    "per_trade": -54,
-    "t": -1.45,
+    "trades": 105,
+    "net": -5889,
+    "per_trade": -56,
+    "t": -1.52,
     "drawdown": -8427,
     "passed": 1,
     "of": 7,
@@ -1096,25 +1149,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "103 of 150 trades"
+      "now": "105 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -54 a trade"
+      "now": "Rs -56 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.45"
+      "now": "t = -1.52"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -4725 then Rs -874"
+      "now": "Rs -4566 then Rs -1324"
      },
      {
       "id": "drawdown",
@@ -1132,10 +1185,10 @@
    },
    "orb60": {
     "days": 35,
-    "trades": 104,
-    "net": -10441,
-    "per_trade": -100,
-    "t": -2.44,
+    "trades": 105,
+    "net": -10674,
+    "per_trade": -102,
+    "t": -2.5,
     "drawdown": -13172,
     "passed": 0,
     "of": 7,
@@ -1151,25 +1204,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "104 of 150 trades"
+      "now": "105 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -100 a trade"
+      "now": "Rs -102 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -2.44"
+      "now": "t = -2.50"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3798 then Rs -6643"
+      "now": "Rs -3798 then Rs -6876"
      },
      {
       "id": "drawdown",
@@ -1186,11 +1239,11 @@
     ]
    },
    "gap_go": {
-    "days": 30,
-    "trades": 74,
-    "net": -782,
-    "per_trade": -11,
-    "t": -0.27,
+    "days": 31,
+    "trades": 75,
+    "net": -170,
+    "per_trade": -2,
+    "t": -0.16,
     "drawdown": -3759,
     "passed": 1,
     "of": 7,
@@ -1200,31 +1253,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "30 of 60 days"
+      "now": "31 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "74 of 150 trades"
+      "now": "75 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -11 a trade"
+      "now": "Rs -2 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.27"
+      "now": "t = -0.16"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs +871 then Rs -1653"
+      "now": "Rs +871 then Rs -1040"
      },
      {
       "id": "drawdown",
@@ -1297,10 +1350,10 @@
    },
    "vwap": {
     "days": 35,
-    "trades": 104,
-    "net": -10897,
-    "per_trade": -105,
-    "t": -2.01,
+    "trades": 105,
+    "net": -10432,
+    "per_trade": -99,
+    "t": -1.93,
     "drawdown": -11448,
     "passed": 0,
     "of": 7,
@@ -1316,25 +1369,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "104 of 150 trades"
+      "now": "105 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -105 a trade"
+      "now": "Rs -99 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -2.01"
+      "now": "t = -1.93"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -2784 then Rs -8113"
+      "now": "Rs -2784 then Rs -7648"
      },
      {
       "id": "drawdown",
