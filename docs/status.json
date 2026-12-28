@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 13:06 IST",
- "updated_ts": 1798443380,
+ "updated": "2026-12-28 13:16 IST",
+ "updated_ts": 1798443981,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -295,10 +295,6 @@
  ],
  "today_net": -920.0,
  "log": [
-  "10:45  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
-  "10:50  SKIP  SHRIRAMFIN  vwap      VWAP loss: max 3 trades a day",
-  "10:55  SKIP  BAJAJ-AUTO  vwap      VWAP loss: max 3 trades a day",
-  "10:55  SKIP  MARUTI      orb60     ORB60 up: max 3 trades a day",
   "11:00  SKIP  ADANIPORTS  orb15     ORB15 up: max 3 trades a day",
   "11:00  SKIP  ADANIPORTS  orb30_2r  ORB30 up: max 3 trades a day",
   "11:00  SKIP  ADANIPORTS  orb60     ORB60 up: max 3 trades a day",
@@ -354,7 +350,11 @@
   "12:45  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day",
   "12:50  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
   "12:50  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
-  "12:50  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day"
+  "12:50  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
+  "13:10  SKIP  ASIANPAINT  vwap      VWAP reclaim: max 3 trades a day",
+  "13:10  SKIP  MAXHEALTH   vwap      VWAP reclaim: max 3 trades a day",
+  "13:15  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day",
+  "13:15  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 697,
  "all_wins": 360,
