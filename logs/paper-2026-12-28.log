@@ -172,24 +172,8 @@ NSE's own daily file: latest saved is 2026-12-24
 11:50  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day
 11:55  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day
 12:00  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day
-12:10  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day
-12:10  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day
-12:10  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day
-12:15  SKIP  BAJAJ-AUTO  vwap      VWAP loss: max 3 trades a day
-12:15  SKIP  INFY        orb15     ORB15 down: max 3 trades a day
-12:15  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day
-12:15  SKIP  INFY        orb60     ORB60 down: max 3 trades a day
-12:15  SKIP  LT          vwap      VWAP loss: max 3 trades a day
-12:15  SKIP  MARUTI      vwap      VWAP loss: max 3 trades a day
-12:15  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day
-12:15  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day
-12:15  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day
-2026-12-28: 10 closed (6 won), 7 still open, net Rs -920 after charges
-  orb15     2 trades, net Rs -1090
-  orb30_2r  1 trades, net Rs -597
-  orb60     1 trades, net Rs +407
-  gap_go    0 trades, net Rs +0
-  gap_fade  1 trades, net Rs +423
-  vwap      2 trades, net Rs -65
-  trap90    3 trades, net Rs +3
-  learner   0 trades, net Rs +0
+Shift until 15:20 IST (started 12:16)
+NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
+  2026-12-25: no file from NSE (a holiday, or not published yet)
+0 new. 118 days saved, 2026-07-08 to 2026-12-24.
+Latest day, 2026-12-24: 1025 of 2814 shares rose (36.9%), Nifty 50 25,280 (-0.96%), 38% of the money traded was taken for delivery, India VIX 12.66.
