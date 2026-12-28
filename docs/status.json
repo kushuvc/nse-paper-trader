@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 12:36 IST",
- "updated_ts": 1798441575,
+ "updated": "2026-12-28 12:46 IST",
+ "updated_ts": 1798442176,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -295,13 +295,6 @@
  ],
  "today_net": -920.0,
  "log": [
-  "10:40  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:40  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day",
-  "10:40  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:40  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
-  "10:40  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day",
-  "10:40  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day",
-  "10:45  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day",
   "10:45  SKIP  CIPLA       orb30_2r  ORB30 up: max 3 trades a day",
   "10:45  SKIP  CIPLA       orb60     ORB60 up: max 3 trades a day",
   "10:45  SKIP  JSWSTEEL    orb60     ORB60 up: max 3 trades a day",
@@ -354,7 +347,14 @@
   "12:25  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day",
   "12:30  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day",
   "12:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
-  "12:35  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day"
+  "12:35  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day",
+  "12:45  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day",
+  "12:45  SKIP  BAJAJ-AUTO  vwap      VWAP loss: max 3 trades a day",
+  "12:45  SKIP  CIPLA       vwap      VWAP reclaim: max 3 trades a day",
+  "12:45  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
+  "12:45  SKIP  POWERGRID   orb15     ORB15 up: max 3 trades a day",
+  "12:45  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
+  "12:45  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 697,
  "all_wins": 360,
