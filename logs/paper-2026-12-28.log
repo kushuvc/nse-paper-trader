@@ -61,3 +61,42 @@ NSE's own daily file: latest saved is 2026-12-24
 10:10  SKIP  BEL         orb15     ORB15 down: max 3 trades a day
 10:10  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day
 10:10  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  MAXHEALTH   orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  RELIANCE    orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  RELIANCE    orb30_2r  ORB30 up: max 3 trades a day
+10:20  CLOSE ADANIENT    stop       @ 2267.50  net Rs -592 [orb15] (charges 69)
+10:20  SKIP  ASIANPAINT  orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  ASIANPAINT  BUY     33 @ 2478.40  stop 2463.40  target 2493.35  [orb60: ORB60 up]
+10:20  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  BAJFINANCE  orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  BAJFINANCE  BUY     56 @ 1079.50  stop 1070.65  target 1088.35  [orb60: ORB60 up]
+10:20  SKIP  BAJAJFINSV  orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  BAJAJFINSV  BUY     35 @ 1822.60  stop 1808.35  target 1836.80  [orb60: ORB60 up]
+10:20  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  BHARTIARTL  orb30_2r  ORB30 up: max 3 trades a day
+10:20  SKIP  BHARTIARTL  orb60     ORB60 up: max 3 trades a day
+10:20  OPEN  DRREDDY     BUY     74 @ 1349.90  stop 1344.05  target 1361.50  [vwap: VWAP reclaim]
+10:20  OPEN  ETERNAL     BUY    245 @ 407.10  stop 405.85  target 409.60  [vwap: VWAP reclaim]
+10:20  SKIP  GRASIM      orb60     ORB60 up: max 3 trades a day
+10:20  OPEN  HDFCLIFE    BUY    119 @ 583.25  stop 579.05  target 591.55  [vwap: VWAP reclaim]
+10:20  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day
+10:20  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day
+10:20  SKIP  ITC         orb60     ORB60 up: max 3 trades a day
+10:20  SKIP  INDIGO      orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  INDIGO      orb30_2r  ORB30 up: max 3 trades a day
+10:20  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day
+10:20  SKIP  MAXHEALTH   orb60     ORB60 up: max 3 trades a day
+10:20  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day
+10:20  SKIP  RELIANCE    orb60     ORB60 up: max 3 trades a day
+10:20  SKIP  SBIN        orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  SBIN        orb30_2r  ORB30 up: max 3 trades a day
+10:20  SKIP  SBIN        orb60     ORB60 up: max 3 trades a day
+10:20  SKIP  SBIN        vwap      VWAP reclaim: max 3 trades a day
+10:20  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day
+10:20  SKIP  TMPV        vwap      VWAP reclaim: max 3 trades a day
+10:20  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day
