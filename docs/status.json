@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 10:01 IST",
- "updated_ts": 1798432268,
+ "updated": "2026-12-28 10:11 IST",
+ "updated_ts": 1798432870,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -225,7 +225,11 @@
   "10:00  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
   "10:00  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day",
-  "10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day"
+  "10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day",
+  "10:10  SKIP  BEL         orb15     ORB15 down: max 3 trades a day",
+  "10:10  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day",
+  "10:10  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day"
  ],
  "all_trades": 691,
  "all_wins": 357,
