@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28 15:16 IST",
- "updated_ts": 1798451201,
- "in_session": true,
+ "updated": "2026-12-28 15:20 IST",
+ "updated_ts": 1798451441,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -357,10 +357,6 @@
  ],
  "today_net": -1086.0,
  "log": [
-  "11:40  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
-  "11:40  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
-  "11:45  SKIP  AXISBANK    vwap      VWAP loss: max 3 trades a day",
-  "11:45  SKIP  SBILIFE     vwap      VWAP loss: max 3 trades a day",
   "11:45  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
   "11:50  CLOSE ITC         stop       @ 294.50  net Rs -597 [orb30_2r] (charges 71)",
   "11:50  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day",
@@ -416,7 +412,11 @@
   "15:15  CLOSE DRREDDY     square-off @ 1352.80  net Rs -117 [orb15] (charges 27)",
   "15:15  CLOSE HDFCLIFE    square-off @ 588.00  net Rs +466 [vwap] (charges 72)",
   "15:15  CLOSE SHRIRAMFIN  square-off @ 859.10  net Rs +22 [orb30_2r] (charges 37)",
-  "15:15  CLOSE TATACONSUM  square-off @ 1118.60  net Rs +612 [gap_go] (charges 69)"
+  "15:15  CLOSE TATACONSUM  square-off @ 1118.60  net Rs +612 [gap_go] (charges 69)",
+  "15:20  SKIP  HCLTECH     orb15     ORB15 up: past square-off",
+  "15:20  SKIP  HCLTECH     orb30_2r  ORB30 up: past square-off",
+  "15:20  SKIP  HCLTECH     orb60     ORB60 up: past square-off",
+  "15:20  SKIP  NESTLEIND   orb60     ORB60 up: past square-off"
  ],
  "all_trades": 704,
  "all_wins": 363,
