@@ -686,3 +686,6 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-24,ADANIPORTS,orb60,-1,21,10:20,1793.1,1816.4,1769.85,15:15,1800.8,square-off,-176.8,40.0,-216.8,-0.443,live,,
 2026-12-24,ASIANPAINT,orb30_2r,-1,16,09:50,2492.7,2523.0,2432.1,15:15,2468.8,square-off,366.52,42.13,324.39,0.669,live,,
 2026-12-24,EICHERMOT,learner,-1,5,10:35,8338.0,8425.0,8164.0,15:15,8344.0,square-off,-46.68,44.22,-90.9,-0.209,live,orb30_2r,"short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market"
+2026-12-28,ADANIPORTS,trap90,1,18,09:30,1813.0,1785.8,1815.7,09:35,1815.7,target,35.54,34.64,0.9,0.002,live,,
+2026-12-28,DRREDDY,trap90,1,24,09:30,1348.8,1328.55,1350.8,09:35,1350.8,target,35.04,34.36,0.68,0.001,live,,
+2026-12-28,GRASIM,trap90,1,10,09:30,3100.4,3053.85,3105.05,09:35,3105.05,target,34.09,32.91,1.18,0.003,live,,

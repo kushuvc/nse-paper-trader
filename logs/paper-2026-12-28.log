@@ -16,3 +16,22 @@ NSE's own daily file: latest saved is 2026-12-24
 09:30  SKIP  MAXHEALTH   trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  SBIN        trap90    tiny target, wide stop: max 3 trades a day
 09:30  OPEN  TATACONSUM  SHORT   58 @ 1130.80  stop 1139.35  target 1113.80  [gap_go: gap -1.0% and go]
+09:35  OPEN  ADANIENT    SHORT   29 @ 2250.40  stop 2267.50  target 2233.30  [orb15: ORB15 down]
+09:35  CLOSE ADANIPORTS  target     @ 1815.70  net Rs +1 [trap90] (charges 35)
+09:35  OPEN  APOLLOHOSP  SHORT   10 @ 9439.00  stop 9477.00  target 9401.00  [orb15: ORB15 down]
+09:35  CLOSE DRREDDY     target     @ 1350.80  net Rs +1 [trap90] (charges 34)
+09:35  OPEN  DRREDDY     BUY     19 @ 1357.00  stop 1331.80  target 1382.15  [orb15: ORB15 up]
+09:35  CLOSE GRASIM      target     @ 3105.05  net Rs +1 [trap90] (charges 33)
+09:35  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  MARUTI      orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TATACONSUM  orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  BAJAJ-AUTO  orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  EICHERMOT   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ITC         orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day
