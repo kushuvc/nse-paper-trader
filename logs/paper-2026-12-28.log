@@ -42,3 +42,18 @@ NSE's own daily file: latest saved is 2026-12-24
 09:50  OPEN  ITC         BUY    227 @ 296.70  stop 294.50  target 301.00  [orb30_2r: ORB30 up]
 09:50  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day
 09:50  OPEN  SHRIRAMFIN  SHORT   41 @ 860.90  stop 873.00  target 836.70  [orb30_2r: ORB30 down]
+09:55  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+09:55  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day
+09:55  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day
+09:55  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
+10:00  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day
+10:00  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day
+10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day

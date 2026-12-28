@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 09:51 IST",
- "updated_ts": 1798431667,
+ "updated": "2026-12-28 10:01 IST",
+ "updated_ts": 1798432268,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -210,7 +210,22 @@
   "09:50  OPEN  BSE         SHORT    6 @ 4176.00  stop 4256.15  target 4015.80  [orb30_2r: ORB30 down]",
   "09:50  OPEN  ITC         BUY    227 @ 296.70  stop 294.50  target 301.00  [orb30_2r: ORB30 up]",
   "09:50  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day",
-  "09:50  OPEN  SHRIRAMFIN  SHORT   41 @ 860.90  stop 873.00  target 836.70  [orb30_2r: ORB30 down]"
+  "09:50  OPEN  SHRIRAMFIN  SHORT   41 @ 860.90  stop 873.00  target 836.70  [orb30_2r: ORB30 down]",
+  "09:55  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day",
+  "09:55  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day",
+  "09:55  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  MARUTI      orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 691,
  "all_wins": 357,
