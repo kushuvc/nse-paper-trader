@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 09:21 IST",
- "updated_ts": 1798429861,
+ "updated": "2026-12-28 09:31 IST",
+ "updated_ts": 1798430463,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -12,10 +12,77 @@
   "trap90"
  ],
  "date": "2026-12-28",
- "open": {},
+ "open": {
+  "trap90|ADANIPORTS": {
+   "strategy": "trap90",
+   "symbol": "ADANIPORTS",
+   "side": 1,
+   "qty": 18,
+   "entry": 1813.0,
+   "stop": 1785.8,
+   "target": 1815.7,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  },
+  "trap90|DRREDDY": {
+   "strategy": "trap90",
+   "symbol": "DRREDDY",
+   "side": 1,
+   "qty": 24,
+   "entry": 1348.8,
+   "stop": 1328.55,
+   "target": 1350.8,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  },
+  "gap_fade|GRASIM": {
+   "strategy": "gap_fade",
+   "symbol": "GRASIM",
+   "side": 1,
+   "qty": 22,
+   "entry": 3100.4,
+   "stop": 3078.6,
+   "target": 3124.1,
+   "entry_time": "09:30",
+   "note": "gap -1.1% fading"
+  },
+  "trap90|GRASIM": {
+   "strategy": "trap90",
+   "symbol": "GRASIM",
+   "side": 1,
+   "qty": 10,
+   "entry": 3100.4,
+   "stop": 3053.85,
+   "target": 3105.05,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop"
+  },
+  "gap_go|TATACONSUM": {
+   "strategy": "gap_go",
+   "symbol": "TATACONSUM",
+   "side": -1,
+   "qty": 58,
+   "entry": 1130.8,
+   "stop": 1139.35,
+   "target": 1113.8,
+   "entry_time": "09:30",
+   "note": "gap -1.0% and go"
+  }
+ },
  "closed": [],
  "today_net": 0,
- "log": [],
+ "log": [
+  "09:30  OPEN  ADANIPORTS  BUY     18 @ 1813.00  stop 1785.80  target 1815.70  [trap90: tiny target, wide stop]",
+  "09:30  OPEN  DRREDDY     BUY     24 @ 1348.80  stop 1328.55  target 1350.80  [trap90: tiny target, wide stop]",
+  "09:30  OPEN  GRASIM      BUY     22 @ 3100.40  stop 3078.60  target 3124.10  [gap_fade: gap -1.1% fading]",
+  "09:30  OPEN  GRASIM      BUY     10 @ 3100.40  stop 3053.85  target 3105.05  [trap90: tiny target, wide stop]",
+  "09:30  SKIP  HINDUNILVR  trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  ITC         trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  INDIGO      trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  MAXHEALTH   trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  SKIP  SBIN        trap90    tiny target, wide stop: max 3 trades a day",
+  "09:30  OPEN  TATACONSUM  SHORT   58 @ 1130.80  stop 1139.35  target 1113.80  [gap_go: gap -1.0% and go]"
+ ],
  "all_trades": 687,
  "all_wins": 354,
  "all_net": -40376.0,
@@ -614,7 +681,7 @@
    "desc": "gap >=1% that continues: join, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 1,
    "all_trades": 74,
    "all_wins": 33,
    "all_net": -782
@@ -623,7 +690,7 @@
    "desc": "gap >=1% that reverses: target yesterday's close",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 1,
    "all_trades": 37,
    "all_wins": 17,
    "all_net": 1815
@@ -641,7 +708,7 @@
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 102,
    "all_wins": 84,
    "all_net": -7502

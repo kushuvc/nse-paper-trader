@@ -6,3 +6,13 @@ Latest day, 2026-12-24: 1025 of 2814 shares rose (36.9%), Nifty 50 25,280 (-0.96
 PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
 Learner: model from 93 days of history
 NSE's own daily file: latest saved is 2026-12-24
+09:30  OPEN  ADANIPORTS  BUY     18 @ 1813.00  stop 1785.80  target 1815.70  [trap90: tiny target, wide stop]
+09:30  OPEN  DRREDDY     BUY     24 @ 1348.80  stop 1328.55  target 1350.80  [trap90: tiny target, wide stop]
+09:30  OPEN  GRASIM      BUY     22 @ 3100.40  stop 3078.60  target 3124.10  [gap_fade: gap -1.1% fading]
+09:30  OPEN  GRASIM      BUY     10 @ 3100.40  stop 3053.85  target 3105.05  [trap90: tiny target, wide stop]
+09:30  SKIP  HINDUNILVR  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  ITC         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  INDIGO      trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  MAXHEALTH   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  SBIN        trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  TATACONSUM  SHORT   58 @ 1130.80  stop 1139.35  target 1113.80  [gap_go: gap -1.0% and go]
