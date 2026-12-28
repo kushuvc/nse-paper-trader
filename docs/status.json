@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 13:56 IST",
- "updated_ts": 1798446388,
+ "updated": "2026-12-28 14:06 IST",
+ "updated_ts": 1798446989,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -56,17 +56,6 @@
    "target": 836.7,
    "entry_time": "09:50",
    "note": "ORB30 down"
-  },
-  "orb60|ASIANPAINT": {
-   "strategy": "orb60",
-   "symbol": "ASIANPAINT",
-   "side": 1,
-   "qty": 33,
-   "entry": 2478.4,
-   "stop": 2463.4,
-   "target": 2493.35,
-   "entry_time": "10:20",
-   "note": "ORB60 up"
   },
   "orb60|BAJAJFINSV": {
    "strategy": "orb60",
@@ -291,11 +280,30 @@
    "net": -597.03,
    "r": -1.195,
    "mode": "live"
+  },
+  {
+   "strategy": "orb60",
+   "symbol": "ASIANPAINT",
+   "side": 1,
+   "qty": 33,
+   "entry": 2478.4,
+   "stop": 2463.4,
+   "target": 2493.35,
+   "entry_time": "10:20",
+   "note": "ORB60 up",
+   "date": "2026-12-28",
+   "exit": 2463.4,
+   "exit_time": "14:05",
+   "reason": "stop",
+   "gross": -527.62,
+   "charges": 75.88,
+   "net": -603.5,
+   "r": -1.219,
+   "mode": "live"
   }
  ],
- "today_net": -920.0,
+ "today_net": -1523.0,
  "log": [
-  "11:05  SKIP  HDFCBANK    orb30_2r  ORB30 up: max 3 trades a day",
   "11:05  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day",
   "11:10  SKIP  TRENT       vwap      VWAP loss: max 3 trades a day",
   "11:20  CLOSE BAJFINANCE  target     @ 1088.35  net Rs +407 [orb60] (charges 64)",
@@ -354,12 +362,34 @@
   "13:25  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
   "13:35  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day",
   "13:40  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
-  "13:40  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day"
+  "13:40  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day",
+  "14:05  CLOSE ASIANPAINT  stop       @ 2463.40  net Rs -604 [orb60] (charges 76)"
  ],
- "all_trades": 697,
+ "all_trades": 698,
  "all_wins": 360,
- "all_net": -41296.0,
+ "all_net": -41899.0,
  "recent": [
+  {
+   "date": "2026-12-28",
+   "symbol": "ASIANPAINT",
+   "strategy": "orb60",
+   "side": "1",
+   "qty": "33",
+   "entry_time": "10:20",
+   "entry": "2478.4",
+   "stop": "2463.4",
+   "target": "2493.35",
+   "exit_time": "14:05",
+   "exit": "2463.4",
+   "reason": "stop",
+   "gross": "-527.62",
+   "charges": "75.88",
+   "net": "-603.5",
+   "r": "-1.219",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-28",
    "symbol": "ITC",
@@ -863,27 +893,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-24",
-   "symbol": "ADANIPORTS",
-   "strategy": "trap90",
-   "side": "1",
-   "qty": "18",
-   "entry_time": "09:30",
-   "entry": "1824.4",
-   "stop": "1797.0",
-   "target": "1827.15",
-   "exit_time": "09:35",
-   "exit": "1827.15",
-   "reason": "target",
-   "gross": "36.35",
-   "charges": "34.85",
-   "net": "1.5",
-   "r": "0.003",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -921,7 +930,7 @@
   "2026-12-22": -1079.0,
   "2026-12-23": -2821.0,
   "2026-12-24": -737.0,
-  "2026-12-28": -919.0
+  "2026-12-28": -1522.0
  },
  "by_strategy": {
   "orb15": {
@@ -944,12 +953,12 @@
   },
   "orb60": {
    "desc": "first-hour range breakout, stop at mid, 1R",
-   "today_trades": 1,
-   "today_net": 407,
-   "open": 2,
-   "all_trades": 103,
+   "today_trades": 2,
+   "today_net": -197,
+   "open": 1,
+   "all_trades": 104,
    "all_wins": 50,
-   "all_net": -9837
+   "all_net": -10441
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
@@ -1123,10 +1132,10 @@
    },
    "orb60": {
     "days": 35,
-    "trades": 103,
-    "net": -9837,
-    "per_trade": -96,
-    "t": -2.32,
+    "trades": 104,
+    "net": -10441,
+    "per_trade": -100,
+    "t": -2.44,
     "drawdown": -13172,
     "passed": 0,
     "of": 7,
@@ -1142,25 +1151,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "103 of 150 trades"
+      "now": "104 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -96 a trade"
+      "now": "Rs -100 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -2.32"
+      "now": "t = -2.44"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -4219 then Rs -5618"
+      "now": "Rs -3798 then Rs -6643"
      },
      {
       "id": "drawdown",
