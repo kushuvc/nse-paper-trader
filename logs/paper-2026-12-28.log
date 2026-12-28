@@ -113,3 +113,24 @@ NSE's own daily file: latest saved is 2026-12-24
 10:30  SKIP  APOLLOHOSP  orb60     ORB60 up: max 3 trades a day
 10:30  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day
 10:30  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day
+10:35  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day
+10:35  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day
+10:35  SKIP  AXISBANK    orb60     ORB60 up: max 3 trades a day
+10:35  CLOSE DRREDDY     stop       @ 1344.05  net Rs -555 [vwap] (charges 82)
+10:35  CLOSE ETERNAL     target     @ 409.60  net Rs +490 [vwap] (charges 83)
+10:35  SKIP  ETERNAL     orb30_2r  ORB30 up: max 3 trades a day
+10:35  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day
+10:35  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day
+10:35  SKIP  HDFCLIFE    orb30_2r  ORB30 up: max 3 trades a day
+10:35  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day
+10:35  SKIP  M&M         orb15     ORB15 up: max 3 trades a day
+10:35  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day
+10:35  SKIP  M&M         orb60     ORB60 up: max 3 trades a day
+10:40  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day
+10:40  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day
+10:40  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day
+10:40  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day
+10:40  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day
+10:40  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day
+10:40  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day
+10:40  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day
