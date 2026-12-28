@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 11:21 IST",
- "updated_ts": 1798437082,
+ "updated": "2026-12-28 11:31 IST",
+ "updated_ts": 1798437683,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -286,8 +286,6 @@
  ],
  "today_net": -323.0,
  "log": [
-  "10:20  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
-  "10:20  SKIP  TMPV        vwap      VWAP reclaim: max 3 trades a day",
   "10:20  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day",
   "10:25  CLOSE GRASIM      target     @ 3124.10  net Rs +423 [gap_fade] (charges 71)",
   "10:25  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day",
@@ -345,7 +343,9 @@
   "11:20  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
   "11:20  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
   "11:20  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day",
-  "11:20  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day"
+  "11:20  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
+  "11:30  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 696,
  "all_wins": 360,
