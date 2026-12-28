@@ -181,3 +181,6 @@ PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2
 Learner: model from 93 days of history
 NSE's own daily file: latest saved is 2026-12-24
 12:25  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day
+12:30  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day
+12:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day
+12:35  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day

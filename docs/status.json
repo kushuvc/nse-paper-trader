@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 12:26 IST",
- "updated_ts": 1798440973,
+ "updated": "2026-12-28 12:36 IST",
+ "updated_ts": 1798441575,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -295,9 +295,6 @@
  ],
  "today_net": -920.0,
  "log": [
-  "10:35  SKIP  M&M         orb60     ORB60 up: max 3 trades a day",
-  "10:40  SKIP  HINDALCO    vwap      VWAP loss: max 3 trades a day",
-  "10:40  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day",
   "10:40  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day",
   "10:40  SKIP  ICICIBANK   orb60     ORB60 up: max 3 trades a day",
   "10:40  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day",
@@ -354,7 +351,10 @@
   "12:15  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day",
   "12:15  SKIP  TATACONSUM  orb30_2r  ORB30 down: max 3 trades a day",
   "12:15  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
-  "12:25  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day"
+  "12:25  SKIP  BAJAJFINSV  vwap      VWAP reclaim: max 3 trades a day",
+  "12:30  SKIP  HINDUNILVR  vwap      VWAP reclaim: max 3 trades a day",
+  "12:30  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
+  "12:35  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 697,
  "all_wins": 360,
