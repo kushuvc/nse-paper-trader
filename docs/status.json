@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 11:31 IST",
- "updated_ts": 1798437683,
+ "updated": "2026-12-28 11:41 IST",
+ "updated_ts": 1798438285,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -286,12 +286,6 @@
  ],
  "today_net": -323.0,
  "log": [
-  "10:20  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day",
-  "10:25  CLOSE GRASIM      target     @ 3124.10  net Rs +423 [gap_fade] (charges 71)",
-  "10:25  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day",
-  "10:25  SKIP  JIOFIN      orb30_2r  ORB30 up: max 3 trades a day",
-  "10:25  SKIP  JIOFIN      orb60     ORB60 up: max 3 trades a day",
-  "10:25  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day",
   "10:25  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day",
   "10:25  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
   "10:25  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
@@ -345,7 +339,13 @@
   "11:20  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day",
   "11:20  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
   "11:30  SKIP  COALINDIA   vwap      VWAP loss: max 3 trades a day",
-  "11:30  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day"
+  "11:30  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
+  "11:40  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day",
+  "11:40  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
+  "11:40  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day",
+  "11:40  SKIP  LT          orb60     ORB60 up: max 3 trades a day",
+  "11:40  SKIP  TMPV        vwap      VWAP loss: max 3 trades a day",
+  "11:40  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 696,
  "all_wins": 360,
