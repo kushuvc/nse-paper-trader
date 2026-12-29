@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 12:36 IST",
- "updated_ts": 1798527965,
+ "updated": "2026-12-29 12:46 IST",
+ "updated_ts": 1798528567,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -336,10 +336,6 @@
  ],
  "today_net": -1948.0,
  "log": [
-  "11:15  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day",
-  "11:15  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
-  "11:15  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
-  "11:15  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day",
   "11:20  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
   "11:20  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
   "11:20  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day",
@@ -395,7 +391,11 @@
   "12:35  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day",
   "12:35  OPEN  KOTAKBANK   SHORT   84 @ 513.55  stop 519.45  target 501.85  [learner via orb30_2r, expects +0.08R: short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market]",
   "12:35  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day",
-  "12:35  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day"
+  "12:35  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day",
+  "12:40  SKIP  APOLLOHOSP  orb60     ORB60 down: max 3 trades a day",
+  "12:40  SKIP  M&M         orb60     ORB60 down: max 3 trades a day",
+  "12:40  SKIP  TRENT       vwap      VWAP reclaim: max 3 trades a day",
+  "12:45  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 717,
  "all_wins": 370,
