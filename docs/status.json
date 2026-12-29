@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 10:41 IST",
- "updated_ts": 1798521078,
+ "updated": "2026-12-29 10:51 IST",
+ "updated_ts": 1798521680,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -277,15 +277,6 @@
  ],
  "today_net": -1688.0,
  "log": [
-  "09:40  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  INDIGO      orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
-  "09:45  SKIP  ASIANPAINT  orb15     ORB15 up: max 3 trades a day",
-  "09:45  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day",
-  "09:45  SKIP  JSWSTEEL    orb15     ORB15 up: max 3 trades a day",
-  "09:50  OPEN  ASIANPAINT  BUY     25 @ 2473.60  stop 2453.65  target 2513.40  [orb30_2r: ORB30 up]",
   "09:50  SKIP  HDFCBANK    orb15     ORB15 up: max 3 trades a day",
   "09:50  OPEN  HDFCBANK    BUY     72 @ 862.30  stop 855.45  target 876.00  [orb30_2r: ORB30 up]",
   "09:50  OPEN  ITC         BUY    147 @ 298.40  stop 295.00  target 305.20  [orb30_2r: ORB30 up]",
@@ -336,7 +327,16 @@
   "10:40  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day",
   "10:40  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
   "10:40  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day",
-  "10:40  SKIP  TCS         orb60     ORB60 up: max 3 trades a day"
+  "10:40  SKIP  TCS         orb60     ORB60 up: max 3 trades a day",
+  "10:45  SKIP  ASIANPAINT  vwap      VWAP loss: max 3 trades a day",
+  "10:45  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
+  "10:45  SKIP  RELIANCE    orb15     ORB15 down: max 3 trades a day",
+  "10:45  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:45  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
+  "10:45  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day",
+  "10:45  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
+  "10:50  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
+  "10:50  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 712,
  "all_wins": 367,
