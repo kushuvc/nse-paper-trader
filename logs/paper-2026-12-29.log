@@ -23,3 +23,24 @@ NSE's own daily file: latest saved is 2026-12-28
 09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day
 09:30  OPEN  TATACONSUM  SHORT   40 @ 1076.30  stop 1088.60  target 1051.70  [gap_go: gap -3.3% and go]
 09:30  SKIP  TMPV        trap90    tiny target, wide stop: max 3 trades a day
+09:35  CLOSE ADANIENT    target     @ 2267.40  net Rs +1 [trap90] (charges 34)
+09:35  OPEN  ADANIENT    BUY     44 @ 2272.00  stop 2260.90  target 2283.10  [orb15: ORB15 up]
+09:35  CLOSE ADANIPORTS  target     @ 1829.55  net Rs +1 [trap90] (charges 35)
+09:35  OPEN  ADANIPORTS  BUY     54 @ 1830.90  stop 1826.15  target 1835.65  [orb15: ORB15 up]
+09:35  CLOSE APOLLOHOSP  target     @ 9509.75  net Rs +1 [trap90] (charges 30)
+09:35  OPEN  APOLLOHOSP  BUY     10 @ 9518.50  stop 9488.50  target 9548.50  [orb15: ORB15 up]
+09:35  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  ITC         orb15     ORB15 up: max 3 trades a day
+09:35  CLOSE INDIGO      stop       @ 5352.55  net Rs -300 [gap_fade] (charges 81)
+09:35  SKIP  LT          orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TMPV        orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  INDIGO      orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
