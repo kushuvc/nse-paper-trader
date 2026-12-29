@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 10:51 IST",
- "updated_ts": 1798521680,
+ "updated": "2026-12-29 11:01 IST",
+ "updated_ts": 1798522282,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -277,14 +277,6 @@
  ],
  "today_net": -1688.0,
  "log": [
-  "09:50  SKIP  HDFCBANK    orb15     ORB15 up: max 3 trades a day",
-  "09:50  OPEN  HDFCBANK    BUY     72 @ 862.30  stop 855.45  target 876.00  [orb30_2r: ORB30 up]",
-  "09:50  OPEN  ITC         BUY    147 @ 298.40  stop 295.00  target 305.20  [orb30_2r: ORB30 up]",
-  "09:50  SKIP  JSWSTEEL    orb30_2r  ORB30 up: max 3 trades a day",
-  "09:50  SKIP  M&M         orb15     ORB15 up: max 3 trades a day",
-  "09:50  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
-  "09:50  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day",
-  "09:50  SKIP  SHRIRAMFIN  orb15     ORB15 up: max 3 trades a day",
   "09:50  SKIP  TMPV        orb30_2r  ORB30 up: max 3 trades a day",
   "09:50  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day",
   "09:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day",
@@ -336,7 +328,15 @@
   "10:45  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day",
   "10:45  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
   "10:50  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
-  "10:50  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day"
+  "10:50  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
+  "10:55  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
+  "10:55  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day",
+  "10:55  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:55  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day",
+  "10:55  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day",
+  "11:00  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day",
+  "11:00  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
+  "11:00  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 712,
  "all_wins": 367,
