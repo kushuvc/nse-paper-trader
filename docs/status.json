@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 11:11 IST",
- "updated_ts": 1798522883,
+ "updated": "2026-12-29 11:21 IST",
+ "updated_ts": 1798523485,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -286,14 +286,6 @@
  ],
  "today_net": -1418.0,
  "log": [
-  "10:00  SKIP  BHARTIARTL  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:00  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day",
-  "10:00  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day",
-  "10:00  SKIP  MARUTI      orb30_2r  ORB30 up: max 3 trades a day",
-  "10:00  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:05  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day",
-  "10:05  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day",
   "10:20  CLOSE ADANIPORTS  stop       @ 1826.15  net Rs -378 [orb15] (charges 82)",
   "10:20  OPEN  HCLTECH     SHORT   71 @ 1401.10  stop 1407.95  target 1387.50  [vwap: VWAP loss]",
   "10:20  OPEN  JIOFIN      SHORT  492 @ 203.00  stop 203.55  target 201.90  [vwap: VWAP loss]",
@@ -345,7 +337,15 @@
   "11:10  CLOSE SBIN        target     @ 1088.20  net Rs +269 [orb60] (charges 82)",
   "11:10  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
   "11:10  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day",
-  "11:10  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day"
+  "11:10  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day",
+  "11:15  SKIP  BEL         orb60     ORB60 down: max 3 trades a day",
+  "11:15  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day",
+  "11:15  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
+  "11:15  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
+  "11:15  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day",
+  "11:20  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
+  "11:20  SKIP  JIOFIN      orb30_2r  ORB30 down: max 3 trades a day",
+  "11:20  SKIP  JIOFIN      orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 713,
  "all_wins": 368,
