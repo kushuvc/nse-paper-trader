@@ -44,3 +44,18 @@ NSE's own daily file: latest saved is 2026-12-28
 09:40  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  ASIANPAINT  orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  JSWSTEEL    orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  ASIANPAINT  BUY     25 @ 2473.60  stop 2453.65  target 2513.40  [orb30_2r: ORB30 up]
+09:50  SKIP  HDFCBANK    orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  HDFCBANK    BUY     72 @ 862.30  stop 855.45  target 876.00  [orb30_2r: ORB30 up]
+09:50  OPEN  ITC         BUY    147 @ 298.40  stop 295.00  target 305.20  [orb30_2r: ORB30 up]
+09:50  SKIP  JSWSTEEL    orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  M&M         orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  SHRIRAMFIN  orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  TMPV        orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day

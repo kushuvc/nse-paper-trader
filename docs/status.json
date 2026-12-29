@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 09:41 IST",
- "updated_ts": 1798517469,
+ "updated": "2026-12-29 09:51 IST",
+ "updated_ts": 1798518071,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -56,6 +56,39 @@
    "target": 9548.5,
    "entry_time": "09:35",
    "note": "ORB15 up"
+  },
+  "orb30_2r|ASIANPAINT": {
+   "strategy": "orb30_2r",
+   "symbol": "ASIANPAINT",
+   "side": 1,
+   "qty": 25,
+   "entry": 2473.6,
+   "stop": 2453.65,
+   "target": 2513.4,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "orb30_2r|HDFCBANK": {
+   "strategy": "orb30_2r",
+   "symbol": "HDFCBANK",
+   "side": 1,
+   "qty": 72,
+   "entry": 862.3,
+   "stop": 855.45,
+   "target": 876.0,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "orb30_2r|ITC": {
+   "strategy": "orb30_2r",
+   "symbol": "ITC",
+   "side": 1,
+   "qty": 147,
+   "entry": 298.4,
+   "stop": 295.0,
+   "target": 305.2,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
   }
  },
  "closed": [
@@ -179,7 +212,22 @@
   "09:40  SKIP  INDIGO      orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day"
+  "09:40  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  ASIANPAINT  orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  JSWSTEEL    orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  ASIANPAINT  BUY     25 @ 2473.60  stop 2453.65  target 2513.40  [orb30_2r: ORB30 up]",
+  "09:50  SKIP  HDFCBANK    orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  HDFCBANK    BUY     72 @ 862.30  stop 855.45  target 876.00  [orb30_2r: ORB30 up]",
+  "09:50  OPEN  ITC         BUY    147 @ 298.40  stop 295.00  target 305.20  [orb30_2r: ORB30 up]",
+  "09:50  SKIP  JSWSTEEL    orb30_2r  ORB30 up: max 3 trades a day",
+  "09:50  SKIP  M&M         orb15     ORB15 up: max 3 trades a day",
+  "09:50  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
+  "09:50  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day",
+  "09:50  SKIP  SHRIRAMFIN  orb15     ORB15 up: max 3 trades a day",
+  "09:50  SKIP  TMPV        orb30_2r  ORB30 up: max 3 trades a day",
+  "09:50  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day",
+  "09:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 708,
  "all_wins": 366,
@@ -763,7 +811,7 @@
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 105,
    "all_wins": 49,
    "all_net": -5889
