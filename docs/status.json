@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 10:31 IST",
- "updated_ts": 1798520477,
+ "updated": "2026-12-29 10:41 IST",
+ "updated_ts": 1798521078,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -23,17 +23,6 @@
    "target": 1051.7,
    "entry_time": "09:30",
    "note": "gap -3.3% and go"
-  },
-  "orb15|ADANIENT": {
-   "strategy": "orb15",
-   "symbol": "ADANIENT",
-   "side": 1,
-   "qty": 44,
-   "entry": 2272.0,
-   "stop": 2260.9,
-   "target": 2283.1,
-   "entry_time": "09:35",
-   "note": "ORB15 up"
   },
   "orb30_2r|ASIANPAINT": {
    "strategy": "orb30_2r",
@@ -264,22 +253,30 @@
    "net": -583.46,
    "r": -1.183,
    "mode": "live"
+  },
+  {
+   "strategy": "orb15",
+   "symbol": "ADANIENT",
+   "side": 1,
+   "qty": 44,
+   "entry": 2272.0,
+   "stop": 2260.9,
+   "target": 2283.1,
+   "entry_time": "09:35",
+   "note": "ORB15 up",
+   "date": "2026-12-29",
+   "exit": 2260.9,
+   "exit_time": "10:40",
+   "reason": "stop",
+   "gross": -528.29,
+   "charges": 82.29,
+   "net": -610.58,
+   "r": -1.25,
+   "mode": "live"
   }
  ],
- "today_net": -1077.0,
+ "today_net": -1688.0,
  "log": [
-  "09:35  CLOSE APOLLOHOSP  target     @ 9509.75  net Rs +1 [trap90] (charges 30)",
-  "09:35  OPEN  APOLLOHOSP  BUY     10 @ 9518.50  stop 9488.50  target 9548.50  [orb15: ORB15 up]",
-  "09:35  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  ITC         orb15     ORB15 up: max 3 trades a day",
-  "09:35  CLOSE INDIGO      stop       @ 5352.55  net Rs -300 [gap_fade] (charges 81)",
-  "09:35  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  TMPV        orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  INDIGO      orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
@@ -327,12 +324,45 @@
   "10:25  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
   "10:25  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
-  "10:30  CLOSE HDFCBANK    stop       @ 855.45  net Rs -583 [orb30_2r] (charges 66)"
+  "10:30  CLOSE HDFCBANK    stop       @ 855.45  net Rs -583 [orb30_2r] (charges 66)",
+  "10:35  SKIP  BSE         vwap      VWAP loss: max 3 trades a day",
+  "10:35  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day",
+  "10:35  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
+  "10:35  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day",
+  "10:35  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day",
+  "10:40  CLOSE ADANIENT    stop       @ 2260.90  net Rs -611 [orb15] (charges 82)",
+  "10:40  SKIP  COALINDIA   orb15     ORB15 down: max 3 trades a day",
+  "10:40  SKIP  COALINDIA   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:40  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day",
+  "10:40  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
+  "10:40  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day",
+  "10:40  SKIP  TCS         orb60     ORB60 up: max 3 trades a day"
  ],
- "all_trades": 711,
+ "all_trades": 712,
  "all_wins": 367,
- "all_net": -42539.0,
+ "all_net": -43150.0,
  "recent": [
+  {
+   "date": "2026-12-29",
+   "symbol": "ADANIENT",
+   "strategy": "orb15",
+   "side": "1",
+   "qty": "44",
+   "entry_time": "09:35",
+   "entry": "2272.0",
+   "stop": "2260.9",
+   "target": "2283.1",
+   "exit_time": "10:40",
+   "exit": "2260.9",
+   "reason": "stop",
+   "gross": "-528.29",
+   "charges": "82.29",
+   "net": "-610.58",
+   "r": "-1.25",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-29",
    "symbol": "HDFCBANK",
@@ -836,27 +866,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-24",
-   "symbol": "EICHERMOT",
-   "strategy": "learner",
-   "side": "-1",
-   "qty": "5",
-   "entry_time": "10:35",
-   "entry": "8338.0",
-   "stop": "8425.0",
-   "target": "8164.0",
-   "exit_time": "15:15",
-   "exit": "8344.0",
-   "reason": "square-off",
-   "gross": "-46.68",
-   "charges": "44.22",
-   "net": "-90.9",
-   "r": "-0.209",
-   "mode": "live",
-   "via": "orb30_2r",
-   "setup": "short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, after a mixed market"
   }
  ],
  "by_day": {
@@ -895,17 +904,17 @@
   "2026-12-23": -2821.0,
   "2026-12-24": -737.0,
   "2026-12-28": -1085.0,
-  "2026-12-29": -1078.0
+  "2026-12-29": -1689.0
  },
  "by_strategy": {
   "orb15": {
    "desc": "15-min opening-range breakout, stop at range mid, 1R target",
-   "today_trades": 2,
-   "today_net": -197,
-   "open": 1,
-   "all_trades": 107,
+   "today_trades": 3,
+   "today_net": -808,
+   "open": 0,
+   "all_trades": 108,
    "all_wins": 56,
-   "all_net": -6109
+   "all_net": -6720
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
@@ -987,11 +996,11 @@
   "accounts": {
    "orb15": {
     "days": 36,
-    "trades": 107,
-    "net": -6109,
-    "per_trade": -57,
-    "t": -1.63,
-    "drawdown": -7223,
+    "trades": 108,
+    "net": -6720,
+    "per_trade": -62,
+    "t": -1.75,
+    "drawdown": -7834,
     "passed": 1,
     "of": 7,
     "ready": false,
@@ -1006,31 +1015,31 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "107 of 150 trades"
+      "now": "108 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -57 a trade"
+      "now": "Rs -62 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.63"
+      "now": "t = -1.75"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -862 then Rs -5248"
+      "now": "Rs -1475 then Rs -5245"
      },
      {
       "id": "drawdown",
       "need": "Worst losing run under Rs 10,000",
       "ok": true,
-      "now": "Rs -7223"
+      "now": "Rs -7834"
      },
      {
       "id": "history",
