@@ -116,3 +116,9 @@ NSE's own daily file: latest saved is 2026-12-28
 11:00  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day
 11:00  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day
 11:00  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day
+11:05  SKIP  INFY        vwap      VWAP loss: max 3 trades a day
+11:10  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day
+11:10  CLOSE SBIN        target     @ 1088.20  net Rs +269 [orb60] (charges 82)
+11:10  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day
+11:10  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day
+11:10  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day
