@@ -210,3 +210,4 @@ NSE's own daily file: latest saved is 2026-12-28
 14:20  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day
 14:20  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day
 14:20  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day
+14:35  SKIP  ETERNAL     vwap      VWAP loss: after 14:30
