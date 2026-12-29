@@ -166,3 +166,15 @@ NSE's own daily file: latest saved is 2026-12-28
 12:25  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day
 12:25  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day
 12:25  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day
+12:30  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day
+12:30  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day
+12:30  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day
+12:30  SKIP  INFY        orb15     ORB15 down: max 3 trades a day
+12:30  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day
+12:30  SKIP  INFY        orb60     ORB60 down: max 3 trades a day
+12:35  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day
+12:35  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day
+12:35  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day
+12:35  OPEN  KOTAKBANK   SHORT   84 @ 513.55  stop 519.45  target 501.85  [learner via orb30_2r, expects +0.08R: short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market]
+12:35  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day
+12:35  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day

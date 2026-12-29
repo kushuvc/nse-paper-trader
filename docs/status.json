@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 12:26 IST",
- "updated_ts": 1798527364,
+ "updated": "2026-12-29 12:36 IST",
+ "updated_ts": 1798527965,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -56,6 +56,20 @@
    "target": 406.25,
    "entry_time": "10:25",
    "note": "ORB60 down"
+  },
+  "learner|KOTAKBANK": {
+   "strategy": "learner",
+   "symbol": "KOTAKBANK",
+   "side": -1,
+   "qty": 84,
+   "entry": 513.55,
+   "stop": 519.45,
+   "target": 501.85,
+   "entry_time": "12:35",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market",
+   "score": 0.078
   }
  },
  "closed": [
@@ -322,18 +336,6 @@
  ],
  "today_net": -1948.0,
  "log": [
-  "10:55  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day",
-  "10:55  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day",
-  "11:00  SKIP  ADANIPORTS  orb30_2r  ORB30 down: max 3 trades a day",
-  "11:00  SKIP  ADANIPORTS  orb60     ORB60 down: max 3 trades a day",
-  "11:00  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
-  "11:05  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
-  "11:10  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day",
-  "11:10  CLOSE SBIN        target     @ 1088.20  net Rs +269 [orb60] (charges 82)",
-  "11:10  SKIP  SUNPHARMA   orb60     ORB60 up: max 3 trades a day",
-  "11:10  SKIP  TITAN       orb30_2r  ORB30 down: max 3 trades a day",
-  "11:10  SKIP  TITAN       orb60     ORB60 down: max 3 trades a day",
-  "11:15  SKIP  BEL         orb60     ORB60 down: max 3 trades a day",
   "11:15  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day",
   "11:15  SKIP  NESTLEIND   orb15     ORB15 down: max 3 trades a day",
   "11:15  SKIP  NESTLEIND   orb30_2r  ORB30 down: max 3 trades a day",
@@ -381,7 +383,19 @@
   "12:25  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
   "12:25  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
   "12:25  SKIP  TECHM       orb30_2r  ORB30 down: max 3 trades a day",
-  "12:25  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day"
+  "12:25  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day",
+  "12:30  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
+  "12:30  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
+  "12:30  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
+  "12:30  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
+  "12:30  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day",
+  "12:30  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
+  "12:35  SKIP  DRREDDY     vwap      VWAP loss: max 3 trades a day",
+  "12:35  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day",
+  "12:35  SKIP  KOTAKBANK   orb15     ORB15 down: max 3 trades a day",
+  "12:35  OPEN  KOTAKBANK   SHORT   84 @ 513.55  stop 519.45  target 501.85  [learner via orb30_2r, expects +0.08R: short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market]",
+  "12:35  SKIP  KOTAKBANK   orb30_2r  ORB30 down: max 3 trades a day",
+  "12:35  SKIP  KOTAKBANK   orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 717,
  "all_wins": 370,
