@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 14:06 IST",
- "updated_ts": 1798533381,
+ "updated": "2026-12-29 14:16 IST",
+ "updated_ts": 1798533983,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -368,10 +368,6 @@
  ],
  "today_net": -1521.0,
  "log": [
-  "12:05  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
-  "12:05  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
-  "12:05  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day",
-  "12:05  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day",
   "12:05  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
   "12:05  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
   "12:10  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
@@ -427,7 +423,11 @@
   "13:45  CLOSE HCLTECH     target     @ 1387.50  net Rs +844 [vwap] (charges 82)",
   "13:50  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day",
   "13:50  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
-  "13:55  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day"
+  "13:55  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day",
+  "14:10  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
+  "14:15  SKIP  ITC         vwap      VWAP loss: max 3 trades a day",
+  "14:15  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
+  "14:15  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 719,
  "all_wins": 371,
