@@ -6,3 +6,20 @@ Latest day, 2026-12-28: 1030 of 2834 shares rose (36.9%), Nifty 50 25,391 (+0.44
 PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
 Learner: model from 94 days of history
 NSE's own daily file: latest saved is 2026-12-28
+09:30  OPEN  ADANIENT    BUY     14 @ 2264.00  stop 2230.00  target 2267.40  [trap90: tiny target, wide stop]
+09:30  OPEN  ADANIPORTS  BUY     18 @ 1826.80  stop 1799.35  target 1829.55  [trap90: tiny target, wide stop]
+09:30  OPEN  APOLLOHOSP  BUY      3 @ 9495.50  stop 9353.05  target 9509.75  [trap90: tiny target, wide stop]
+09:30  SKIP  AXISBANK    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  BAJAJ-AUTO  trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  DRREDDY     trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HDFCLIFE    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  HINDALCO    trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  ICICIBANK   trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  INDIGO      SHORT   18 @ 5342.50  stop 5352.55  target 5277.00  [gap_fade: gap +1.4% fading]
+09:30  SKIP  M&M         trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  MARUTI      trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  SBILIFE     trap90    tiny target, wide stop: max 3 trades a day
+09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day
+09:30  OPEN  TATACONSUM  SHORT   40 @ 1076.30  stop 1088.60  target 1051.70  [gap_go: gap -3.3% and go]
+09:30  SKIP  TMPV        trap90    tiny target, wide stop: max 3 trades a day
