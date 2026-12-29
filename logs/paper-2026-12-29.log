@@ -145,25 +145,8 @@ NSE's own daily file: latest saved is 2026-12-28
 12:00  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day
 12:00  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day
 12:00  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day
-12:05  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day
-12:05  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day
-12:05  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day
-12:05  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day
-12:05  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day
-12:05  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day
-12:10  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day
-12:10  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day
-12:10  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day
-12:10  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day
-12:10  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day
-12:15  CLOSE JIOFIN      target     @ 201.90  net Rs +419 [vwap] (charges 82)
-12:15  CLOSE LT          target     @ 4187.60  net Rs +195 [orb60] (charges 81)
-2026-12-29: 13 closed (7 won), 4 still open, net Rs -1948 after charges
-  orb15     3 trades, net Rs -808
-  orb30_2r  2 trades, net Rs -1172
-  orb60     2 trades, net Rs +465
-  gap_go    1 trades, net Rs -555
-  gap_fade  1 trades, net Rs -300
-  vwap      1 trades, net Rs +419
-  trap90    3 trades, net Rs +4
-  learner   0 trades, net Rs +0
+Shift until 15:20 IST (started 12:16)
+NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
+  2026-12-25: no file from NSE (a holiday, or not published yet)
+0 new. 119 days saved, 2026-07-08 to 2026-12-28.
+Latest day, 2026-12-28: 1030 of 2834 shares rose (36.9%), Nifty 50 25,391 (+0.44%), 38% of the money traded was taken for delivery, India VIX 12.95.
