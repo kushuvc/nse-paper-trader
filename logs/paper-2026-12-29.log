@@ -197,3 +197,6 @@ NSE's own daily file: latest saved is 2026-12-28
 13:40  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day
 13:40  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day
 13:45  CLOSE HCLTECH     target     @ 1387.50  net Rs +844 [vwap] (charges 82)
+13:50  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day
+13:50  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day
+13:55  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day

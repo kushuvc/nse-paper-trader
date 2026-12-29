@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 13:46 IST",
- "updated_ts": 1798532178,
+ "updated": "2026-12-29 13:56 IST",
+ "updated_ts": 1798532780,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -368,9 +368,6 @@
  ],
  "today_net": -1521.0,
  "log": [
-  "12:00  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
-  "12:00  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
-  "12:00  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
   "12:05  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
   "12:05  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
   "12:05  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day",
@@ -427,7 +424,10 @@
   "13:40  OPEN  INDIGO      SHORT    7 @ 5310.00  stop 5380.00  target 5170.00  [learner via orb30_2r, expects +0.11R: short, after 13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market]",
   "13:40  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day",
   "13:40  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
-  "13:45  CLOSE HCLTECH     target     @ 1387.50  net Rs +844 [vwap] (charges 82)"
+  "13:45  CLOSE HCLTECH     target     @ 1387.50  net Rs +844 [vwap] (charges 82)",
+  "13:50  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day",
+  "13:50  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
+  "13:55  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 719,
  "all_wins": 371,
