@@ -212,3 +212,6 @@ NSE's own daily file: latest saved is 2026-12-28
 14:20  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day
 14:35  SKIP  ETERNAL     vwap      VWAP loss: after 14:30
 14:40  SKIP  BHARTIARTL  vwap      VWAP reclaim: after 14:30
+14:55  SKIP  AXISBANK    orb30_2r  ORB30 down: after 14:30
+14:55  SKIP  AXISBANK    orb60     ORB60 down: after 14:30
+14:55  SKIP  ITC         vwap      VWAP reclaim: after 14:30

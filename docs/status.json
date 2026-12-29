@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 14:46 IST",
- "updated_ts": 1798535788,
+ "updated": "2026-12-29 14:56 IST",
+ "updated_ts": 1798536390,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -382,9 +382,6 @@
  ],
  "today_net": -1521.0,
  "log": [
-  "12:15  CLOSE LT          target     @ 4187.60  net Rs +195 [orb60] (charges 81)",
-  "12:20  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day",
-  "12:20  SKIP  EICHERMOT   orb60     ORB60 down: max 3 trades a day",
   "12:20  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day",
   "12:20  SKIP  HCLTECH     orb30_2r  ORB30 down: max 3 trades a day",
   "12:20  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day",
@@ -441,7 +438,10 @@
   "14:20  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
   "14:20  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day",
   "14:35  SKIP  ETERNAL     vwap      VWAP loss: after 14:30",
-  "14:40  SKIP  BHARTIARTL  vwap      VWAP reclaim: after 14:30"
+  "14:40  SKIP  BHARTIARTL  vwap      VWAP reclaim: after 14:30",
+  "14:55  SKIP  AXISBANK    orb30_2r  ORB30 down: after 14:30",
+  "14:55  SKIP  AXISBANK    orb60     ORB60 down: after 14:30",
+  "14:55  SKIP  ITC         vwap      VWAP reclaim: after 14:30"
  ],
  "all_trades": 719,
  "all_wins": 371,
