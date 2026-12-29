@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 13:26 IST",
- "updated_ts": 1798530974,
+ "updated": "2026-12-29 13:36 IST",
+ "updated_ts": 1798531576,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -33,17 +33,6 @@
    "stop": 1407.95,
    "target": 1387.5,
    "entry_time": "10:20",
-   "note": "VWAP loss"
-  },
-  "vwap|BAJFINANCE": {
-   "strategy": "vwap",
-   "symbol": "BAJFINANCE",
-   "side": -1,
-   "qty": 92,
-   "entry": 1086.8,
-   "stop": 1090.0,
-   "target": 1080.4,
-   "entry_time": "10:25",
    "note": "VWAP loss"
   },
   "orb60|ETERNAL": {
@@ -332,11 +321,30 @@
    "net": 195.28,
    "r": 0.62,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "BAJFINANCE",
+   "side": -1,
+   "qty": 92,
+   "entry": 1086.8,
+   "stop": 1090.0,
+   "target": 1080.4,
+   "entry_time": "10:25",
+   "note": "VWAP loss",
+   "date": "2026-12-29",
+   "exit": 1090.0,
+   "exit_time": "13:30",
+   "reason": "stop",
+   "gross": -334.45,
+   "charges": 82.46,
+   "net": -416.91,
+   "r": -1.416,
+   "mode": "live"
   }
  ],
- "today_net": -1948.0,
+ "today_net": -2365.0,
  "log": [
-  "11:35  SKIP  MARUTI      orb60     ORB60 down: max 3 trades a day",
   "11:40  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day",
   "11:40  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
   "11:55  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
@@ -395,12 +403,34 @@
   "13:05  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
   "13:05  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
   "13:15  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day",
-  "13:25  SKIP  BSE         vwap      VWAP loss: max 3 trades a day"
+  "13:25  SKIP  BSE         vwap      VWAP loss: max 3 trades a day",
+  "13:30  CLOSE BAJFINANCE  stop       @ 1090.00  net Rs -417 [vwap] (charges 82)"
  ],
- "all_trades": 717,
+ "all_trades": 718,
  "all_wins": 370,
- "all_net": -43410.0,
+ "all_net": -43827.0,
  "recent": [
+  {
+   "date": "2026-12-29",
+   "symbol": "BAJFINANCE",
+   "strategy": "vwap",
+   "side": "-1",
+   "qty": "92",
+   "entry_time": "10:25",
+   "entry": "1086.8",
+   "stop": "1090.0",
+   "target": "1080.4",
+   "exit_time": "13:30",
+   "exit": "1090.0",
+   "reason": "stop",
+   "gross": "-334.45",
+   "charges": "82.46",
+   "net": "-416.91",
+   "r": "-1.416",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-29",
    "symbol": "LT",
@@ -904,27 +934,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-28",
-   "symbol": "GRASIM",
-   "strategy": "gap_fade",
-   "side": "1",
-   "qty": "22",
-   "entry_time": "09:30",
-   "entry": "3100.4",
-   "stop": "3078.6",
-   "target": "3124.1",
-   "exit_time": "10:25",
-   "exit": "3124.1",
-   "reason": "target",
-   "gross": "494.01",
-   "charges": "71.39",
-   "net": "422.62",
-   "r": "0.881",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -963,7 +972,7 @@
   "2026-12-23": -2821.0,
   "2026-12-24": -737.0,
   "2026-12-28": -1085.0,
-  "2026-12-29": -1950.0
+  "2026-12-29": -2367.0
  },
  "by_strategy": {
   "orb15": {
@@ -1013,12 +1022,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 1,
-   "today_net": 419,
-   "open": 2,
-   "all_trades": 106,
+   "today_trades": 2,
+   "today_net": 2,
+   "open": 1,
+   "all_trades": 107,
    "all_wins": 41,
-   "all_net": -10013
+   "all_net": -10430
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1330,10 +1339,10 @@
    },
    "vwap": {
     "days": 36,
-    "trades": 106,
-    "net": -10013,
-    "per_trade": -94,
-    "t": -1.81,
+    "trades": 107,
+    "net": -10430,
+    "per_trade": -97,
+    "t": -1.9,
     "drawdown": -11448,
     "passed": 0,
     "of": 7,
@@ -1349,25 +1358,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "106 of 150 trades"
+      "now": "107 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -94 a trade"
+      "now": "Rs -97 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.81"
+      "now": "t = -1.90"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3110 then Rs -6902"
+      "now": "Rs -3110 then Rs -7319"
      },
      {
       "id": "drawdown",
