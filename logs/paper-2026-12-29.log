@@ -186,3 +186,7 @@ NSE's own daily file: latest saved is 2026-12-28
 12:55  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day
 12:55  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day
 12:55  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day
+13:00  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day
+13:05  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day
+13:05  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day
+13:05  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day

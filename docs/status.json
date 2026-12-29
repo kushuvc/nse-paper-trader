@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 12:56 IST",
- "updated_ts": 1798529169,
+ "updated": "2026-12-29 13:06 IST",
+ "updated_ts": 1798529771,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -336,10 +336,6 @@
  ],
  "today_net": -1948.0,
  "log": [
-  "11:25  SKIP  HDFCLIFE    orb30_2r  ORB30 down: max 3 trades a day",
-  "11:25  SKIP  HDFCLIFE    orb60     ORB60 down: max 3 trades a day",
-  "11:25  SKIP  KOTAKBANK   vwap      VWAP loss: max 3 trades a day",
-  "11:25  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day",
   "11:25  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day",
   "11:35  CLOSE ASIANPAINT  stop       @ 2453.65  net Rs -589 [orb30_2r] (charges 65)",
   "11:35  SKIP  MARUTI      orb60     ORB60 down: max 3 trades a day",
@@ -395,7 +391,11 @@
   "12:50  SKIP  SUNPHARMA   vwap      VWAP reclaim: max 3 trades a day",
   "12:55  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
   "12:55  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day",
-  "12:55  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day"
+  "12:55  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day",
+  "13:00  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
+  "13:05  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
+  "13:05  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
+  "13:05  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 717,
  "all_wins": 370,
