@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 12:11 IST",
- "updated_ts": 1798526492,
- "in_session": true,
+ "updated": "2026-12-29 12:15 IST",
+ "updated_ts": 1798526741,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -34,28 +34,6 @@
    "target": 1387.5,
    "entry_time": "10:20",
    "note": "VWAP loss"
-  },
-  "vwap|JIOFIN": {
-   "strategy": "vwap",
-   "symbol": "JIOFIN",
-   "side": -1,
-   "qty": 492,
-   "entry": 203.0,
-   "stop": 203.55,
-   "target": 201.9,
-   "entry_time": "10:20",
-   "note": "VWAP loss"
-  },
-  "orb60|LT": {
-   "strategy": "orb60",
-   "symbol": "LT",
-   "side": -1,
-   "qty": 23,
-   "entry": 4201.3,
-   "stop": 4215.0,
-   "target": 4187.6,
-   "entry_time": "10:20",
-   "note": "ORB60 down"
   },
   "vwap|BAJFINANCE": {
    "strategy": "vwap",
@@ -300,12 +278,50 @@
    "net": -555.18,
    "r": -1.128,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "JIOFIN",
+   "side": -1,
+   "qty": 492,
+   "entry": 203.0,
+   "stop": 203.55,
+   "target": 201.9,
+   "entry_time": "10:20",
+   "note": "VWAP loss",
+   "date": "2026-12-29",
+   "exit": 201.9,
+   "exit_time": "12:15",
+   "reason": "target",
+   "gross": 501.36,
+   "charges": 82.36,
+   "net": 419.0,
+   "r": 1.548,
+   "mode": "live"
+  },
+  {
+   "strategy": "orb60",
+   "symbol": "LT",
+   "side": -1,
+   "qty": 23,
+   "entry": 4201.3,
+   "stop": 4215.0,
+   "target": 4187.6,
+   "entry_time": "10:20",
+   "note": "ORB60 down",
+   "date": "2026-12-29",
+   "exit": 4187.6,
+   "exit_time": "12:15",
+   "reason": "target",
+   "gross": 276.51,
+   "charges": 81.23,
+   "net": 195.28,
+   "r": 0.62,
+   "mode": "live"
   }
  ],
- "today_net": -2562.0,
+ "today_net": -1948.0,
  "log": [
-  "10:40  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
-  "10:40  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day",
   "10:40  SKIP  TCS         orb60     ORB60 up: max 3 trades a day",
   "10:45  SKIP  ASIANPAINT  vwap      VWAP loss: max 3 trades a day",
   "10:45  SKIP  M&M         vwap      VWAP reclaim: max 3 trades a day",
@@ -363,12 +379,56 @@
   "12:10  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
   "12:10  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day",
   "12:10  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day",
-  "12:10  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day"
+  "12:10  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day",
+  "12:15  CLOSE JIOFIN      target     @ 201.90  net Rs +419 [vwap] (charges 82)",
+  "12:15  CLOSE LT          target     @ 4187.60  net Rs +195 [orb60] (charges 81)"
  ],
- "all_trades": 715,
- "all_wins": 368,
- "all_net": -44024.0,
+ "all_trades": 717,
+ "all_wins": 370,
+ "all_net": -43410.0,
  "recent": [
+  {
+   "date": "2026-12-29",
+   "symbol": "LT",
+   "strategy": "orb60",
+   "side": "-1",
+   "qty": "23",
+   "entry_time": "10:20",
+   "entry": "4201.3",
+   "stop": "4215.0",
+   "target": "4187.6",
+   "exit_time": "12:15",
+   "exit": "4187.6",
+   "reason": "target",
+   "gross": "276.51",
+   "charges": "81.23",
+   "net": "195.28",
+   "r": "0.62",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
+  {
+   "date": "2026-12-29",
+   "symbol": "JIOFIN",
+   "strategy": "vwap",
+   "side": "-1",
+   "qty": "492",
+   "entry_time": "10:20",
+   "entry": "203.0",
+   "stop": "203.55",
+   "target": "201.9",
+   "exit_time": "12:15",
+   "exit": "201.9",
+   "reason": "target",
+   "gross": "501.36",
+   "charges": "82.36",
+   "net": "419.0",
+   "r": "1.548",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-29",
    "symbol": "TATACONSUM",
@@ -851,48 +911,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-28",
-   "symbol": "ADANIENT",
-   "strategy": "orb15",
-   "side": "-1",
-   "qty": "29",
-   "entry_time": "09:35",
-   "entry": "2250.4",
-   "stop": "2267.5",
-   "target": "2233.3",
-   "exit_time": "10:20",
-   "exit": "2267.5",
-   "reason": "stop",
-   "gross": "-522.1",
-   "charges": "69.41",
-   "net": "-591.51",
-   "r": "-1.193",
-   "mode": "live",
-   "via": "",
-   "setup": ""
-  },
-  {
-   "date": "2026-12-28",
-   "symbol": "APOLLOHOSP",
-   "strategy": "orb15",
-   "side": "-1",
-   "qty": "10",
-   "entry_time": "09:35",
-   "entry": "9439.0",
-   "stop": "9477.0",
-   "target": "9401.0",
-   "exit_time": "09:50",
-   "exit": "9477.0",
-   "reason": "stop",
-   "gross": "-417.83",
-   "charges": "80.49",
-   "net": "-498.32",
-   "r": "-1.311",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -931,7 +949,7 @@
   "2026-12-23": -2821.0,
   "2026-12-24": -737.0,
   "2026-12-28": -1085.0,
-  "2026-12-29": -2564.0
+  "2026-12-29": -1950.0
  },
  "by_strategy": {
   "orb15": {
@@ -954,12 +972,12 @@
   },
   "orb60": {
    "desc": "first-hour range breakout, stop at mid, 1R",
-   "today_trades": 1,
-   "today_net": 269,
-   "open": 2,
-   "all_trades": 106,
-   "all_wins": 51,
-   "all_net": -10405
+   "today_trades": 2,
+   "today_net": 465,
+   "open": 1,
+   "all_trades": 107,
+   "all_wins": 52,
+   "all_net": -10209
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
@@ -981,12 +999,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 105,
-   "all_wins": 40,
-   "all_net": -10432
+   "today_trades": 1,
+   "today_net": 419,
+   "open": 2,
+   "all_trades": 106,
+   "all_wins": 41,
+   "all_net": -10013
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1133,10 +1151,10 @@
    },
    "orb60": {
     "days": 36,
-    "trades": 106,
-    "net": -10405,
-    "per_trade": -98,
-    "t": -2.4,
+    "trades": 107,
+    "net": -10209,
+    "per_trade": -95,
+    "t": -2.32,
     "drawdown": -13172,
     "passed": 0,
     "of": 7,
@@ -1152,25 +1170,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "106 of 150 trades"
+      "now": "107 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -98 a trade"
+      "now": "Rs -95 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -2.40"
+      "now": "t = -2.32"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3607 then Rs -6797"
+      "now": "Rs -3607 then Rs -6602"
      },
      {
       "id": "drawdown",
@@ -1297,11 +1315,11 @@
     ]
    },
    "vwap": {
-    "days": 35,
-    "trades": 105,
-    "net": -10432,
-    "per_trade": -99,
-    "t": -1.93,
+    "days": 36,
+    "trades": 106,
+    "net": -10013,
+    "per_trade": -94,
+    "t": -1.81,
     "drawdown": -11448,
     "passed": 0,
     "of": 7,
@@ -1311,31 +1329,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "35 of 60 days"
+      "now": "36 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "105 of 150 trades"
+      "now": "106 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -99 a trade"
+      "now": "Rs -94 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.93"
+      "now": "t = -1.81"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -2784 then Rs -7648"
+      "now": "Rs -3110 then Rs -6902"
      },
      {
       "id": "drawdown",

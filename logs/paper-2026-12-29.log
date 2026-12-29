@@ -156,3 +156,14 @@ NSE's own daily file: latest saved is 2026-12-28
 12:10  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day
 12:10  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day
 12:10  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day
+12:15  CLOSE JIOFIN      target     @ 201.90  net Rs +419 [vwap] (charges 82)
+12:15  CLOSE LT          target     @ 4187.60  net Rs +195 [orb60] (charges 81)
+2026-12-29: 13 closed (7 won), 4 still open, net Rs -1948 after charges
+  orb15     3 trades, net Rs -808
+  orb30_2r  2 trades, net Rs -1172
+  orb60     2 trades, net Rs +465
+  gap_go    1 trades, net Rs -555
+  gap_fade  1 trades, net Rs -300
+  vwap      1 trades, net Rs +419
+  trap90    3 trades, net Rs +4
+  learner   0 trades, net Rs +0
