@@ -70,3 +70,13 @@ NSE's own daily file: latest saved is 2026-12-28
 10:00  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day
 10:05  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day
 10:05  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day
+10:20  CLOSE ADANIPORTS  stop       @ 1826.15  net Rs -378 [orb15] (charges 82)
+10:20  OPEN  HCLTECH     SHORT   71 @ 1401.10  stop 1407.95  target 1387.50  [vwap: VWAP loss]
+10:20  OPEN  JIOFIN      SHORT  492 @ 203.00  stop 203.55  target 201.90  [vwap: VWAP loss]
+10:20  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day
+10:20  OPEN  LT          SHORT   23 @ 4201.30  stop 4215.00  target 4187.60  [orb60: ORB60 down]
+10:20  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day
+10:20  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day
+10:20  OPEN  SBIN        SHORT   91 @ 1092.50  stop 1096.80  target 1088.20  [orb60: ORB60 down]
+10:20  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day
+10:20  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day
