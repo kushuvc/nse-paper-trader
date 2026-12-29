@@ -241,3 +241,18 @@ NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
   2026-12-25: no file from NSE (a holiday, or not published yet)
 0 new. 119 days saved, 2026-07-08 to 2026-12-28.
 Latest day, 2026-12-28: 1030 of 2834 shares rose (36.9%), Nifty 50 25,391 (+0.44%), 38% of the money traded was taken for delivery, India VIX 12.95.
+PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
+Learner: model from 94 days of history
+NSE's own daily file: latest saved is 2026-12-28
+17:02  SKIP  AXISBANK    vwap      VWAP reclaim: past square-off
+17:02  SKIP  BHARTIARTL  vwap      VWAP reclaim: past square-off
+17:02  SKIP  SUNPHARMA   vwap      VWAP reclaim: past square-off
+2026-12-29: 20 closed (9 won), 0 still open, net Rs -2088 after charges
+  orb15     3 trades, net Rs -808
+  orb30_2r  3 trades, net Rs -1273
+  orb60     3 trades, net Rs +63
+  gap_go    1 trades, net Rs -555
+  gap_fade  1 trades, net Rs -300
+  vwap      3 trades, net Rs +846
+  trap90    3 trades, net Rs +4
+  learner   3 trades, net Rs -65
