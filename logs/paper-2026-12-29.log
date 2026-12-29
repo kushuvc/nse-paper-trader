@@ -140,3 +140,8 @@ NSE's own daily file: latest saved is 2026-12-28
 11:35  SKIP  MARUTI      orb60     ORB60 down: max 3 trades a day
 11:40  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day
 11:40  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day
+11:55  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day
+12:00  CLOSE TATACONSUM  stop       @ 1088.60  net Rs -555 [gap_go] (charges 46)
+12:00  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day
+12:00  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day
+12:00  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day

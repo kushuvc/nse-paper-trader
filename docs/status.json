@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 11:51 IST",
- "updated_ts": 1798525289,
+ "updated": "2026-12-29 12:01 IST",
+ "updated_ts": 1798525891,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -13,17 +13,6 @@
  ],
  "date": "2026-12-29",
  "open": {
-  "gap_go|TATACONSUM": {
-   "strategy": "gap_go",
-   "symbol": "TATACONSUM",
-   "side": -1,
-   "qty": 40,
-   "entry": 1076.3,
-   "stop": 1088.6,
-   "target": 1051.7,
-   "entry_time": "09:30",
-   "note": "gap -3.3% and go"
-  },
   "orb30_2r|ITC": {
    "strategy": "orb30_2r",
    "symbol": "ITC",
@@ -291,15 +280,30 @@
    "net": -588.65,
    "r": -1.18,
    "mode": "live"
+  },
+  {
+   "strategy": "gap_go",
+   "symbol": "TATACONSUM",
+   "side": -1,
+   "qty": 40,
+   "entry": 1076.3,
+   "stop": 1088.6,
+   "target": 1051.7,
+   "entry_time": "09:30",
+   "note": "gap -3.3% and go",
+   "date": "2026-12-29",
+   "exit": 1088.6,
+   "exit_time": "12:00",
+   "reason": "stop",
+   "gross": -509.32,
+   "charges": 45.86,
+   "net": -555.18,
+   "r": -1.128,
+   "mode": "live"
   }
  ],
- "today_net": -2007.0,
+ "today_net": -2562.0,
  "log": [
-  "10:25  OPEN  BAJFINANCE  SHORT   92 @ 1086.80  stop 1090.00  target 1080.40  [vwap: VWAP loss]",
-  "10:25  OPEN  ETERNAL     SHORT  196 @ 408.80  stop 411.35  target 406.25  [orb60: ORB60 down]",
-  "10:25  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day",
-  "10:25  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:25  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
   "10:30  CLOSE HDFCBANK    stop       @ 855.45  net Rs -583 [orb30_2r] (charges 66)",
   "10:35  SKIP  BSE         vwap      VWAP loss: max 3 trades a day",
@@ -354,12 +358,38 @@
   "11:35  CLOSE ASIANPAINT  stop       @ 2453.65  net Rs -589 [orb30_2r] (charges 65)",
   "11:35  SKIP  MARUTI      orb60     ORB60 down: max 3 trades a day",
   "11:40  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day",
-  "11:40  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day"
+  "11:40  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
+  "11:55  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
+  "12:00  CLOSE TATACONSUM  stop       @ 1088.60  net Rs -555 [gap_go] (charges 46)",
+  "12:00  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
+  "12:00  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
+  "12:00  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day"
  ],
- "all_trades": 714,
+ "all_trades": 715,
  "all_wins": 368,
- "all_net": -43469.0,
+ "all_net": -44024.0,
  "recent": [
+  {
+   "date": "2026-12-29",
+   "symbol": "TATACONSUM",
+   "strategy": "gap_go",
+   "side": "-1",
+   "qty": "40",
+   "entry_time": "09:30",
+   "entry": "1076.3",
+   "stop": "1088.6",
+   "target": "1051.7",
+   "exit_time": "12:00",
+   "exit": "1088.6",
+   "reason": "stop",
+   "gross": "-509.32",
+   "charges": "45.86",
+   "net": "-555.18",
+   "r": "-1.128",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-29",
    "symbol": "ASIANPAINT",
@@ -863,27 +893,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-28",
-   "symbol": "GRASIM",
-   "strategy": "trap90",
-   "side": "1",
-   "qty": "10",
-   "entry_time": "09:30",
-   "entry": "3100.4",
-   "stop": "3053.85",
-   "target": "3105.05",
-   "exit_time": "09:35",
-   "exit": "3105.05",
-   "reason": "target",
-   "gross": "34.09",
-   "charges": "32.91",
-   "net": "1.18",
-   "r": "0.003",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -922,7 +931,7 @@
   "2026-12-23": -2821.0,
   "2026-12-24": -737.0,
   "2026-12-28": -1085.0,
-  "2026-12-29": -2009.0
+  "2026-12-29": -2564.0
  },
  "by_strategy": {
   "orb15": {
@@ -954,12 +963,12 @@
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 1,
-   "all_trades": 75,
+   "today_trades": 1,
+   "today_net": -555,
+   "open": 0,
+   "all_trades": 76,
    "all_wins": 34,
-   "all_net": -170
+   "all_net": -725
   },
   "gap_fade": {
    "desc": "gap >=1% that reverses: target yesterday's close",
@@ -1178,11 +1187,11 @@
     ]
    },
    "gap_go": {
-    "days": 31,
-    "trades": 75,
-    "net": -170,
-    "per_trade": -2,
-    "t": -0.16,
+    "days": 32,
+    "trades": 76,
+    "net": -725,
+    "per_trade": -10,
+    "t": -0.26,
     "drawdown": -3759,
     "passed": 1,
     "of": 7,
@@ -1192,31 +1201,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "31 of 60 days"
+      "now": "32 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "75 of 150 trades"
+      "now": "76 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -2 a trade"
+      "now": "Rs -10 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -0.16"
+      "now": "t = -0.26"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs +871 then Rs -1040"
+      "now": "Rs +1442 then Rs -2167"
      },
      {
       "id": "drawdown",
