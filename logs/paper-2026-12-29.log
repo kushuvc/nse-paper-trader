@@ -80,3 +80,10 @@ NSE's own daily file: latest saved is 2026-12-28
 10:20  OPEN  SBIN        SHORT   91 @ 1092.50  stop 1096.80  target 1088.20  [orb60: ORB60 down]
 10:20  SKIP  SUNPHARMA   orb15     ORB15 up: max 3 trades a day
 10:20  SKIP  SUNPHARMA   orb30_2r  ORB30 up: max 3 trades a day
+10:25  OPEN  BAJFINANCE  SHORT   92 @ 1086.80  stop 1090.00  target 1080.40  [vwap: VWAP loss]
+10:25  OPEN  ETERNAL     SHORT  196 @ 408.80  stop 411.35  target 406.25  [orb60: ORB60 down]
+10:25  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+10:25  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day
+10:25  SKIP  HINDALCO    orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  INFY        vwap      VWAP loss: max 3 trades a day
+10:30  CLOSE HDFCBANK    stop       @ 855.45  net Rs -583 [orb30_2r] (charges 66)
