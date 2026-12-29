@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 14:56 IST",
- "updated_ts": 1798536390,
+ "updated": "2026-12-29 15:06 IST",
+ "updated_ts": 1798536992,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -382,12 +382,6 @@
  ],
  "today_net": -1521.0,
  "log": [
-  "12:20  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day",
-  "12:20  SKIP  HCLTECH     orb30_2r  ORB30 down: max 3 trades a day",
-  "12:20  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day",
-  "12:20  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day",
-  "12:25  SKIP  BAJAJFINSV  orb15     ORB15 down: max 3 trades a day",
-  "12:25  SKIP  BAJAJFINSV  orb30_2r  ORB30 down: max 3 trades a day",
   "12:25  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day",
   "12:25  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
   "12:25  SKIP  TECHM       orb15     ORB15 down: max 3 trades a day",
@@ -441,7 +435,13 @@
   "14:40  SKIP  BHARTIARTL  vwap      VWAP reclaim: after 14:30",
   "14:55  SKIP  AXISBANK    orb30_2r  ORB30 down: after 14:30",
   "14:55  SKIP  AXISBANK    orb60     ORB60 down: after 14:30",
-  "14:55  SKIP  ITC         vwap      VWAP reclaim: after 14:30"
+  "14:55  SKIP  ITC         vwap      VWAP reclaim: after 14:30",
+  "15:00  SKIP  BAJFINANCE  orb15     ORB15 down: after 14:30",
+  "15:00  SKIP  BAJFINANCE  orb30_2r  ORB30 down: after 14:30",
+  "15:00  SKIP  BAJFINANCE  orb60     ORB60 down: after 14:30",
+  "15:00  SKIP  BHARTIARTL  vwap      VWAP loss: after 14:30",
+  "15:00  SKIP  ETERNAL     vwap      VWAP loss: after 14:30",
+  "15:05  SKIP  NESTLEIND   vwap      VWAP loss: after 14:30"
  ],
  "all_trades": 719,
  "all_wins": 371,
