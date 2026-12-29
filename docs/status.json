@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 14:16 IST",
- "updated_ts": 1798533983,
+ "updated": "2026-12-29 14:26 IST",
+ "updated_ts": 1798534585,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -58,6 +58,20 @@
    "stop": 5380.0,
    "target": 5170.0,
    "entry_time": "13:40",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, after 13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market",
+   "score": 0.113
+  },
+  "learner|BAJAJ-AUTO": {
+   "strategy": "learner",
+   "symbol": "BAJAJ-AUTO",
+   "side": -1,
+   "qty": 3,
+   "entry": 10398.0,
+   "stop": 10560.0,
+   "target": 10074.0,
+   "entry_time": "14:20",
    "note": "ORB30 down",
    "via": "orb30_2r",
    "setup": "short, after 13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market",
@@ -368,12 +382,6 @@
  ],
  "today_net": -1521.0,
  "log": [
-  "12:05  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
-  "12:05  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
-  "12:10  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
-  "12:10  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
-  "12:10  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day",
-  "12:10  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day",
   "12:10  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day",
   "12:15  CLOSE JIOFIN      target     @ 201.90  net Rs +419 [vwap] (charges 82)",
   "12:15  CLOSE LT          target     @ 4187.60  net Rs +195 [orb60] (charges 81)",
@@ -427,7 +435,13 @@
   "14:10  SKIP  TATASTEEL   vwap      VWAP loss: max 3 trades a day",
   "14:15  SKIP  ITC         vwap      VWAP loss: max 3 trades a day",
   "14:15  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
-  "14:15  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day"
+  "14:15  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day",
+  "14:20  SKIP  BAJAJ-AUTO  orb15     ORB15 down: max 3 trades a day",
+  "14:20  OPEN  BAJAJ-AUTO  SHORT    3 @ 10398.00  stop 10560.00  target 10074.00  [learner via orb30_2r, expects +0.11R: short, after 13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market]",
+  "14:20  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day",
+  "14:20  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day",
+  "14:20  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
+  "14:20  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 719,
  "all_wins": 371,

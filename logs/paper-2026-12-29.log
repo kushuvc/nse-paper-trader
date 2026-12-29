@@ -204,3 +204,9 @@ NSE's own daily file: latest saved is 2026-12-28
 14:15  SKIP  ITC         vwap      VWAP loss: max 3 trades a day
 14:15  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day
 14:15  SKIP  RELIANCE    vwap      VWAP loss: max 3 trades a day
+14:20  SKIP  BAJAJ-AUTO  orb15     ORB15 down: max 3 trades a day
+14:20  OPEN  BAJAJ-AUTO  SHORT    3 @ 10398.00  stop 10560.00  target 10074.00  [learner via orb30_2r, expects +0.11R: short, after 13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market]
+14:20  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: max 3 trades a day
+14:20  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day
+14:20  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day
+14:20  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day
