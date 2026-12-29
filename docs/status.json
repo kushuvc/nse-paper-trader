@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 13:36 IST",
- "updated_ts": 1798531576,
+ "updated": "2026-12-29 13:46 IST",
+ "updated_ts": 1798532178,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -23,17 +23,6 @@
    "target": 305.2,
    "entry_time": "09:50",
    "note": "ORB30 up"
-  },
-  "vwap|HCLTECH": {
-   "strategy": "vwap",
-   "symbol": "HCLTECH",
-   "side": -1,
-   "qty": 71,
-   "entry": 1401.1,
-   "stop": 1407.95,
-   "target": 1387.5,
-   "entry_time": "10:20",
-   "note": "VWAP loss"
   },
   "orb60|ETERNAL": {
    "strategy": "orb60",
@@ -59,6 +48,20 @@
    "via": "orb30_2r",
    "setup": "short, 10:30-13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market",
    "score": 0.078
+  },
+  "learner|INDIGO": {
+   "strategy": "learner",
+   "symbol": "INDIGO",
+   "side": -1,
+   "qty": 7,
+   "entry": 5310.0,
+   "stop": 5380.0,
+   "target": 5170.0,
+   "entry_time": "13:40",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, after 13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market",
+   "score": 0.113
   }
  },
  "closed": [
@@ -341,14 +344,30 @@
    "net": -416.91,
    "r": -1.416,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "HCLTECH",
+   "side": -1,
+   "qty": 71,
+   "entry": 1401.1,
+   "stop": 1407.95,
+   "target": 1387.5,
+   "entry_time": "10:20",
+   "note": "VWAP loss",
+   "date": "2026-12-29",
+   "exit": 1387.5,
+   "exit_time": "13:45",
+   "reason": "target",
+   "gross": 926.0,
+   "charges": 82.19,
+   "net": 843.81,
+   "r": 1.735,
+   "mode": "live"
   }
  ],
- "today_net": -2365.0,
+ "today_net": -1521.0,
  "log": [
-  "11:40  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day",
-  "11:40  SKIP  TECHM       vwap      VWAP loss: max 3 trades a day",
-  "11:55  SKIP  AXISBANK    vwap      VWAP reclaim: max 3 trades a day",
-  "12:00  CLOSE TATACONSUM  stop       @ 1088.60  net Rs -555 [gap_go] (charges 46)",
   "12:00  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
   "12:00  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
   "12:00  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
@@ -404,12 +423,37 @@
   "13:05  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
   "13:15  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day",
   "13:25  SKIP  BSE         vwap      VWAP loss: max 3 trades a day",
-  "13:30  CLOSE BAJFINANCE  stop       @ 1090.00  net Rs -417 [vwap] (charges 82)"
+  "13:30  CLOSE BAJFINANCE  stop       @ 1090.00  net Rs -417 [vwap] (charges 82)",
+  "13:40  OPEN  INDIGO      SHORT    7 @ 5310.00  stop 5380.00  target 5170.00  [learner via orb30_2r, expects +0.11R: short, after 13:00, with market, against gap, wide stop, after usual delivery, with yesterday's market]",
+  "13:40  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day",
+  "13:40  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
+  "13:45  CLOSE HCLTECH     target     @ 1387.50  net Rs +844 [vwap] (charges 82)"
  ],
- "all_trades": 718,
- "all_wins": 370,
- "all_net": -43827.0,
+ "all_trades": 719,
+ "all_wins": 371,
+ "all_net": -42983.0,
  "recent": [
+  {
+   "date": "2026-12-29",
+   "symbol": "HCLTECH",
+   "strategy": "vwap",
+   "side": "-1",
+   "qty": "71",
+   "entry_time": "10:20",
+   "entry": "1401.1",
+   "stop": "1407.95",
+   "target": "1387.5",
+   "exit_time": "13:45",
+   "exit": "1387.5",
+   "reason": "target",
+   "gross": "926.0",
+   "charges": "82.19",
+   "net": "843.81",
+   "r": "1.735",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-29",
    "symbol": "BAJFINANCE",
@@ -913,27 +957,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-28",
-   "symbol": "DRREDDY",
-   "strategy": "vwap",
-   "side": "1",
-   "qty": "74",
-   "entry_time": "10:20",
-   "entry": "1349.9",
-   "stop": "1344.05",
-   "target": "1361.5",
-   "exit_time": "10:35",
-   "exit": "1344.05",
-   "reason": "stop",
-   "gross": "-472.77",
-   "charges": "82.28",
-   "net": "-555.05",
-   "r": "-1.282",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -972,7 +995,7 @@
   "2026-12-23": -2821.0,
   "2026-12-24": -737.0,
   "2026-12-28": -1085.0,
-  "2026-12-29": -2367.0
+  "2026-12-29": -1523.0
  },
  "by_strategy": {
   "orb15": {
@@ -1022,12 +1045,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 2,
-   "today_net": 2,
-   "open": 1,
-   "all_trades": 107,
-   "all_wins": 41,
-   "all_net": -10430
+   "today_trades": 3,
+   "today_net": 846,
+   "open": 0,
+   "all_trades": 108,
+   "all_wins": 42,
+   "all_net": -9586
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1339,10 +1362,10 @@
    },
    "vwap": {
     "days": 36,
-    "trades": 107,
-    "net": -10430,
-    "per_trade": -97,
-    "t": -1.9,
+    "trades": 108,
+    "net": -9586,
+    "per_trade": -89,
+    "t": -1.76,
     "drawdown": -11448,
     "passed": 0,
     "of": 7,
@@ -1358,25 +1381,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "107 of 150 trades"
+      "now": "108 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -97 a trade"
+      "now": "Rs -89 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.90"
+      "now": "t = -1.76"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3110 then Rs -7319"
+      "now": "Rs -3462 then Rs -6124"
      },
      {
       "id": "drawdown",
