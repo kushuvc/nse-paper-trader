@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 14:36 IST",
- "updated_ts": 1798535186,
+ "updated": "2026-12-29 14:46 IST",
+ "updated_ts": 1798535788,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -382,7 +382,6 @@
  ],
  "today_net": -1521.0,
  "log": [
-  "12:15  CLOSE JIOFIN      target     @ 201.90  net Rs +419 [vwap] (charges 82)",
   "12:15  CLOSE LT          target     @ 4187.60  net Rs +195 [orb60] (charges 81)",
   "12:20  SKIP  EICHERMOT   orb30_2r  ORB30 down: max 3 trades a day",
   "12:20  SKIP  EICHERMOT   orb60     ORB60 down: max 3 trades a day",
@@ -441,7 +440,8 @@
   "14:20  SKIP  BAJAJ-AUTO  orb60     ORB60 down: max 3 trades a day",
   "14:20  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
   "14:20  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day",
-  "14:35  SKIP  ETERNAL     vwap      VWAP loss: after 14:30"
+  "14:35  SKIP  ETERNAL     vwap      VWAP loss: after 14:30",
+  "14:40  SKIP  BHARTIARTL  vwap      VWAP reclaim: after 14:30"
  ],
  "all_trades": 719,
  "all_wins": 371,
