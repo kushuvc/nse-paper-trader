@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 10:01 IST",
- "updated_ts": 1798518673,
+ "updated": "2026-12-29 10:11 IST",
+ "updated_ts": 1798519274,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -184,8 +184,6 @@
  ],
  "today_net": -116.0,
  "log": [
-  "09:30  OPEN  APOLLOHOSP  BUY      3 @ 9495.50  stop 9353.05  target 9509.75  [trap90: tiny target, wide stop]",
-  "09:30  SKIP  AXISBANK    trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  BAJAJ-AUTO  trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  DRREDDY     trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day",
@@ -243,7 +241,9 @@
   "10:00  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day",
   "10:00  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day",
   "10:00  SKIP  MARUTI      orb30_2r  ORB30 up: max 3 trades a day",
-  "10:00  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day"
+  "10:00  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
+  "10:05  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day",
+  "10:05  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day"
  ],
  "all_trades": 709,
  "all_wins": 367,
