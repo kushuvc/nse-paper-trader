@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 15:16 IST",
- "updated_ts": 1798537593,
- "in_session": true,
+ "updated": "2026-12-29 15:20 IST",
+ "updated_ts": 1798537844,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -426,7 +426,6 @@
  ],
  "today_net": -2088.0,
  "log": [
-  "12:30  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
   "12:30  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
   "12:30  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day",
   "12:30  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
@@ -485,7 +484,8 @@
   "15:15  CLOSE ETERNAL     square-off @ 410.30  net Rs -402 [orb60] (charges 75)",
   "15:15  CLOSE ITC         square-off @ 298.15  net Rs -101 [orb30_2r] (charges 46)",
   "15:15  CLOSE INDIGO      square-off @ 5300.00  net Rs +16 [learner] (charges 39)",
-  "15:15  CLOSE KOTAKBANK   square-off @ 513.65  net Rs -71 [learner] (charges 46)"
+  "15:15  CLOSE KOTAKBANK   square-off @ 513.65  net Rs -71 [learner] (charges 46)",
+  "15:20  SKIP  HINDUNILVR  vwap      VWAP reclaim: past square-off"
  ],
  "all_trades": 724,
  "all_wins": 372,
