@@ -154,3 +154,10 @@ NSE's own daily file: latest saved is 2026-12-29
 11:10  SKIP  HDFCLIFE    vwap      VWAP reclaim: max 3 trades a day
 11:10  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day
 11:10  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day
+11:15  CLOSE APOLLOHOSP  stop       @ 9491.75  net Rs -536 [orb15] (charges 71)
+11:15  CLOSE CIPLA       stop       @ 1513.00  net Rs -601 [vwap] (charges 73)
+11:15  CLOSE KOTAKBANK   stop       @ 520.40  net Rs -591 [orb60] (charges 66)
+11:20  CLOSE BAJFINANCE  stop       @ 1093.75  net Rs -549 [orb15] (charges 44)
+11:20  SKIP  LT          orb60     ORB60 down: max 3 trades a day
+11:20  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day
+11:20  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day
