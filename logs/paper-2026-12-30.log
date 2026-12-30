@@ -217,3 +217,9 @@ NSE's own daily file: latest saved is 2026-12-29
 13:05  SKIP  POWERGRID   learner   via orb60 (expects +0.07R): already holding this stock
 13:05  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day
 13:05  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day
+13:10  OPEN  CIPLA       SHORT   21 @ 1506.40  stop 1529.45  target 1460.40  [learner via orb30_2r, expects +0.06R: short, after 13:00, with market, no gap, wide stop, after usual delivery, with yesterday's market]
+13:10  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day
+13:10  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day
+13:10  OPEN  RELIANCE    SHORT   37 @ 1218.60  stop 1231.85  target 1192.20  [learner via orb30_2r, expects +0.06R: short, after 13:00, with market, no gap, wide stop, after usual delivery, with yesterday's market]
+13:10  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day
+13:10  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day
