@@ -176,3 +176,10 @@ NSE's own daily file: latest saved is 2026-12-29
 11:50  SKIP  BEL         vwap      VWAP reclaim: max 3 trades a day
 11:50  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day
 11:50  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day
+11:55  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day
+11:55  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day
+11:55  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day
+11:55  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day
+11:55  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day
+11:55  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day
+12:00  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day

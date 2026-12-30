@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 11:51 IST",
- "updated_ts": 1798611690,
+ "updated": "2026-12-30 12:01 IST",
+ "updated_ts": 1798612291,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -322,13 +322,6 @@
  ],
  "today_net": -4159.0,
  "log": [
-  "10:25  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day",
-  "10:25  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day",
-  "10:25  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day",
-  "10:25  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day",
-  "10:30  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
-  "10:30  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:30  CLOSE MAXHEALTH   stop       @ 1108.55  net Rs -464 [vwap] (charges 82)",
   "10:35  OPEN  CIPLA       BUY     48 @ 1523.40  stop 1513.00  target 1544.20  [vwap: VWAP reclaim]",
   "10:35  SKIP  HDFCBANK    orb60     ORB60 down: max 3 trades a day",
   "10:35  SKIP  JIOFIN      orb15     ORB15 down: max 3 trades a day",
@@ -381,7 +374,14 @@
   "11:45  CLOSE HINDALCO    target     @ 891.05  net Rs +387 [orb60] (charges 78)",
   "11:50  SKIP  BEL         vwap      VWAP reclaim: max 3 trades a day",
   "11:50  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
-  "11:50  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day"
+  "11:50  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
+  "11:55  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day",
+  "11:55  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day",
+  "11:55  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
+  "11:55  SKIP  TATASTEEL   orb15     ORB15 down: max 3 trades a day",
+  "11:55  SKIP  TATASTEEL   orb30_2r  ORB30 down: max 3 trades a day",
+  "11:55  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day",
+  "12:00  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 737,
  "all_wins": 376,
