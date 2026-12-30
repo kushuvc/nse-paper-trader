@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 11:21 IST",
- "updated_ts": 1798609884,
+ "updated": "2026-12-30 11:31 IST",
+ "updated_ts": 1798610486,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -304,14 +304,6 @@
  ],
  "today_net": -4021.0,
  "log": [
-  "10:00  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:00  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
-  "10:05  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
-  "10:10  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day",
-  "10:15  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day",
-  "10:15  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  OPEN  AXISBANK    BUY     57 @ 1411.20  stop 1402.55  target 1419.85  [orb60: ORB60 up]",
-  "10:20  OPEN  HINDALCO    SHORT   98 @ 896.15  stop 901.25  target 891.05  [orb60: ORB60 down]",
   "10:20  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  OPEN  KOTAKBANK   BUY    119 @ 524.60  stop 520.40  target 528.75  [orb60: ORB60 up]",
   "10:20  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day",
@@ -363,7 +355,15 @@
   "11:20  CLOSE BAJFINANCE  stop       @ 1093.75  net Rs -549 [orb15] (charges 44)",
   "11:20  SKIP  LT          orb60     ORB60 down: max 3 trades a day",
   "11:20  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
-  "11:20  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day"
+  "11:20  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
+  "11:25  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day",
+  "11:25  SKIP  HCLTECH     orb30_2r  ORB30 down: max 3 trades a day",
+  "11:25  SKIP  HCLTECH     orb60     ORB60 down: max 3 trades a day",
+  "11:25  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
+  "11:30  SKIP  ETERNAL     vwap      VWAP reclaim: max 3 trades a day",
+  "11:30  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day",
+  "11:30  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day",
+  "11:30  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 735,
  "all_wins": 375,
