@@ -88,3 +88,18 @@ NSE's own daily file: latest saved is 2026-12-29
 09:50  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day
 09:50  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day
 09:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day
+09:55  SKIP  ADANIPORTS  orb30_2r  ORB30 up: max 3 trades a day
+09:55  CLOSE BSE         stop       @ 4190.90  net Rs -592 [orb15] (charges 67)
+09:55  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day
+09:55  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day
+09:55  SKIP  GRASIM      orb15     ORB15 up: max 3 trades a day
+09:55  SKIP  GRASIM      orb30_2r  ORB30 up: max 3 trades a day
+09:55  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day
+09:55  SKIP  M&M         orb15     ORB15 up: max 3 trades a day
+09:55  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day
+09:55  SKIP  NESTLEIND   orb30_2r  ORB30 up: max 3 trades a day
+09:55  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day
+10:00  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day
+10:00  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day
+10:00  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
