@@ -234,3 +234,9 @@ NSE's own daily file: latest saved is 2026-12-29
 14:15  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day
 14:30  SKIP  ETERNAL     vwap      VWAP reclaim: max 3 trades a day
 14:50  SKIP  HCLTECH     vwap      VWAP loss: after 14:30
+15:00  SKIP  BAJAJ-AUTO  orb15     ORB15 down: after 14:30
+15:00  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 down: after 14:30
+15:00  SKIP  BAJAJ-AUTO  orb60     ORB60 down: after 14:30
+15:05  SKIP  ADANIPORTS  orb60     ORB60 down: after 14:30
+15:05  SKIP  HDFCLIFE    orb30_2r  ORB30 down: after 14:30
+15:05  SKIP  HDFCLIFE    orb60     ORB60 down: after 14:30
