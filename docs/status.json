@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 10:41 IST",
- "updated_ts": 1798607477,
+ "updated": "2026-12-30 10:51 IST",
+ "updated_ts": 1798608079,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -250,12 +250,6 @@
  ],
  "today_net": -812.0,
  "log": [
-  "09:40  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day",
-  "09:40  CLOSE HCLTECH     target     @ 1419.20  net Rs +242 [gap_go] (charges 82)",
-  "09:40  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
-  "09:45  SKIP  BAJAJFINSV  orb15     ORB15 up: max 3 trades a day",
-  "09:45  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day",
   "09:45  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
   "09:45  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day",
   "09:50  OPEN  BAJFINANCE  BUY     16 @ 1113.40  stop 1083.00  target 1174.20  [orb30_2r: ORB30 up]",
@@ -309,7 +303,13 @@
   "10:35  SKIP  RELIANCE    vwap      VWAP reclaim: max 3 trades a day",
   "10:40  SKIP  BSE         orb30_2r  ORB30 down: max 3 trades a day",
   "10:40  SKIP  BSE         orb60     ORB60 down: max 3 trades a day",
-  "10:40  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day"
+  "10:40  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
+  "10:45  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
+  "10:45  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day",
+  "10:45  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day",
+  "10:50  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day",
+  "10:50  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:50  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 729,
  "all_wins": 375,
