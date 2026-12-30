@@ -76,3 +76,15 @@ NSE's own daily file: latest saved is 2026-12-29
 09:40  CLOSE HCLTECH     target     @ 1419.20  net Rs +242 [gap_go] (charges 82)
 09:40  SKIP  LT          orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  BAJAJFINSV  orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  BAJFINANCE  BUY     16 @ 1113.40  stop 1083.00  target 1174.20  [orb30_2r: ORB30 up]
+09:50  OPEN  BAJAJFINSV  BUY      9 @ 1868.50  stop 1816.50  target 1972.50  [orb30_2r: ORB30 up]
+09:50  SKIP  INDIGO      orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  INDIGO      BUY      5 @ 5438.00  stop 5347.50  target 5619.00  [orb30_2r: ORB30 up]
+09:50  SKIP  MARUTI      orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day

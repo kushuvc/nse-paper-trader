@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 09:41 IST",
- "updated_ts": 1798603866,
+ "updated": "2026-12-30 09:51 IST",
+ "updated_ts": 1798604468,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -67,6 +67,39 @@
    "target": 1119.45,
    "entry_time": "09:35",
    "note": "ORB15 up"
+  },
+  "orb30_2r|BAJFINANCE": {
+   "strategy": "orb30_2r",
+   "symbol": "BAJFINANCE",
+   "side": 1,
+   "qty": 16,
+   "entry": 1113.4,
+   "stop": 1083.0,
+   "target": 1174.2,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "orb30_2r|BAJAJFINSV": {
+   "strategy": "orb30_2r",
+   "symbol": "BAJAJFINSV",
+   "side": 1,
+   "qty": 9,
+   "entry": 1868.5,
+   "stop": 1816.5,
+   "target": 1972.5,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
+  },
+  "orb30_2r|INDIGO": {
+   "strategy": "orb30_2r",
+   "symbol": "INDIGO",
+   "side": 1,
+   "qty": 5,
+   "entry": 5438.0,
+   "stop": 5347.5,
+   "target": 5619.0,
+   "entry_time": "09:50",
+   "note": "ORB30 up"
   }
  },
  "closed": [
@@ -133,18 +166,6 @@
  ],
  "today_net": 244.0,
  "log": [
-  "09:30  SKIP  BHARTIARTL  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  CIPLA       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  COALINDIA   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  DRREDDY     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ETERNAL     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  GRASIM      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  HCLTECH     BUY     70 @ 1414.00  stop 1411.40  target 1419.20  [gap_go: gap +1.4% and go]",
-  "09:30  SKIP  HCLTECH     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  HDFCLIFE    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  HINDUNILVR  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ICICIBANK   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  ITC         trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  INDIGO      trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  JSWSTEEL    trap90    tiny target, wide stop: max 3 trades a day",
@@ -192,7 +213,19 @@
   "09:40  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day",
   "09:40  CLOSE HCLTECH     target     @ 1419.20  net Rs +242 [gap_go] (charges 82)",
   "09:40  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day"
+  "09:40  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  BAJAJFINSV  orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
+  "09:45  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  BAJFINANCE  BUY     16 @ 1113.40  stop 1083.00  target 1174.20  [orb30_2r: ORB30 up]",
+  "09:50  OPEN  BAJAJFINSV  BUY      9 @ 1868.50  stop 1816.50  target 1972.50  [orb30_2r: ORB30 up]",
+  "09:50  SKIP  INDIGO      orb15     ORB15 up: max 3 trades a day",
+  "09:50  OPEN  INDIGO      BUY      5 @ 5438.00  stop 5347.50  target 5619.00  [orb30_2r: ORB30 up]",
+  "09:50  SKIP  MARUTI      orb30_2r  ORB30 up: max 3 trades a day",
+  "09:50  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
+  "09:50  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
+  "09:50  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 727,
  "all_wins": 375,
@@ -777,7 +810,7 @@
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 108,
    "all_wins": 49,
    "all_net": -7162
