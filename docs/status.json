@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 12:36 IST",
- "updated_ts": 1798614375,
+ "updated": "2026-12-30 12:46 IST",
+ "updated_ts": 1798614976,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -43,17 +43,6 @@
    "entry": 1868.5,
    "stop": 1816.5,
    "target": 1972.5,
-   "entry_time": "09:50",
-   "note": "ORB30 up"
-  },
-  "orb30_2r|INDIGO": {
-   "strategy": "orb30_2r",
-   "symbol": "INDIGO",
-   "side": 1,
-   "qty": 5,
-   "entry": 5438.0,
-   "stop": 5347.5,
-   "target": 5619.0,
    "entry_time": "09:50",
    "note": "ORB30 up"
   }
@@ -318,15 +307,30 @@
    "net": 386.65,
    "r": 0.774,
    "mode": "live"
+  },
+  {
+   "strategy": "orb30_2r",
+   "symbol": "INDIGO",
+   "side": 1,
+   "qty": 5,
+   "entry": 5438.0,
+   "stop": 5347.5,
+   "target": 5619.0,
+   "entry_time": "09:50",
+   "note": "ORB30 up",
+   "date": "2026-12-30",
+   "exit": 5347.5,
+   "exit_time": "12:40",
+   "reason": "stop",
+   "gross": -463.29,
+   "charges": 28.54,
+   "net": -491.83,
+   "r": -1.087,
+   "mode": "live"
   }
  ],
- "today_net": -4159.0,
+ "today_net": -4651.0,
  "log": [
-  "11:00  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day",
-  "11:00  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
-  "11:05  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day",
-  "11:05  SKIP  DRREDDY     orb60     ORB60 down: max 3 trades a day",
-  "11:05  CLOSE ICICIBANK   stop       @ 1649.00  net Rs -332 [vwap] (charges 82)",
   "11:05  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
   "11:05  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day",
   "11:05  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
@@ -381,12 +385,38 @@
   "12:25  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day",
   "12:25  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
   "12:35  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day",
-  "12:35  SKIP  BEL         orb60     ORB60 down: max 3 trades a day"
+  "12:35  SKIP  BEL         orb60     ORB60 down: max 3 trades a day",
+  "12:40  SKIP  COALINDIA   orb30_2r  ORB30 down: max 3 trades a day",
+  "12:40  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day",
+  "12:40  CLOSE INDIGO      stop       @ 5347.50  net Rs -492 [orb30_2r] (charges 29)",
+  "12:40  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
+  "12:40  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day"
  ],
- "all_trades": 737,
+ "all_trades": 738,
  "all_wins": 376,
- "all_net": -47710.0,
+ "all_net": -48201.0,
  "recent": [
+  {
+   "date": "2026-12-30",
+   "symbol": "INDIGO",
+   "strategy": "orb30_2r",
+   "side": "1",
+   "qty": "5",
+   "entry_time": "09:50",
+   "entry": "5438.0",
+   "stop": "5347.5",
+   "target": "5619.0",
+   "exit_time": "12:40",
+   "exit": "5347.5",
+   "reason": "stop",
+   "gross": "-463.29",
+   "charges": "28.54",
+   "net": "-491.83",
+   "r": "-1.087",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-30",
    "symbol": "HINDALCO",
@@ -890,27 +920,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-29",
-   "symbol": "SBIN",
-   "strategy": "orb60",
-   "side": "-1",
-   "qty": "91",
-   "entry_time": "10:20",
-   "entry": "1092.5",
-   "stop": "1096.8",
-   "target": "1088.2",
-   "exit_time": "11:10",
-   "exit": "1088.2",
-   "reason": "target",
-   "gross": "351.61",
-   "charges": "82.21",
-   "net": "269.4",
-   "r": "0.688",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -950,7 +959,7 @@
   "2026-12-24": -737.0,
   "2026-12-28": -1085.0,
   "2026-12-29": -2091.0,
-  "2026-12-30": -4159.0
+  "2026-12-30": -4651.0
  },
  "by_strategy": {
   "orb15": {
@@ -964,12 +973,12 @@
   },
   "orb30_2r": {
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 3,
-   "all_trades": 108,
+   "today_trades": 1,
+   "today_net": -492,
+   "open": 2,
+   "all_trades": 109,
    "all_wins": 49,
-   "all_net": -7162
+   "all_net": -7654
   },
   "orb60": {
    "desc": "first-hour range breakout, stop at mid, 1R",
@@ -1096,12 +1105,12 @@
     ]
    },
    "orb30_2r": {
-    "days": 36,
-    "trades": 108,
-    "net": -7162,
-    "per_trade": -66,
-    "t": -1.81,
-    "drawdown": -8427,
+    "days": 37,
+    "trades": 109,
+    "net": -7654,
+    "per_trade": -70,
+    "t": -1.92,
+    "drawdown": -8840,
     "passed": 1,
     "of": 7,
     "ready": false,
@@ -1110,37 +1119,37 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "36 of 60 days"
+      "now": "37 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "108 of 150 trades"
+      "now": "109 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -66 a trade"
+      "now": "Rs -70 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.81"
+      "now": "t = -1.92"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3941 then Rs -3221"
+      "now": "Rs -3941 then Rs -3713"
      },
      {
       "id": "drawdown",
       "need": "Worst losing run under Rs 10,000",
       "ok": true,
-      "now": "Rs -8427"
+      "now": "Rs -8840"
      },
      {
       "id": "history",

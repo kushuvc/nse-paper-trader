@@ -200,3 +200,8 @@ NSE's own daily file: latest saved is 2026-12-29
 12:25  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day
 12:35  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day
 12:35  SKIP  BEL         orb60     ORB60 down: max 3 trades a day
+12:40  SKIP  COALINDIA   orb30_2r  ORB30 down: max 3 trades a day
+12:40  SKIP  COALINDIA   orb60     ORB60 down: max 3 trades a day
+12:40  CLOSE INDIGO      stop       @ 5347.50  net Rs -492 [orb30_2r] (charges 29)
+12:40  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day
+12:40  SKIP  TECHM       vwap      VWAP reclaim: max 3 trades a day
