@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 10:21 IST",
- "updated_ts": 1798606274,
+ "updated": "2026-12-30 10:31 IST",
+ "updated_ts": 1798606875,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -122,6 +122,17 @@
    "target": 528.75,
    "entry_time": "10:20",
    "note": "ORB60 up"
+  },
+  "vwap|ICICIBANK": {
+   "strategy": "vwap",
+   "symbol": "ICICIBANK",
+   "side": 1,
+   "qty": 60,
+   "entry": 1652.5,
+   "stop": 1649.0,
+   "target": 1659.5,
+   "entry_time": "10:25",
+   "note": "VWAP reclaim"
   }
  },
  "closed": [
@@ -204,19 +215,30 @@
    "net": -591.62,
    "r": -1.184,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "MAXHEALTH",
+   "side": 1,
+   "qty": 89,
+   "entry": 1112.4,
+   "stop": 1108.55,
+   "target": 1120.0,
+   "entry_time": "10:25",
+   "note": "VWAP reclaim",
+   "date": "2026-12-30",
+   "exit": 1108.55,
+   "exit_time": "10:30",
+   "reason": "stop",
+   "gross": -382.18,
+   "charges": 81.99,
+   "net": -464.17,
+   "r": -1.355,
+   "mode": "live"
   }
  ],
- "today_net": -347.0,
+ "today_net": -812.0,
  "log": [
-  "09:35  CLOSE APOLLOHOSP  target     @ 9548.30  net Rs +1 [trap90] (charges 30)",
-  "09:35  OPEN  APOLLOHOSP  BUY      7 @ 9554.50  stop 9491.75  target 9617.25  [orb15: ORB15 up]",
-  "09:35  OPEN  BSE         BUY     15 @ 4224.20  stop 4190.90  target 4257.50  [orb15: ORB15 up]",
-  "09:35  OPEN  BAJFINANCE  BUY     38 @ 1106.60  stop 1093.75  target 1119.45  [orb15: ORB15 up]",
-  "09:35  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  CIPLA       orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  DRREDDY     orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day",
   "09:35  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day",
   "09:35  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day",
   "09:35  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day",
@@ -267,12 +289,42 @@
   "10:20  OPEN  KOTAKBANK   BUY    119 @ 524.60  stop 520.40  target 528.75  [orb60: ORB60 up]",
   "10:20  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day",
   "10:20  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
-  "10:20  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day"
+  "10:20  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day",
+  "10:25  OPEN  ICICIBANK   BUY     60 @ 1652.50  stop 1649.00  target 1659.50  [vwap: VWAP reclaim]",
+  "10:25  OPEN  MAXHEALTH   BUY     89 @ 1112.40  stop 1108.55  target 1120.00  [vwap: VWAP reclaim]",
+  "10:25  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day",
+  "10:25  SKIP  SHRIRAMFIN  orb15     ORB15 down: max 3 trades a day",
+  "10:25  SKIP  SHRIRAMFIN  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:25  SKIP  SHRIRAMFIN  orb60     ORB60 down: max 3 trades a day",
+  "10:30  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
+  "10:30  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:30  CLOSE MAXHEALTH   stop       @ 1108.55  net Rs -464 [vwap] (charges 82)"
  ],
- "all_trades": 728,
+ "all_trades": 729,
  "all_wins": 375,
- "all_net": -43898.0,
+ "all_net": -44362.0,
  "recent": [
+  {
+   "date": "2026-12-30",
+   "symbol": "MAXHEALTH",
+   "strategy": "vwap",
+   "side": "1",
+   "qty": "89",
+   "entry_time": "10:25",
+   "entry": "1112.4",
+   "stop": "1108.55",
+   "target": "1120.0",
+   "exit_time": "10:30",
+   "exit": "1108.55",
+   "reason": "stop",
+   "gross": "-382.18",
+   "charges": "81.99",
+   "net": "-464.17",
+   "r": "-1.355",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2026-12-30",
    "symbol": "BSE",
@@ -776,27 +828,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-28",
-   "symbol": "TATACONSUM",
-   "strategy": "gap_go",
-   "side": "-1",
-   "qty": "58",
-   "entry_time": "09:30",
-   "entry": "1130.8",
-   "stop": "1139.35",
-   "target": "1113.8",
-   "exit_time": "15:15",
-   "exit": "1118.6",
-   "reason": "square-off",
-   "gross": "681.51",
-   "charges": "69.25",
-   "net": "612.26",
-   "r": "1.235",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -836,7 +867,7 @@
   "2026-12-24": -737.0,
   "2026-12-28": -1085.0,
   "2026-12-29": -2091.0,
-  "2026-12-30": -348.0
+  "2026-12-30": -812.0
  },
  "by_strategy": {
   "orb15": {
@@ -886,12 +917,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 0,
-   "today_net": 0,
-   "open": 0,
-   "all_trades": 108,
+   "today_trades": 1,
+   "today_net": -464,
+   "open": 1,
+   "all_trades": 109,
    "all_wins": 42,
-   "all_net": -9586
+   "all_net": -10050
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1202,11 +1233,11 @@
     ]
    },
    "vwap": {
-    "days": 36,
-    "trades": 108,
-    "net": -9586,
-    "per_trade": -89,
-    "t": -1.76,
+    "days": 37,
+    "trades": 109,
+    "net": -10050,
+    "per_trade": -92,
+    "t": -1.85,
     "drawdown": -11448,
     "passed": 0,
     "of": 7,
@@ -1216,31 +1247,31 @@
       "id": "days",
       "need": "60+ days of paper trading",
       "ok": false,
-      "now": "36 of 60 days"
+      "now": "37 of 60 days"
      },
      {
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "108 of 150 trades"
+      "now": "109 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -89 a trade"
+      "now": "Rs -92 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -1.76"
+      "now": "t = -1.85"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3462 then Rs -6124"
+      "now": "Rs -3462 then Rs -6588"
      },
      {
       "id": "drawdown",
