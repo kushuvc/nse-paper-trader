@@ -184,3 +184,20 @@ NSE's own daily file: latest saved is 2026-12-29
 11:55  SKIP  TATASTEEL   orb60     ORB60 down: max 3 trades a day
 12:00  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day
 12:05  SKIP  M&M         orb60     ORB60 down: max 3 trades a day
+12:15  SKIP  ASIANPAINT  orb15     ORB15 down: max 3 trades a day
+12:15  SKIP  ASIANPAINT  orb30_2r  ORB30 down: max 3 trades a day
+12:15  SKIP  ASIANPAINT  orb60     ORB60 down: max 3 trades a day
+12:15  SKIP  GRASIM      orb60     ORB60 down: max 3 trades a day
+12:15  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day
+12:15  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day
+12:15  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day
+12:15  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day
+2026-12-30: 13 closed (4 won), 4 still open, net Rs -4159 after charges
+  orb15     3 trades, net Rs -1677
+  orb30_2r  0 trades, net Rs +0
+  orb60     3 trades, net Rs -804
+  gap_go    1 trades, net Rs +242
+  gap_fade  0 trades, net Rs +0
+  vwap      3 trades, net Rs -1397
+  trap90    3 trades, net Rs -522
+  learner   0 trades, net Rs +0
