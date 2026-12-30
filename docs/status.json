@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 12:26 IST",
- "updated_ts": 1798613773,
+ "updated": "2026-12-30 12:36 IST",
+ "updated_ts": 1798614375,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -322,8 +322,6 @@
  ],
  "today_net": -4159.0,
  "log": [
-  "11:00  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day",
-  "11:00  SKIP  ETERNAL     vwap      VWAP reclaim: max 3 trades a day",
   "11:00  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day",
   "11:00  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
   "11:05  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day",
@@ -381,7 +379,9 @@
   "12:25  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day",
   "12:25  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day",
   "12:25  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day",
-  "12:25  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day"
+  "12:25  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day",
+  "12:35  SKIP  BEL         orb30_2r  ORB30 down: max 3 trades a day",
+  "12:35  SKIP  BEL         orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 737,
  "all_wins": 376,
