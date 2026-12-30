@@ -103,3 +103,5 @@ NSE's own daily file: latest saved is 2026-12-29
 10:00  SKIP  ETERNAL     orb30_2r  ORB30 down: max 3 trades a day
 10:00  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day
 10:00  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
+10:05  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day
+10:10  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day
