@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 10:11 IST",
- "updated_ts": 1798605672,
+ "updated": "2026-12-30 10:21 IST",
+ "updated_ts": 1798606274,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -89,6 +89,39 @@
    "target": 5619.0,
    "entry_time": "09:50",
    "note": "ORB30 up"
+  },
+  "orb60|AXISBANK": {
+   "strategy": "orb60",
+   "symbol": "AXISBANK",
+   "side": 1,
+   "qty": 57,
+   "entry": 1411.2,
+   "stop": 1402.55,
+   "target": 1419.85,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
+  },
+  "orb60|HINDALCO": {
+   "strategy": "orb60",
+   "symbol": "HINDALCO",
+   "side": -1,
+   "qty": 98,
+   "entry": 896.15,
+   "stop": 901.25,
+   "target": 891.05,
+   "entry_time": "10:20",
+   "note": "ORB60 down"
+  },
+  "orb60|KOTAKBANK": {
+   "strategy": "orb60",
+   "symbol": "KOTAKBANK",
+   "side": 1,
+   "qty": 119,
+   "entry": 524.6,
+   "stop": 520.4,
+   "target": 528.75,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
   }
  },
  "closed": [
@@ -175,15 +208,6 @@
  ],
  "today_net": -347.0,
  "log": [
-  "09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TATACONSUM  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TMPV        trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TATASTEEL   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TECHM       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TITAN       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  TRENT       BUY      7 @ 3355.90  stop 3286.10  target 3495.50  [gap_go: gap +1.2% and go]",
-  "09:30  SKIP  TRENT       trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day",
   "09:35  CLOSE APOLLOHOSP  target     @ 9548.30  net Rs +1 [trap90] (charges 30)",
   "09:35  OPEN  APOLLOHOSP  BUY      7 @ 9554.50  stop 9491.75  target 9617.25  [orb15: ORB15 up]",
   "09:35  OPEN  BSE         BUY     15 @ 4224.20  stop 4190.90  target 4257.50  [orb15: ORB15 up]",
@@ -234,7 +258,16 @@
   "10:00  SKIP  HINDALCO    orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
   "10:05  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
-  "10:10  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day"
+  "10:10  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day",
+  "10:15  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day",
+  "10:15  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day",
+  "10:20  OPEN  AXISBANK    BUY     57 @ 1411.20  stop 1402.55  target 1419.85  [orb60: ORB60 up]",
+  "10:20  OPEN  HINDALCO    SHORT   98 @ 896.15  stop 901.25  target 891.05  [orb60: ORB60 down]",
+  "10:20  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day",
+  "10:20  OPEN  KOTAKBANK   BUY    119 @ 524.60  stop 520.40  target 528.75  [orb60: ORB60 up]",
+  "10:20  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day",
+  "10:20  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day",
+  "10:20  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 728,
  "all_wins": 375,
@@ -828,7 +861,7 @@
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 108,
    "all_wins": 52,
    "all_net": -10611

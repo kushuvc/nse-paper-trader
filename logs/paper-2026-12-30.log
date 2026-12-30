@@ -105,3 +105,12 @@ NSE's own daily file: latest saved is 2026-12-29
 10:00  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
 10:05  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day
 10:10  SKIP  HDFCLIFE    orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  AXISBANK    BUY     57 @ 1411.20  stop 1402.55  target 1419.85  [orb60: ORB60 up]
+10:20  OPEN  HINDALCO    SHORT   98 @ 896.15  stop 901.25  target 891.05  [orb60: ORB60 down]
+10:20  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  KOTAKBANK   BUY    119 @ 524.60  stop 520.40  target 528.75  [orb60: ORB60 up]
+10:20  SKIP  TMPV        orb15     ORB15 down: max 3 trades a day
+10:20  SKIP  TMPV        orb30_2r  ORB30 down: max 3 trades a day
+10:20  SKIP  TMPV        orb60     ORB60 down: max 3 trades a day
