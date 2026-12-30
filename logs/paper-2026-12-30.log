@@ -54,3 +54,25 @@ NSE's own daily file: latest saved is 2026-12-29
 09:30  OPEN  TRENT       BUY      7 @ 3355.90  stop 3286.10  target 3495.50  [gap_go: gap +1.2% and go]
 09:30  SKIP  TRENT       trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day
+09:35  CLOSE APOLLOHOSP  target     @ 9548.30  net Rs +1 [trap90] (charges 30)
+09:35  OPEN  APOLLOHOSP  BUY      7 @ 9554.50  stop 9491.75  target 9617.25  [orb15: ORB15 up]
+09:35  OPEN  BSE         BUY     15 @ 4224.20  stop 4190.90  target 4257.50  [orb15: ORB15 up]
+09:35  OPEN  BAJFINANCE  BUY     38 @ 1106.60  stop 1093.75  target 1119.45  [orb15: ORB15 up]
+09:35  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  CIPLA       orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  DRREDDY     orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  HINDALCO    orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  MARUTI      orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  MAXHEALTH   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  ONGC        orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  RELIANCE    orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  SBIN        orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day
+09:40  CLOSE ADANIPORTS  target     @ 1848.95  net Rs +1 [trap90] (charges 35)
+09:40  SKIP  ADANIPORTS  orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  BEL         orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day
+09:40  CLOSE HCLTECH     target     @ 1419.20  net Rs +242 [gap_go] (charges 82)
+09:40  SKIP  LT          orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day
