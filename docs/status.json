@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 13:16 IST",
- "updated_ts": 1798616781,
+ "updated": "2026-12-30 13:26 IST",
+ "updated_ts": 1798617383,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -391,9 +391,6 @@
  ],
  "today_net": -5655.0,
  "log": [
-  "11:25  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
-  "11:30  SKIP  ETERNAL     vwap      VWAP reclaim: max 3 trades a day",
-  "11:30  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day",
   "11:30  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day",
   "11:30  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
   "11:35  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day",
@@ -450,7 +447,10 @@
   "13:10  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day",
   "13:10  OPEN  RELIANCE    SHORT   37 @ 1218.60  stop 1231.85  target 1192.20  [learner via orb30_2r, expects +0.06R: short, after 13:00, with market, no gap, wide stop, after usual delivery, with yesterday's market]",
   "13:10  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day",
-  "13:10  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day"
+  "13:10  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
+  "13:20  SKIP  BAJFINANCE  learner   via orb60 (expects +0.07R): max 3 trades a day",
+  "13:20  SKIP  BAJFINANCE  orb60     ORB60 down: max 3 trades a day",
+  "13:25  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 740,
  "all_wins": 376,
