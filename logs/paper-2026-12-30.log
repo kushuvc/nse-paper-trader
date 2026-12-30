@@ -209,3 +209,11 @@ NSE's own daily file: latest saved is 2026-12-29
 12:50  SKIP  BAJAJFINSV  orb60     ORB60 down: max 3 trades a day
 12:50  SKIP  TCS         vwap      VWAP reclaim: max 3 trades a day
 12:55  CLOSE BAJFINANCE  stop       @ 1083.00  net Rs -512 [orb30_2r] (charges 19)
+13:00  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day
+13:05  SKIP  ETERNAL     vwap      VWAP reclaim: max 3 trades a day
+13:05  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day
+13:05  OPEN  POWERGRID   SHORT   99 @ 266.45  stop 271.50  target 256.35  [learner via orb30_2r, expects +0.06R: short, after 13:00, with market, no gap, wide stop, after usual delivery, with yesterday's market]
+13:05  SKIP  POWERGRID   orb30_2r  ORB30 down: max 3 trades a day
+13:05  SKIP  POWERGRID   learner   via orb60 (expects +0.07R): already holding this stock
+13:05  SKIP  POWERGRID   orb60     ORB60 down: max 3 trades a day
+13:05  SKIP  TITAN       vwap      VWAP reclaim: max 3 trades a day
