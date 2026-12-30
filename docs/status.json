@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 12:16 IST",
- "updated_ts": 1798613171,
+ "updated": "2026-12-30 12:26 IST",
+ "updated_ts": 1798613773,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -322,13 +322,6 @@
  ],
  "today_net": -4159.0,
  "log": [
-  "10:45  SKIP  MAXHEALTH   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:45  SKIP  MAXHEALTH   orb60     ORB60 down: max 3 trades a day",
-  "10:45  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day",
-  "10:50  SKIP  ADANIENT    orb15     ORB15 down: max 3 trades a day",
-  "10:50  SKIP  ADANIENT    orb30_2r  ORB30 down: max 3 trades a day",
-  "10:50  SKIP  ADANIENT    orb60     ORB60 down: max 3 trades a day",
-  "11:00  CLOSE AXISBANK    stop       @ 1402.55  net Rs -601 [orb60] (charges 75)",
   "11:00  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day",
   "11:00  SKIP  ETERNAL     vwap      VWAP reclaim: max 3 trades a day",
   "11:00  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day",
@@ -381,7 +374,14 @@
   "12:15  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day",
   "12:15  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day",
   "12:15  SKIP  HINDUNILVR  orb60     ORB60 down: max 3 trades a day",
-  "12:15  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day"
+  "12:15  SKIP  NESTLEIND   orb60     ORB60 down: max 3 trades a day",
+  "12:25  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
+  "12:25  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day",
+  "12:25  SKIP  ITC         orb60     ORB60 down: max 3 trades a day",
+  "12:25  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day",
+  "12:25  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day",
+  "12:25  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day",
+  "12:25  SKIP  TATACONSUM  orb60     ORB60 down: max 3 trades a day"
  ],
  "all_trades": 737,
  "all_wins": 376,
