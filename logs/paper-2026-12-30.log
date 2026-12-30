@@ -169,3 +169,5 @@ NSE's own daily file: latest saved is 2026-12-29
 11:30  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day
 11:30  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day
 11:30  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day
+11:35  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day
+11:40  CLOSE ADANIENT    stop       @ 2239.85  net Rs -524 [trap90] (charges 33)
