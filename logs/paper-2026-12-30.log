@@ -229,3 +229,4 @@ NSE's own daily file: latest saved is 2026-12-29
 13:35  SKIP  BHARTIARTL  learner   via orb30_2r (expects +0.06R): max 3 trades a day
 13:35  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day
 13:35  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day
+14:05  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day

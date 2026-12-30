@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 13:56 IST",
- "updated_ts": 1798619187,
+ "updated": "2026-12-30 14:06 IST",
+ "updated_ts": 1798619789,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -391,7 +391,6 @@
  ],
  "today_net": -5655.0,
  "log": [
-  "11:40  CLOSE ADANIENT    stop       @ 2239.85  net Rs -524 [trap90] (charges 33)",
   "11:45  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: max 3 trades a day",
   "11:45  CLOSE HINDALCO    target     @ 891.05  net Rs +387 [orb60] (charges 78)",
   "11:50  SKIP  BEL         vwap      VWAP reclaim: max 3 trades a day",
@@ -450,7 +449,8 @@
   "13:25  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day",
   "13:35  SKIP  BHARTIARTL  learner   via orb30_2r (expects +0.06R): max 3 trades a day",
   "13:35  SKIP  BHARTIARTL  orb30_2r  ORB30 down: max 3 trades a day",
-  "13:35  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day"
+  "13:35  SKIP  BHARTIARTL  orb60     ORB60 down: max 3 trades a day",
+  "14:05  SKIP  HCLTECH     vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 740,
  "all_wins": 376,
