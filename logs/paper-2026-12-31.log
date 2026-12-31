@@ -251,3 +251,13 @@ NSE's own daily file: latest saved is 2026-12-30
 15:15  CLOSE MAXHEALTH   square-off @ 1111.90  net Rs -435 [orb30_2r] (charges 27)
 15:15  CLOSE ONGC        square-off @ 216.19  net Rs -215 [gap_fade] (charges 82)
 15:15  CLOSE ULTRACEMCO  square-off @ 11567.00  net Rs -156 [learner] (charges 37)
+15:20  SKIP  INFY        vwap      VWAP reclaim: past square-off
+2026-12-31: 23 closed (10 won), 0 still open, net Rs -2504 after charges
+  orb15     3 trades, net Rs +1106
+  orb30_2r  3 trades, net Rs -1201
+  orb60     3 trades, net Rs +260
+  gap_go    3 trades, net Rs -1348
+  gap_fade  3 trades, net Rs -71
+  vwap      3 trades, net Rs -769
+  trap90    3 trades, net Rs +4
+  learner   2 trades, net Rs -484
