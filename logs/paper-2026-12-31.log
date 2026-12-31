@@ -51,3 +51,10 @@ NSE's own daily file: latest saved is 2026-12-30
 09:40  SKIP  LT          orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  TATASTEEL   orb15     ORB15 up: max 3 trades a day
+09:45  CLOSE BAJAJ-AUTO  target     @ 10529.00  net Rs +388 [orb15] (charges 67)
+09:45  SKIP  BHARTIARTL  orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  RELIANCE    orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  BHARTIARTL  SHORT   25 @ 1935.00  stop 1955.00  target 1895.00  [orb30_2r: ORB30 down]
+09:50  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day
+09:50  OPEN  MAXHEALTH   SHORT   23 @ 1094.60  stop 1115.70  target 1052.40  [orb30_2r: ORB30 down]
