@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 12:26 IST",
- "updated_ts": 1798700172,
+ "updated": "2026-12-31 12:36 IST",
+ "updated_ts": 1798700774,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -349,7 +349,6 @@
  ],
  "today_net": 1191.0,
  "log": [
-  "10:50  SKIP  TCS         orb15     ORB15 up: max 3 trades a day",
   "10:50  SKIP  TCS         orb30_2r  ORB30 up: max 3 trades a day",
   "10:50  SKIP  TCS         orb60     ORB60 up: max 3 trades a day",
   "10:55  CLOSE APOLLOHOSP  target     @ 9520.25  net Rs +1 [trap90] (charges 30)",
@@ -408,7 +407,8 @@
   "12:25  SKIP  ICICIBANK   orb15     ORB15 down: max 3 trades a day",
   "12:25  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day",
   "12:25  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
-  "12:25  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day"
+  "12:25  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
+  "12:35  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 752,
  "all_wins": 386,
