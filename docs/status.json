@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 11:11 IST",
- "updated_ts": 1798695682,
+ "updated": "2026-12-31 11:21 IST",
+ "updated_ts": 1798696284,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -331,7 +331,6 @@
  ],
  "today_net": 1344.0,
  "log": [
-  "10:10  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day",
   "10:10  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day",
   "10:10  SKIP  TATASTEEL   orb30_2r  ORB30 up: max 3 trades a day",
   "10:15  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day",
@@ -390,7 +389,8 @@
   "11:05  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day",
   "11:05  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
   "11:10  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day",
-  "11:10  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day"
+  "11:10  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
+  "11:15  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 750,
  "all_wins": 385,
