@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 11:51 IST",
- "updated_ts": 1798698089,
+ "updated": "2026-12-31 12:01 IST",
+ "updated_ts": 1798698691,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -349,10 +349,6 @@
  ],
  "today_net": 1191.0,
  "log": [
-  "10:30  OPEN  TMPV        SHORT  411 @ 243.05  stop 243.70  target 241.75  [vwap: VWAP loss]",
-  "10:35  SKIP  LT          orb60     ORB60 down: max 3 trades a day",
-  "10:35  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day",
-  "10:35  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day",
   "10:35  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
   "10:40  SKIP  ASIANPAINT  orb60     ORB60 up: max 3 trades a day",
   "10:40  SKIP  BAJFINANCE  vwap      VWAP loss: max 3 trades a day",
@@ -408,7 +404,11 @@
   "11:45  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day",
   "11:45  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
   "11:45  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day",
-  "11:45  SKIP  SHRIRAMFIN  orb60     ORB60 up: max 3 trades a day"
+  "11:45  SKIP  SHRIRAMFIN  orb60     ORB60 up: max 3 trades a day",
+  "11:55  SKIP  HDFCBANK    vwap      VWAP reclaim: max 3 trades a day",
+  "11:55  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day",
+  "12:00  SKIP  BEL         vwap      VWAP loss: max 3 trades a day",
+  "12:00  SKIP  GRASIM      vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 752,
  "all_wins": 386,

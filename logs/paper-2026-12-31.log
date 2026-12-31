@@ -161,3 +161,7 @@ NSE's own daily file: latest saved is 2026-12-30
 11:45  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day
 11:45  SKIP  NESTLEIND   vwap      VWAP loss: max 3 trades a day
 11:45  SKIP  SHRIRAMFIN  orb60     ORB60 up: max 3 trades a day
+11:55  SKIP  HDFCBANK    vwap      VWAP reclaim: max 3 trades a day
+11:55  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day
+12:00  SKIP  BEL         vwap      VWAP loss: max 3 trades a day
+12:00  SKIP  GRASIM      vwap      VWAP loss: max 3 trades a day
