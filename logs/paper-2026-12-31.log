@@ -80,3 +80,17 @@ NSE's own daily file: latest saved is 2026-12-30
 10:10  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day
 10:10  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day
 10:10  SKIP  TATASTEEL   orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  BAJFINANCE  orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  BAJFINANCE  orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  M&M         orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  SHRIRAMFIN  orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  SHRIRAMFIN  orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  ULTRACEMCO  orb15     ORB15 down: max 3 trades a day
+10:15  OPEN  ULTRACEMCO  SHORT    3 @ 11532.00  stop 11690.00  target 11216.00  [learner via orb30_2r, expects +0.07R: short, before 10:30, flat market, against gap, wide stop, after usual delivery, with yesterday's market]
+10:15  SKIP  ULTRACEMCO  orb30_2r  ORB30 down: max 3 trades a day
+10:20  OPEN  M&M         BUY     13 @ 3416.60  stop 3380.60  target 3452.60  [orb60: ORB60 up]
+10:20  OPEN  MAXHEALTH   SHORT   36 @ 1089.50  stop 1103.35  target 1075.65  [orb60: ORB60 down]
+10:20  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day
+10:20  OPEN  SUNPHARMA   SHORT   25 @ 2132.90  stop 2152.55  target 2113.25  [orb60: ORB60 down]
+10:20  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day
