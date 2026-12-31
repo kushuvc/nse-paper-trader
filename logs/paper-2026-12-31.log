@@ -138,3 +138,15 @@ NSE's own daily file: latest saved is 2026-12-30
 11:10  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day
 11:10  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day
 11:15  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day
+11:25  CLOSE HDFCLIFE    stop       @ 575.60  net Rs -566 [vwap] (charges 82)
+11:25  SKIP  ONGC        vwap      VWAP loss: max 3 trades a day
+11:30  SKIP  AXISBANK    orb15     ORB15 down: max 3 trades a day
+11:30  SKIP  AXISBANK    orb30_2r  ORB30 down: max 3 trades a day
+11:30  SKIP  AXISBANK    orb60     ORB60 down: max 3 trades a day
+11:30  SKIP  BAJAJ-AUTO  orb60     ORB60 up: max 3 trades a day
+11:30  SKIP  BHARTIARTL  vwap      VWAP loss: max 3 trades a day
+11:30  SKIP  ETERNAL     vwap      VWAP loss: max 3 trades a day
+11:30  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day
+11:30  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day
+11:30  SKIP  M&M         vwap      VWAP loss: max 3 trades a day
+11:30  CLOSE SUNPHARMA   target     @ 2113.25  net Rs +414 [orb60] (charges 56)
