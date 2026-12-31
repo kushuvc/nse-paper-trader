@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 14:46 IST",
- "updated_ts": 1798708596,
+ "updated": "2026-12-31 14:56 IST",
+ "updated_ts": 1798709197,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -421,8 +421,6 @@
  ],
  "today_net": -347.0,
  "log": [
-  "12:25  SKIP  ICICIBANK   orb30_2r  ORB30 down: max 3 trades a day",
-  "12:25  SKIP  ICICIBANK   orb60     ORB60 down: max 3 trades a day",
   "12:25  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day",
   "12:35  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day",
   "12:45  SKIP  BEL         orb15     ORB15 up: max 3 trades a day",
@@ -480,7 +478,9 @@
   "14:20  CLOSE M&M         target     @ 3452.60  net Rs +403 [orb60] (charges 47)",
   "14:20  SKIP  RELIANCE    vwap      VWAP reclaim: max 3 trades a day",
   "14:25  SKIP  BHARTIARTL  orb60     ORB60 up: max 3 trades a day",
-  "14:30  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day"
+  "14:30  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day",
+  "14:50  SKIP  ITC         vwap      VWAP reclaim: after 14:30",
+  "14:55  SKIP  ADANIENT    vwap      VWAP reclaim: after 14:30"
  ],
  "all_trades": 760,
  "all_wins": 389,
