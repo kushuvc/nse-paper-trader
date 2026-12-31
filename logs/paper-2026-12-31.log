@@ -94,3 +94,11 @@ NSE's own daily file: latest saved is 2026-12-30
 10:20  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day
 10:20  OPEN  SUNPHARMA   SHORT   25 @ 2132.90  stop 2152.55  target 2113.25  [orb60: ORB60 down]
 10:20  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  BSE         orb60     ORB60 up: max 3 trades a day
+10:25  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day
+10:25  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day
+10:25  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day
+10:30  SKIP  ASIANPAINT  orb30_2r  ORB30 up: max 3 trades a day
+10:30  OPEN  BAJAJFINSV  SHORT   55 @ 1806.00  stop 1808.85  target 1800.40  [vwap: VWAP loss]
+10:30  OPEN  HDFCLIFE    SHORT  174 @ 573.05  stop 575.60  target 567.95  [vwap: VWAP loss]
+10:30  OPEN  TMPV        SHORT  411 @ 243.05  stop 243.70  target 241.75  [vwap: VWAP loss]

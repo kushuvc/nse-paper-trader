@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 10:21 IST",
- "updated_ts": 1798692673,
+ "updated": "2026-12-31 10:31 IST",
+ "updated_ts": 1798693275,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -205,6 +205,39 @@
    "target": 2113.25,
    "entry_time": "10:20",
    "note": "ORB60 down"
+  },
+  "vwap|BAJAJFINSV": {
+   "strategy": "vwap",
+   "symbol": "BAJAJFINSV",
+   "side": -1,
+   "qty": 55,
+   "entry": 1806.0,
+   "stop": 1808.85,
+   "target": 1800.4,
+   "entry_time": "10:30",
+   "note": "VWAP loss"
+  },
+  "vwap|HDFCLIFE": {
+   "strategy": "vwap",
+   "symbol": "HDFCLIFE",
+   "side": -1,
+   "qty": 174,
+   "entry": 573.05,
+   "stop": 575.6,
+   "target": 567.95,
+   "entry_time": "10:30",
+   "note": "VWAP loss"
+  },
+  "vwap|TMPV": {
+   "strategy": "vwap",
+   "symbol": "TMPV",
+   "side": -1,
+   "qty": 411,
+   "entry": 243.05,
+   "stop": 243.7,
+   "target": 241.75,
+   "entry_time": "10:30",
+   "note": "VWAP loss"
   }
  },
  "closed": [
@@ -271,14 +304,6 @@
  ],
  "today_net": 391.0,
  "log": [
-  "09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  TATASTEEL   gap_go    gap +1.0% and go: max 3 trades a day",
-  "09:30  SKIP  TATASTEEL   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:35  CLOSE ADANIENT    target     @ 2233.15  net Rs +1 [trap90] (charges 33)",
-  "09:35  CLOSE ADANIPORTS  target     @ 1830.55  net Rs +1 [trap90] (charges 35)",
-  "09:35  OPEN  BAJAJ-AUTO  BUY      6 @ 10449.00  stop 10369.00  target 10529.00  [orb15: ORB15 up]",
-  "09:35  OPEN  EICHERMOT   BUY      5 @ 8416.00  stop 8328.00  target 8504.00  [orb15: ORB15 up]",
-  "09:35  OPEN  HCLTECH     BUY     70 @ 1413.60  stop 1407.00  target 1420.20  [orb15: ORB15 up]",
   "09:35  SKIP  HINDALCO    orb15     ORB15 up: max 3 trades a day",
   "09:35  SKIP  JSWSTEEL    orb15     ORB15 up: max 3 trades a day",
   "09:35  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day",
@@ -330,7 +355,15 @@
   "10:20  OPEN  MAXHEALTH   SHORT   36 @ 1089.50  stop 1103.35  target 1075.65  [orb60: ORB60 down]",
   "10:20  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day",
   "10:20  OPEN  SUNPHARMA   SHORT   25 @ 2132.90  stop 2152.55  target 2113.25  [orb60: ORB60 down]",
-  "10:20  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day"
+  "10:20  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  BSE         orb60     ORB60 up: max 3 trades a day",
+  "10:25  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
+  "10:25  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
+  "10:25  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
+  "10:30  SKIP  ASIANPAINT  orb30_2r  ORB30 up: max 3 trades a day",
+  "10:30  OPEN  BAJAJFINSV  SHORT   55 @ 1806.00  stop 1808.85  target 1800.40  [vwap: VWAP loss]",
+  "10:30  OPEN  HDFCLIFE    SHORT  174 @ 573.05  stop 575.60  target 567.95  [vwap: VWAP loss]",
+  "10:30  OPEN  TMPV        SHORT  411 @ 243.05  stop 243.70  target 241.75  [vwap: VWAP loss]"
  ],
  "all_trades": 747,
  "all_wins": 382,
@@ -952,7 +985,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 111,
    "all_wins": 42,
    "all_net": -10983
