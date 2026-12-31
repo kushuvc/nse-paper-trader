@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 10:01 IST",
- "updated_ts": 1798691470,
+ "updated": "2026-12-31 10:11 IST",
+ "updated_ts": 1798692072,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -144,6 +144,20 @@
    "target": 2312.2,
    "entry_time": "09:55",
    "note": "ORB30 up"
+  },
+  "learner|LT": {
+   "strategy": "learner",
+   "symbol": "LT",
+   "side": -1,
+   "qty": 7,
+   "entry": 4147.3,
+   "stop": 4215.0,
+   "target": 4011.9,
+   "entry_time": "10:05",
+   "note": "ORB30 down",
+   "via": "orb30_2r",
+   "setup": "short, before 10:30, flat market, against gap, wide stop, after usual delivery, with yesterday's market",
+   "score": 0.07
   }
  },
  "closed": [
@@ -210,14 +224,6 @@
  ],
  "today_net": 391.0,
  "log": [
-  "09:30  SKIP  COALINDIA   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  HCLTECH     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  HDFCBANK    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  OPEN  HDFCLIFE    SHORT  133 @ 575.75  stop 579.50  target 568.25  [gap_go: gap -1.8% and go]",
-  "09:30  OPEN  HINDALCO    BUY     32 @ 914.25  stop 899.05  target 944.55  [gap_go: gap +1.5% and go]",
-  "09:30  SKIP  HINDALCO    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ICICIBANK   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  ITC         trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  INFY        trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  INDIGO      trap90    tiny target, wide stop: max 3 trades a day",
@@ -269,7 +275,15 @@
   "10:00  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day",
   "10:00  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day",
   "10:00  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day",
-  "10:00  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day"
+  "10:00  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day",
+  "10:05  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
+  "10:05  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day",
+  "10:05  OPEN  LT          SHORT    7 @ 4147.30  stop 4215.00  target 4011.90  [learner via orb30_2r, expects +0.07R: short, before 10:30, flat market, against gap, wide stop, after usual delivery, with yesterday's market]",
+  "10:05  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
+  "10:10  SKIP  BSE         orb15     ORB15 up: max 3 trades a day",
+  "10:10  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day",
+  "10:10  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day",
+  "10:10  SKIP  TATASTEEL   orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 747,
  "all_wins": 382,
