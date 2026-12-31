@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 13:26 IST",
- "updated_ts": 1798703782,
+ "updated": "2026-12-31 13:36 IST",
+ "updated_ts": 1798704384,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -403,8 +403,6 @@
  ],
  "today_net": -179.0,
  "log": [
-  "12:05  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day",
-  "12:05  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day",
   "12:05  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day",
   "12:10  SKIP  BHARTIARTL  vwap      VWAP loss: max 3 trades a day",
   "12:10  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
@@ -462,7 +460,9 @@
   "13:15  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
   "13:25  CLOSE EICHERMOT   target     @ 8504.00  net Rs +378 [orb15] (charges 45)",
   "13:25  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day",
-  "13:25  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day"
+  "13:25  SKIP  POWERGRID   vwap      VWAP loss: max 3 trades a day",
+  "13:30  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day",
+  "13:35  SKIP  ULTRACEMCO  vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 758,
  "all_wins": 388,
