@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 11:31 IST",
- "updated_ts": 1798696886,
+ "updated": "2026-12-31 11:41 IST",
+ "updated_ts": 1798697488,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -349,13 +349,6 @@
  ],
  "today_net": 1191.0,
  "log": [
-  "10:20  OPEN  MAXHEALTH   SHORT   36 @ 1089.50  stop 1103.35  target 1075.65  [orb60: ORB60 down]",
-  "10:20  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day",
-  "10:20  OPEN  SUNPHARMA   SHORT   25 @ 2132.90  stop 2152.55  target 2113.25  [orb60: ORB60 down]",
-  "10:20  SKIP  ULTRACEMCO  orb60     ORB60 down: max 3 trades a day",
-  "10:25  SKIP  BSE         orb60     ORB60 up: max 3 trades a day",
-  "10:25  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
-  "10:25  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
   "10:25  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
   "10:30  SKIP  ASIANPAINT  orb30_2r  ORB30 up: max 3 trades a day",
   "10:30  OPEN  BAJAJFINSV  SHORT   55 @ 1806.00  stop 1808.85  target 1800.40  [vwap: VWAP loss]",
@@ -408,7 +401,14 @@
   "11:30  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day",
   "11:30  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
   "11:30  SKIP  M&M         vwap      VWAP loss: max 3 trades a day",
-  "11:30  CLOSE SUNPHARMA   target     @ 2113.25  net Rs +414 [orb60] (charges 56)"
+  "11:30  CLOSE SUNPHARMA   target     @ 2113.25  net Rs +414 [orb60] (charges 56)",
+  "11:35  SKIP  INDIGO      orb30_2r  ORB30 up: max 3 trades a day",
+  "11:35  SKIP  INDIGO      orb60     ORB60 up: max 3 trades a day",
+  "11:40  SKIP  BEL         vwap      VWAP loss: max 3 trades a day",
+  "11:40  SKIP  ONGC        orb15     ORB15 down: max 3 trades a day",
+  "11:40  SKIP  ONGC        orb30_2r  ORB30 down: max 3 trades a day",
+  "11:40  SKIP  ONGC        orb60     ORB60 down: max 3 trades a day",
+  "11:40  SKIP  TITAN       vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 752,
  "all_wins": 386,
