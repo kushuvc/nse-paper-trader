@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 11:01 IST",
- "updated_ts": 1798695080,
+ "updated": "2026-12-31 11:11 IST",
+ "updated_ts": 1798695682,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -331,11 +331,6 @@
  ],
  "today_net": 1344.0,
  "log": [
-  "10:05  SKIP  ITC         orb15     ORB15 down: max 3 trades a day",
-  "10:05  SKIP  ITC         orb30_2r  ORB30 down: max 3 trades a day",
-  "10:05  OPEN  LT          SHORT    7 @ 4147.30  stop 4215.00  target 4011.90  [learner via orb30_2r, expects +0.07R: short, before 10:30, flat market, against gap, wide stop, after usual delivery, with yesterday's market]",
-  "10:05  SKIP  LT          orb30_2r  ORB30 down: max 3 trades a day",
-  "10:10  SKIP  BSE         orb15     ORB15 up: max 3 trades a day",
   "10:10  SKIP  BSE         orb30_2r  ORB30 up: max 3 trades a day",
   "10:10  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day",
   "10:10  SKIP  TATASTEEL   orb30_2r  ORB30 up: max 3 trades a day",
@@ -390,7 +385,12 @@
   "10:55  CLOSE TCS         target     @ 2509.10  net Rs +766 [gap_fade] (charges 75)",
   "11:00  SKIP  HDFCLIFE    orb15     ORB15 down: max 3 trades a day",
   "11:00  SKIP  HDFCLIFE    orb30_2r  ORB30 down: max 3 trades a day",
-  "11:00  SKIP  HDFCLIFE    orb60     ORB60 down: max 3 trades a day"
+  "11:00  SKIP  HDFCLIFE    orb60     ORB60 down: max 3 trades a day",
+  "11:05  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day",
+  "11:05  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day",
+  "11:05  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day",
+  "11:10  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day",
+  "11:10  SKIP  KOTAKBANK   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 750,
  "all_wins": 385,
