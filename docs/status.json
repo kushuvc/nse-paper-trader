@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 09:51 IST",
- "updated_ts": 1798690869,
+ "updated": "2026-12-31 10:01 IST",
+ "updated_ts": 1798691470,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -133,6 +133,17 @@
    "target": 1052.4,
    "entry_time": "09:50",
    "note": "ORB30 down"
+  },
+  "orb30_2r|ADANIENT": {
+   "strategy": "orb30_2r",
+   "symbol": "ADANIENT",
+   "side": 1,
+   "qty": 15,
+   "entry": 2249.4,
+   "stop": 2218.0,
+   "target": 2312.2,
+   "entry_time": "09:55",
+   "note": "ORB30 up"
   }
  },
  "closed": [
@@ -199,12 +210,6 @@
  ],
  "today_net": 391.0,
  "log": [
-  "09:30  OPEN  ADANIENT    BUY     14 @ 2229.80  stop 2196.35  target 2233.15  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  ADANIPORTS  BUY     18 @ 1827.80  stop 1800.35  target 1830.55  [trap90: tiny target, wide stop]",
-  "09:30  OPEN  APOLLOHOSP  BUY      3 @ 9506.00  stop 9363.40  target 9520.25  [trap90: tiny target, wide stop]",
-  "09:30  SKIP  AXISBANK    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BSE         trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  BAJAJ-AUTO  trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  COALINDIA   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  HCLTECH     trap90    tiny target, wide stop: max 3 trades a day",
@@ -250,7 +255,21 @@
   "09:50  OPEN  BHARTIARTL  SHORT   25 @ 1935.00  stop 1955.00  target 1895.00  [orb30_2r: ORB30 down]",
   "09:50  SKIP  DRREDDY     orb15     ORB15 down: max 3 trades a day",
   "09:50  SKIP  ETERNAL     orb15     ORB15 down: max 3 trades a day",
-  "09:50  OPEN  MAXHEALTH   SHORT   23 @ 1094.60  stop 1115.70  target 1052.40  [orb30_2r: ORB30 down]"
+  "09:50  OPEN  MAXHEALTH   SHORT   23 @ 1094.60  stop 1115.70  target 1052.40  [orb30_2r: ORB30 down]",
+  "09:55  SKIP  ADANIENT    orb15     ORB15 up: max 3 trades a day",
+  "09:55  OPEN  ADANIENT    BUY     15 @ 2249.40  stop 2218.00  target 2312.20  [orb30_2r: ORB30 up]",
+  "09:55  SKIP  ADANIPORTS  orb15     ORB15 up: max 3 trades a day",
+  "09:55  SKIP  ADANIPORTS  orb30_2r  ORB30 up: max 3 trades a day",
+  "09:55  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 up: max 3 trades a day",
+  "09:55  SKIP  HINDALCO    orb30_2r  ORB30 up: max 3 trades a day",
+  "09:55  SKIP  INDIGO      orb15     ORB15 up: max 3 trades a day",
+  "09:55  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day",
+  "09:55  SKIP  JIOFIN      orb30_2r  ORB30 up: max 3 trades a day",
+  "10:00  SKIP  DRREDDY     orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  HINDUNILVR  orb15     ORB15 down: max 3 trades a day",
+  "10:00  SKIP  HINDUNILVR  orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  TRENT       orb15     ORB15 up: max 3 trades a day",
+  "10:00  SKIP  TRENT       orb30_2r  ORB30 up: max 3 trades a day"
  ],
  "all_trades": 747,
  "all_wins": 382,
@@ -836,7 +855,7 @@
    "desc": "30-min opening-range breakout, stop at other side, 2R target",
    "today_trades": 0,
    "today_net": 0,
-   "open": 2,
+   "open": 3,
    "all_trades": 111,
    "all_wins": 49,
    "all_net": -8658
