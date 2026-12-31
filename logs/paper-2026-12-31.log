@@ -3,3 +3,6 @@ NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
   2026-12-25: no file from NSE (a holiday, or not published yet)
 0 new. 121 days saved, 2026-07-08 to 2026-12-30.
 Latest day, 2026-12-30: 520 of 2834 shares rose (18.6%), Nifty 50 25,079 (-0.78%), 51.9% of the money traded was taken for delivery, India VIX 13.39.
+PAPER TRADING (dummy money, no orders sent anywhere). Strategies: orb15, orb30_2r, orb60, gap_go, gap_fade, vwap, trap90. 50 stocks. Ctrl-C to stop.
+Learner: model from 96 days of history
+NSE's own daily file: latest saved is 2026-12-30
