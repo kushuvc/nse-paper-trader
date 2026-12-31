@@ -185,3 +185,21 @@ NSE's own daily file: latest saved is 2026-12-30
 12:50  SKIP  HCLTECH     vwap      VWAP reclaim: max 3 trades a day
 12:55  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day
 12:55  CLOSE TMPV        stop       @ 243.70  net Rs -390 [vwap] (charges 82)
+13:00  SKIP  ADANIENT    vwap      VWAP reclaim: max 3 trades a day
+13:00  SKIP  COALINDIA   vwap      VWAP reclaim: max 3 trades a day
+13:00  SKIP  ETERNAL     orb30_2r  ORB30 up: max 3 trades a day
+13:00  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day
+13:00  SKIP  HCLTECH     orb30_2r  ORB30 up: max 3 trades a day
+13:00  SKIP  HCLTECH     orb60     ORB60 up: max 3 trades a day
+13:00  SKIP  RELIANCE    vwap      VWAP reclaim: max 3 trades a day
+13:00  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day
+13:00  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day
+13:00  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day
+13:00  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day
+13:05  SKIP  HDFCBANK    orb15     ORB15 up: max 3 trades a day
+13:05  SKIP  HDFCBANK    orb30_2r  ORB30 up: max 3 trades a day
+13:05  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day
+13:05  SKIP  JIOFIN      orb60     ORB60 up: max 3 trades a day
+13:05  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day
+13:05  SKIP  KOTAKBANK   orb60     ORB60 up: max 3 trades a day
+13:05  SKIP  NTPC        vwap      VWAP reclaim: max 3 trades a day
