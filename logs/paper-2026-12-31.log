@@ -165,26 +165,8 @@ NSE's own daily file: latest saved is 2026-12-30
 11:55  SKIP  HINDUNILVR  vwap      VWAP loss: max 3 trades a day
 12:00  SKIP  BEL         vwap      VWAP loss: max 3 trades a day
 12:00  SKIP  GRASIM      vwap      VWAP loss: max 3 trades a day
-12:05  SKIP  NTPC        orb15     ORB15 down: max 3 trades a day
-12:05  SKIP  NTPC        orb30_2r  ORB30 down: max 3 trades a day
-12:05  SKIP  NTPC        orb60     ORB60 down: max 3 trades a day
-12:05  SKIP  RELIANCE    orb30_2r  ORB30 down: max 3 trades a day
-12:05  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day
-12:05  SKIP  SBILIFE     orb15     ORB15 up: max 3 trades a day
-12:05  SKIP  SBILIFE     orb30_2r  ORB30 up: max 3 trades a day
-12:05  SKIP  SBILIFE     orb60     ORB60 up: max 3 trades a day
-12:10  SKIP  BHARTIARTL  vwap      VWAP loss: max 3 trades a day
-12:10  SKIP  INFY        orb15     ORB15 down: max 3 trades a day
-12:10  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day
-12:10  SKIP  INFY        orb60     ORB60 down: max 3 trades a day
-12:15  SKIP  ADANIPORTS  vwap      VWAP reclaim: max 3 trades a day
-12:15  SKIP  APOLLOHOSP  vwap      VWAP reclaim: max 3 trades a day
-2026-12-31: 8 closed (7 won), 15 still open, net Rs +1191 after charges
-  orb15     1 trades, net Rs +388
-  orb30_2r  0 trades, net Rs +0
-  orb60     1 trades, net Rs +414
-  gap_go    0 trades, net Rs +0
-  gap_fade  1 trades, net Rs +766
-  vwap      2 trades, net Rs -380
-  trap90    3 trades, net Rs +4
-  learner   0 trades, net Rs +0
+Shift until 15:20 IST (started 12:16)
+NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
+  2026-12-25: no file from NSE (a holiday, or not published yet)
+0 new. 121 days saved, 2026-07-08 to 2026-12-30.
+Latest day, 2026-12-30: 520 of 2834 shares rose (18.6%), Nifty 50 25,079 (-0.78%), 51.9% of the money traded was taken for delivery, India VIX 13.39.
