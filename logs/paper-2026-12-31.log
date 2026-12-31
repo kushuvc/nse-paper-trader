@@ -102,3 +102,14 @@ NSE's own daily file: latest saved is 2026-12-30
 10:30  OPEN  BAJAJFINSV  SHORT   55 @ 1806.00  stop 1808.85  target 1800.40  [vwap: VWAP loss]
 10:30  OPEN  HDFCLIFE    SHORT  174 @ 573.05  stop 575.60  target 567.95  [vwap: VWAP loss]
 10:30  OPEN  TMPV        SHORT  411 @ 243.05  stop 243.70  target 241.75  [vwap: VWAP loss]
+10:35  SKIP  LT          orb60     ORB60 down: max 3 trades a day
+10:35  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day
+10:35  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day
+10:35  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
+10:40  SKIP  ASIANPAINT  orb60     ORB60 up: max 3 trades a day
+10:40  SKIP  BAJFINANCE  vwap      VWAP loss: max 3 trades a day
+10:40  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day
+10:40  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day
+10:40  SKIP  COALINDIA   orb60     ORB60 up: max 3 trades a day
+10:40  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day
+10:40  SKIP  INDIGO      vwap      VWAP loss: max 3 trades a day
