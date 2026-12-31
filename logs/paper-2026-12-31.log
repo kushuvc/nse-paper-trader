@@ -37,3 +37,17 @@ NSE's own daily file: latest saved is 2026-12-30
 09:30  SKIP  TCS         trap90    tiny target, wide stop: max 3 trades a day
 09:30  SKIP  TATASTEEL   gap_go    gap +1.0% and go: max 3 trades a day
 09:30  SKIP  TATASTEEL   trap90    tiny target, wide stop: max 3 trades a day
+09:35  CLOSE ADANIENT    target     @ 2233.15  net Rs +1 [trap90] (charges 33)
+09:35  CLOSE ADANIPORTS  target     @ 1830.55  net Rs +1 [trap90] (charges 35)
+09:35  OPEN  BAJAJ-AUTO  BUY      6 @ 10449.00  stop 10369.00  target 10529.00  [orb15: ORB15 up]
+09:35  OPEN  EICHERMOT   BUY      5 @ 8416.00  stop 8328.00  target 8504.00  [orb15: ORB15 up]
+09:35  OPEN  HCLTECH     BUY     70 @ 1413.60  stop 1407.00  target 1420.20  [orb15: ORB15 up]
+09:35  SKIP  HINDALCO    orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  JSWSTEEL    orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day
+09:35  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day
+09:35  SKIP  TITAN       orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  ASIANPAINT  orb15     ORB15 up: max 3 trades a day
+09:40  SKIP  LT          orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day
+09:40  SKIP  TATASTEEL   orb15     ORB15 up: max 3 trades a day
