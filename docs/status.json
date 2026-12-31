@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31 16:59 IST",
- "updated_ts": 1798716572,
+ "updated_ts": 1798716595,
  "in_session": false,
  "strategies": [
   "orb15",
@@ -483,7 +483,6 @@
  ],
  "today_net": -2504.0,
  "log": [
-  "13:00  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day",
   "13:00  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
   "13:00  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
   "13:00  SKIP  TECHM       orb60     ORB60 up: max 3 trades a day",
@@ -542,7 +541,8 @@
   "15:15  CLOSE MAXHEALTH   square-off @ 1111.90  net Rs -435 [orb30_2r] (charges 27)",
   "15:15  CLOSE ONGC        square-off @ 216.19  net Rs -215 [gap_fade] (charges 82)",
   "15:15  CLOSE ULTRACEMCO  square-off @ 11567.00  net Rs -156 [learner] (charges 37)",
-  "15:20  SKIP  INFY        vwap      VWAP reclaim: past square-off"
+  "15:20  SKIP  INFY        vwap      VWAP reclaim: past square-off",
+  "16:59  SKIP  NESTLEIND   vwap      VWAP loss: past square-off"
  ],
  "all_trades": 767,
  "all_wins": 389,
