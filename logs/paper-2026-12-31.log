@@ -182,3 +182,6 @@ NSE's own daily file: latest saved is 2026-12-30
 12:45  SKIP  BEL         orb30_2r  ORB30 up: max 3 trades a day
 12:45  SKIP  BEL         orb60     ORB60 up: max 3 trades a day
 12:45  CLOSE HDFCLIFE    stop       @ 579.50  net Rs -604 [gap_go] (charges 74)
+12:50  SKIP  HCLTECH     vwap      VWAP reclaim: max 3 trades a day
+12:55  SKIP  ITC         vwap      VWAP reclaim: max 3 trades a day
+12:55  CLOSE TMPV        stop       @ 243.70  net Rs -390 [vwap] (charges 82)
