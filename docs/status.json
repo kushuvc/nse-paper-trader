@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 10:11 IST",
- "updated_ts": 1798778469,
+ "updated": "2027-01-01 10:21 IST",
+ "updated_ts": 1798779071,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -56,6 +56,28 @@
    "target": 2014.2,
    "entry_time": "09:50",
    "note": "ORB30 up"
+  },
+  "orb60|AXISBANK": {
+   "strategy": "orb60",
+   "symbol": "AXISBANK",
+   "side": 1,
+   "qty": 38,
+   "entry": 1413.0,
+   "stop": 1399.95,
+   "target": 1426.05,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
+  },
+  "orb60|COALINDIA": {
+   "strategy": "orb60",
+   "symbol": "COALINDIA",
+   "side": 1,
+   "qty": 258,
+   "entry": 386.9,
+   "stop": 385.55,
+   "target": 388.2,
+   "entry_time": "10:20",
+   "note": "ORB60 up"
   }
  },
  "closed": [
@@ -202,19 +224,6 @@
  ],
  "today_net": 922.0,
  "log": [
-  "09:30  SKIP  ULTRACEMCO  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:35  OPEN  ADANIENT    SHORT   43 @ 2217.60  stop 2229.00  target 2206.20  [orb15: ORB15 down]",
-  "09:35  CLOSE ASIANPAINT  target     @ 2436.95  net Rs +1 [trap90] (charges 34)",
-  "09:35  OPEN  ASIANPAINT  BUY     40 @ 2440.70  stop 2432.50  target 2448.85  [orb15: ORB15 up]",
-  "09:35  CLOSE BSE         target     @ 4169.05  net Rs +1 [trap90] (charges 35)",
-  "09:35  OPEN  BSE         BUY     10 @ 4186.90  stop 4141.10  target 4232.70  [orb15: ORB15 up]",
-  "09:35  SKIP  ICICIBANK   orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  MAXHEALTH   orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  POWERGRID   orb15     ORB15 down: max 3 trades a day",
-  "09:35  SKIP  TATACONSUM  orb15     ORB15 up: max 3 trades a day",
-  "09:35  SKIP  TITAN       orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  APOLLOHOSP  orb15     ORB15 down: max 3 trades a day",
-  "09:40  SKIP  BAJAJ-AUTO  orb15     ORB15 down: max 3 trades a day",
   "09:40  SKIP  ETERNAL     orb15     ORB15 up: max 3 trades a day",
   "09:40  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day",
   "09:45  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day",
@@ -261,7 +270,20 @@
   "10:10  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
   "10:10  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day",
   "10:10  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
-  "10:10  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day"
+  "10:10  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day",
+  "10:15  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day",
+  "10:15  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day",
+  "10:15  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day",
+  "10:15  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day",
+  "10:15  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day",
+  "10:15  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day",
+  "10:15  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day",
+  "10:15  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day",
+  "10:15  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day",
+  "10:15  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
+  "10:15  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
+  "10:20  OPEN  AXISBANK    BUY     38 @ 1413.00  stop 1399.95  target 1426.05  [orb60: ORB60 up]",
+  "10:20  OPEN  COALINDIA   BUY    258 @ 386.90  stop 385.55  target 388.20  [orb60: ORB60 up]"
  ],
  "all_trades": 774,
  "all_wins": 395,
@@ -857,7 +879,7 @@
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 2,
    "all_trades": 114,
    "all_wins": 55,
    "all_net": -11155

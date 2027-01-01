@@ -94,3 +94,16 @@ NSE's own daily file: latest saved is 2026-12-31
 10:10  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day
 10:10  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day
 10:10  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day
+10:15  SKIP  CIPLA       orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  CIPLA       orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  GRASIM      orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  GRASIM      orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  HDFCBANK    orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  HDFCBANK    orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  INDIGO      orb15     ORB15 down: max 3 trades a day
+10:15  SKIP  INDIGO      orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day
+10:15  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day
+10:15  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day
+10:20  OPEN  AXISBANK    BUY     38 @ 1413.00  stop 1399.95  target 1426.05  [orb60: ORB60 up]
+10:20  OPEN  COALINDIA   BUY    258 @ 386.90  stop 385.55  target 388.20  [orb60: ORB60 up]
