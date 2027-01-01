@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 12:46 IST",
- "updated_ts": 1798787767,
+ "updated": "2027-01-01 12:56 IST",
+ "updated_ts": 1798788368,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -56,17 +56,6 @@
    "target": 2014.2,
    "entry_time": "09:50",
    "note": "ORB30 up"
-  },
-  "orb60|AXISBANK": {
-   "strategy": "orb60",
-   "symbol": "AXISBANK",
-   "side": 1,
-   "qty": 38,
-   "entry": 1413.0,
-   "stop": 1399.95,
-   "target": 1426.05,
-   "entry_time": "10:20",
-   "note": "ORB60 up"
   },
   "vwap|HCLTECH": {
    "strategy": "vwap",
@@ -291,15 +280,30 @@
    "net": -599.39,
    "r": -1.257,
    "mode": "live"
+  },
+  {
+   "strategy": "orb60",
+   "symbol": "AXISBANK",
+   "side": 1,
+   "qty": 38,
+   "entry": 1413.0,
+   "stop": 1399.95,
+   "target": 1426.05,
+   "entry_time": "10:20",
+   "note": "ORB60 up",
+   "date": "2027-01-01",
+   "exit": 1426.05,
+   "exit_time": "12:55",
+   "reason": "target",
+   "gross": 474.32,
+   "charges": 57.25,
+   "net": 417.07,
+   "r": 0.841,
+   "mode": "live"
   }
  ],
- "today_net": -733.0,
+ "today_net": -316.0,
  "log": [
-  "10:50  SKIP  DRREDDY     orb60     ORB60 up: max 3 trades a day",
-  "10:50  SKIP  GRASIM      orb60     ORB60 up: max 3 trades a day",
-  "10:50  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
-  "10:50  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
-  "10:50  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day",
   "10:55  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day",
   "10:55  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
   "10:55  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day",
@@ -354,12 +358,38 @@
   "12:45  SKIP  ITC         orb60     ORB60 up: max 3 trades a day",
   "12:45  SKIP  JSWSTEEL    orb15     ORB15 down: max 3 trades a day",
   "12:45  SKIP  JSWSTEEL    orb30_2r  ORB30 down: max 3 trades a day",
-  "12:45  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day"
+  "12:45  SKIP  JSWSTEEL    orb60     ORB60 down: max 3 trades a day",
+  "12:50  SKIP  CIPLA       vwap      VWAP loss: max 3 trades a day",
+  "12:50  SKIP  SUNPHARMA   orb15     ORB15 down: max 3 trades a day",
+  "12:50  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day",
+  "12:50  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day",
+  "12:55  CLOSE AXISBANK    target     @ 1426.05  net Rs +417 [orb60] (charges 57)"
  ],
- "all_trades": 777,
- "all_wins": 395,
- "all_net": -52183.0,
+ "all_trades": 778,
+ "all_wins": 396,
+ "all_net": -51766.0,
  "recent": [
+  {
+   "date": "2027-01-01",
+   "symbol": "AXISBANK",
+   "strategy": "orb60",
+   "side": "1",
+   "qty": "38",
+   "entry_time": "10:20",
+   "entry": "1413.0",
+   "stop": "1399.95",
+   "target": "1426.05",
+   "exit_time": "12:55",
+   "exit": "1426.05",
+   "reason": "target",
+   "gross": "474.32",
+   "charges": "57.25",
+   "net": "417.07",
+   "r": "0.841",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2027-01-01",
    "symbol": "NTPC",
@@ -863,27 +893,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-31",
-   "symbol": "HDFCLIFE",
-   "strategy": "gap_go",
-   "side": "-1",
-   "qty": "133",
-   "entry_time": "09:30",
-   "entry": "575.75",
-   "stop": "579.5",
-   "target": "568.25",
-   "exit_time": "12:45",
-   "exit": "579.5",
-   "reason": "stop",
-   "gross": "-529.48",
-   "charges": "74.22",
-   "net": "-603.7",
-   "r": "-1.21",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -925,7 +934,7 @@
   "2026-12-29": -2091.0,
   "2026-12-30": -5396.0,
   "2026-12-31": -2506.0,
-  "2027-01-01": -733.0
+  "2027-01-01": -316.0
  },
  "by_strategy": {
   "orb15": {
@@ -948,12 +957,12 @@
   },
   "orb60": {
    "desc": "first-hour range breakout, stop at mid, 1R",
-   "today_trades": 1,
-   "today_net": -470,
-   "open": 2,
-   "all_trades": 115,
-   "all_wins": 55,
-   "all_net": -11625
+   "today_trades": 2,
+   "today_net": -53,
+   "open": 1,
+   "all_trades": 116,
+   "all_wins": 56,
+   "all_net": -11208
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
@@ -1127,10 +1136,10 @@
    },
    "orb60": {
     "days": 39,
-    "trades": 115,
-    "net": -11625,
-    "per_trade": -101,
-    "t": -2.56,
+    "trades": 116,
+    "net": -11208,
+    "per_trade": -97,
+    "t": -2.46,
     "drawdown": -13172,
     "passed": 0,
     "of": 7,
@@ -1146,25 +1155,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "115 of 150 trades"
+      "now": "116 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -101 a trade"
+      "now": "Rs -97 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -2.56"
+      "now": "t = -2.46"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -4565 then Rs -7060"
+      "now": "Rs -5134 then Rs -6075"
      },
      {
       "id": "drawdown",
