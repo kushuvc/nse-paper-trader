@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 09:51 IST",
- "updated_ts": 1798777266,
+ "updated": "2027-01-01 10:01 IST",
+ "updated_ts": 1798777868,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -13,17 +13,6 @@
  ],
  "date": "2027-01-01",
  "open": {
-  "trap90|AXISBANK": {
-   "strategy": "trap90",
-   "symbol": "AXISBANK",
-   "side": 1,
-   "qty": 23,
-   "entry": 1394.1,
-   "stop": 1373.15,
-   "target": 1396.2,
-   "entry_time": "09:30",
-   "note": "tiny target, wide stop"
-  },
   "gap_fade|INDIGO": {
    "strategy": "gap_fade",
    "symbol": "INDIGO",
@@ -180,19 +169,30 @@
    "net": 885.84,
    "r": 3.601,
    "mode": "live"
+  },
+  {
+   "strategy": "trap90",
+   "symbol": "AXISBANK",
+   "side": 1,
+   "qty": 23,
+   "entry": 1394.1,
+   "stop": 1373.15,
+   "target": 1396.2,
+   "entry_time": "09:30",
+   "note": "tiny target, wide stop",
+   "date": "2027-01-01",
+   "exit": 1396.2,
+   "exit_time": "09:55",
+   "reason": "target",
+   "gross": 35.46,
+   "charges": 34.03,
+   "net": 1.43,
+   "r": 0.003,
+   "mode": "live"
   }
  ],
- "today_net": 1465.0,
+ "today_net": 1466.0,
  "log": [
-  "09:30  SKIP  BHARTIARTL  trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  COALINDIA   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  EICHERMOT   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ETERNAL     trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  GRASIM      trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  HDFCLIFE    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  HINDALCO    trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ICICIBANK   trap90    tiny target, wide stop: max 3 trades a day",
-  "09:30  SKIP  ITC         trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  OPEN  INDIGO      BUY     18 @ 5355.50  stop 5331.90  target 5390.00  [gap_fade: gap -1.1% fading]",
   "09:30  SKIP  INDIGO      trap90    tiny target, wide stop: max 3 trades a day",
   "09:30  SKIP  JIOFIN      trap90    tiny target, wide stop: max 3 trades a day",
@@ -243,12 +243,42 @@
   "09:50  SKIP  NESTLEIND   orb30_2r  ORB30 up: max 3 trades a day",
   "09:50  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day",
   "09:50  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day",
-  "09:50  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day"
+  "09:50  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day",
+  "09:55  CLOSE AXISBANK    target     @ 1396.20  net Rs +1 [trap90] (charges 34)",
+  "09:55  SKIP  AXISBANK    orb15     ORB15 up: max 3 trades a day",
+  "09:55  SKIP  AXISBANK    orb30_2r  ORB30 up: max 3 trades a day",
+  "09:55  SKIP  ICICIBANK   orb30_2r  ORB30 up: max 3 trades a day",
+  "09:55  SKIP  RELIANCE    orb15     ORB15 up: max 3 trades a day",
+  "09:55  SKIP  RELIANCE    orb30_2r  ORB30 up: max 3 trades a day",
+  "10:00  SKIP  HCLTECH     orb30_2r  ORB30 down: max 3 trades a day",
+  "10:00  SKIP  M&M         orb15     ORB15 up: max 3 trades a day",
+  "10:00  SKIP  M&M         orb30_2r  ORB30 up: max 3 trades a day"
  ],
- "all_trades": 772,
- "all_wins": 394,
- "all_net": -49985.0,
+ "all_trades": 773,
+ "all_wins": 395,
+ "all_net": -49984.0,
  "recent": [
+  {
+   "date": "2027-01-01",
+   "symbol": "AXISBANK",
+   "strategy": "trap90",
+   "side": "1",
+   "qty": "23",
+   "entry_time": "09:30",
+   "entry": "1394.1",
+   "stop": "1373.15",
+   "target": "1396.2",
+   "exit_time": "09:55",
+   "exit": "1396.2",
+   "reason": "target",
+   "gross": "35.46",
+   "charges": "34.03",
+   "net": "1.43",
+   "r": "0.003",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2027-01-01",
    "symbol": "ASIANPAINT",
@@ -752,27 +782,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-31",
-   "symbol": "BAJAJFINSV",
-   "strategy": "vwap",
-   "side": "-1",
-   "qty": "55",
-   "entry_time": "10:30",
-   "entry": "1806.0",
-   "stop": "1808.85",
-   "target": "1800.4",
-   "exit_time": "10:45",
-   "exit": "1800.4",
-   "reason": "target",
-   "gross": "268.33",
-   "charges": "82.18",
-   "net": "186.15",
-   "r": "1.188",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -814,7 +823,7 @@
   "2026-12-29": -2091.0,
   "2026-12-30": -5396.0,
   "2026-12-31": -2506.0,
-  "2027-01-01": 1464.0
+  "2027-01-01": 1465.0
  },
  "by_strategy": {
   "orb15": {
@@ -873,12 +882,12 @@
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
-   "today_trades": 2,
-   "today_net": 3,
-   "open": 1,
-   "all_trades": 116,
-   "all_wins": 97,
-   "all_net": -8012
+   "today_trades": 3,
+   "today_net": 4,
+   "open": 0,
+   "all_trades": 117,
+   "all_wins": 98,
+   "all_net": -8010
   },
   "learner": {
    "desc": "takes only the signals last night's model expects to profit",
@@ -1236,9 +1245,9 @@
    },
    "trap90": {
     "days": 39,
-    "trades": 116,
-    "net": -8012,
-    "per_trade": -69,
+    "trades": 117,
+    "net": -8010,
+    "per_trade": -68,
     "t": -4.45,
     "drawdown": -8065,
     "passed": 1,
@@ -1255,13 +1264,13 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "116 of 150 trades"
+      "now": "117 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -69 a trade"
+      "now": "Rs -68 a trade"
      },
      {
       "id": "luck",
@@ -1273,7 +1282,7 @@
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -2143 then Rs -5869"
+      "now": "Rs -2143 then Rs -5867"
      },
      {
       "id": "drawdown",
