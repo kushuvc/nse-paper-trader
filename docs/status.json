@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 10:51 IST",
- "updated_ts": 1798780877,
+ "updated": "2027-01-01 11:01 IST",
+ "updated_ts": 1798781479,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -277,15 +277,6 @@
  ],
  "today_net": 452.0,
  "log": [
-  "10:10  SKIP  BEL         orb30_2r  ORB30 up: max 3 trades a day",
-  "10:10  SKIP  COALINDIA   orb15     ORB15 up: max 3 trades a day",
-  "10:10  SKIP  COALINDIA   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:10  SKIP  EICHERMOT   orb15     ORB15 up: max 3 trades a day",
-  "10:10  SKIP  EICHERMOT   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:10  CLOSE INDIGO      stop       @ 5331.90  net Rs -544 [gap_fade] (charges 81)",
-  "10:10  SKIP  KOTAKBANK   orb15     ORB15 up: max 3 trades a day",
-  "10:10  SKIP  KOTAKBANK   orb30_2r  ORB30 up: max 3 trades a day",
-  "10:10  SKIP  LT          orb15     ORB15 up: max 3 trades a day",
   "10:10  SKIP  LT          orb30_2r  ORB30 up: max 3 trades a day",
   "10:10  SKIP  NTPC        orb15     ORB15 up: max 3 trades a day",
   "10:10  SKIP  NTPC        orb30_2r  ORB30 up: max 3 trades a day",
@@ -336,7 +327,16 @@
   "10:50  SKIP  GRASIM      orb60     ORB60 up: max 3 trades a day",
   "10:50  SKIP  INFY        vwap      VWAP loss: max 3 trades a day",
   "10:50  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
-  "10:50  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day"
+  "10:50  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day",
+  "10:55  SKIP  CIPLA       orb60     ORB60 down: max 3 trades a day",
+  "10:55  SKIP  INFY        orb15     ORB15 down: max 3 trades a day",
+  "10:55  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day",
+  "10:55  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day",
+  "11:00  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day",
+  "11:00  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
+  "11:00  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
+  "11:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day",
+  "11:00  SKIP  ULTRACEMCO  orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 775,
  "all_wins": 395,
