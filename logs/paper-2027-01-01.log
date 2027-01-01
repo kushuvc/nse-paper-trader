@@ -277,3 +277,9 @@ NSE's own daily file: latest saved is 2026-12-31
   vwap      3 trades, net Rs -1446
   trap90    3 trades, net Rs +4
   learner   0 trades, net Rs +0
+Shift until 15:20 IST (started 20:53)
+NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
+  2026-12-25: no file from NSE (a holiday, or not published yet)
+  2027-01-01: saved. 1810 of 2834 shares rose (64.5%), Nifty 50 25,276 (-0.14%), 33.8% of the money traded was taken for delivery, India VIX 13.28.
+1 new. 123 days saved, 2026-07-08 to 2027-01-01.
+Latest day, 2027-01-01: 1810 of 2834 shares rose (64.5%), Nifty 50 25,276 (-0.14%), 33.8% of the money traded was taken for delivery, India VIX 13.28.
