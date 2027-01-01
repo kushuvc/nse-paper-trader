@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 11:21 IST",
- "updated_ts": 1798782683,
+ "updated": "2027-01-01 11:31 IST",
+ "updated_ts": 1798783285,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -277,11 +277,6 @@
  ],
  "today_net": 452.0,
  "log": [
-  "10:25  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
-  "10:25  SKIP  M&M         orb60     ORB60 up: max 3 trades a day",
-  "10:25  OPEN  NTPC        SHORT  318 @ 313.75  stop 315.25  target 310.85  [vwap: VWAP loss]",
-  "10:25  OPEN  POWERGRID   SHORT  370 @ 270.00  stop 271.25  target 267.50  [vwap: VWAP loss]",
-  "10:25  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day",
   "10:30  SKIP  ADANIENT    orb30_2r  ORB30 up: max 3 trades a day",
   "10:30  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day",
@@ -336,7 +331,12 @@
   "11:20  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day",
   "11:20  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day",
   "11:20  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day",
-  "11:20  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day"
+  "11:20  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day",
+  "11:25  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 up: max 3 trades a day",
+  "11:25  SKIP  BAJAJ-AUTO  orb60     ORB60 up: max 3 trades a day",
+  "11:30  SKIP  BEL         orb60     ORB60 up: max 3 trades a day",
+  "11:30  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day",
+  "11:30  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 775,
  "all_wins": 395,

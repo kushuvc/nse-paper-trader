@@ -169,3 +169,8 @@ NSE's own daily file: latest saved is 2026-12-31
 11:20  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day
 11:20  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day
 11:20  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day
+11:25  SKIP  BAJAJ-AUTO  orb30_2r  ORB30 up: max 3 trades a day
+11:25  SKIP  BAJAJ-AUTO  orb60     ORB60 up: max 3 trades a day
+11:30  SKIP  BEL         orb60     ORB60 up: max 3 trades a day
+11:30  SKIP  SBIN        orb60     ORB60 down: max 3 trades a day
+11:30  SKIP  TRENT       orb60     ORB60 up: max 3 trades a day
