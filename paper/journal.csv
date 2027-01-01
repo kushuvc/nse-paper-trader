@@ -766,3 +766,5 @@ date,symbol,strategy,side,qty,entry_time,entry,stop,target,exit_time,exit,reason
 2026-12-31,MAXHEALTH,orb30_2r,-1,23,09:50,1094.6,1115.7,1052.4,15:15,1111.9,square-off,-408.05,26.86,-434.91,-0.896,live,,
 2026-12-31,ONGC,gap_fade,-1,462,09:30,215.99,216.85,213.35,15:15,216.19,square-off,-132.33,82.37,-214.7,-0.54,live,,
 2026-12-31,ULTRACEMCO,learner,-1,3,10:15,11532.0,11690.0,11216.0,15:15,11567.0,square-off,-118.86,36.73,-155.59,-0.328,live,orb30_2r,"short, before 10:30, flat market, against gap, wide stop, after usual delivery, with yesterday's market"
+2027-01-01,ASIANPAINT,trap90,1,13,09:30,2433.3,2396.8,2436.95,09:35,2436.95,target,34.79,33.57,1.22,0.003,live,,
+2027-01-01,BSE,trap90,1,8,09:30,4162.8,4100.35,4169.05,09:35,4169.05,target,36.67,35.35,1.32,0.003,live,,
