@@ -49,3 +49,25 @@ NSE's own daily file: latest saved is 2026-12-31
 09:40  SKIP  BAJAJ-AUTO  orb15     ORB15 down: max 3 trades a day
 09:40  SKIP  ETERNAL     orb15     ORB15 up: max 3 trades a day
 09:40  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day
+09:45  CLOSE ASIANPAINT  target     @ 2448.85  net Rs +205 [orb15] (charges 82)
+09:45  SKIP  BEL         orb15     ORB15 down: max 3 trades a day
+09:45  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day
+09:45  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day
+09:50  CLOSE ADANIENT    target     @ 2206.20  net Rs +371 [orb15] (charges 81)
+09:50  CLOSE ASIANPAINT  target     @ 2457.90  net Rs +886 [gap_fade] (charges 83)
+09:50  OPEN  ASIANPAINT  BUY     15 @ 2459.20  stop 2427.35  target 2522.80  [orb30_2r: ORB30 up]
+09:50  OPEN  BSE         BUY      5 @ 4201.90  stop 4110.20  target 4385.30  [orb30_2r: ORB30 up]
+09:50  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day
+09:50  OPEN  BHARTIARTL  BUY     24 @ 1973.00  stop 1952.40  target 2014.20  [orb30_2r: ORB30 up]
+09:50  SKIP  DRREDDY     orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  DRREDDY     orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  ETERNAL     orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  ITC         orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  ITC         orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  JIOFIN      orb15     ORB15 up: max 3 trades a day
+09:50  SKIP  JIOFIN      orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  NESTLEIND   orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  TATACONSUM  orb30_2r  ORB30 up: max 3 trades a day
+09:50  SKIP  TRENT       orb15     ORB15 down: max 3 trades a day
+09:50  SKIP  TRENT       orb30_2r  ORB30 down: max 3 trades a day
