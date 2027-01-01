@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 12:01 IST",
- "updated_ts": 1798785090,
+ "updated": "2027-01-01 12:11 IST",
+ "updated_ts": 1798785692,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -89,17 +89,6 @@
    "target": 1648.0,
    "entry_time": "10:25",
    "note": "ORB60 up"
-  },
-  "vwap|NTPC": {
-   "strategy": "vwap",
-   "symbol": "NTPC",
-   "side": -1,
-   "qty": 318,
-   "entry": 313.75,
-   "stop": 315.25,
-   "target": 310.85,
-   "entry_time": "10:25",
-   "note": "VWAP loss"
   }
  },
  "closed": [
@@ -282,14 +271,30 @@
    "net": -584.99,
    "r": -1.265,
    "mode": "live"
+  },
+  {
+   "strategy": "vwap",
+   "symbol": "NTPC",
+   "side": -1,
+   "qty": 318,
+   "entry": 313.75,
+   "stop": 315.25,
+   "target": 310.85,
+   "entry_time": "10:25",
+   "note": "VWAP loss",
+   "date": "2027-01-01",
+   "exit": 315.25,
+   "exit_time": "12:05",
+   "reason": "stop",
+   "gross": -517.0,
+   "charges": 82.39,
+   "net": -599.39,
+   "r": -1.257,
+   "mode": "live"
   }
  ],
- "today_net": -133.0,
+ "today_net": -733.0,
  "log": [
-  "10:35  SKIP  SHRIRAMFIN  orb15     ORB15 up: max 3 trades a day",
-  "10:35  SKIP  SHRIRAMFIN  orb30_2r  ORB30 up: max 3 trades a day",
-  "10:35  SKIP  SHRIRAMFIN  orb60     ORB60 up: max 3 trades a day",
-  "10:35  SKIP  TMPV        orb15     ORB15 up: max 3 trades a day",
   "10:35  SKIP  TMPV        orb30_2r  ORB30 up: max 3 trades a day",
   "10:35  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day",
   "10:40  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day",
@@ -345,12 +350,37 @@
   "11:35  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
   "11:35  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day",
   "11:50  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day",
-  "12:00  SKIP  TCS         vwap      VWAP loss: max 3 trades a day"
+  "12:00  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
+  "12:05  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day",
+  "12:05  CLOSE NTPC        stop       @ 315.25  net Rs -599 [vwap] (charges 82)",
+  "12:05  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day",
+  "12:10  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day"
  ],
- "all_trades": 776,
+ "all_trades": 777,
  "all_wins": 395,
- "all_net": -51584.0,
+ "all_net": -52183.0,
  "recent": [
+  {
+   "date": "2027-01-01",
+   "symbol": "NTPC",
+   "strategy": "vwap",
+   "side": "-1",
+   "qty": "318",
+   "entry_time": "10:25",
+   "entry": "313.75",
+   "stop": "315.25",
+   "target": "310.85",
+   "exit_time": "12:05",
+   "exit": "315.25",
+   "reason": "stop",
+   "gross": "-517.0",
+   "charges": "82.39",
+   "net": "-599.39",
+   "r": "-1.257",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2027-01-01",
    "symbol": "POWERGRID",
@@ -854,27 +884,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-31",
-   "symbol": "SUNPHARMA",
-   "strategy": "orb60",
-   "side": "-1",
-   "qty": "25",
-   "entry_time": "10:20",
-   "entry": "2132.9",
-   "stop": "2152.55",
-   "target": "2113.25",
-   "exit_time": "11:30",
-   "exit": "2113.25",
-   "reason": "target",
-   "gross": "470.02",
-   "charges": "56.34",
-   "net": "413.68",
-   "r": "0.842",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -916,7 +925,7 @@
   "2026-12-29": -2091.0,
   "2026-12-30": -5396.0,
   "2026-12-31": -2506.0,
-  "2027-01-01": -134.0
+  "2027-01-01": -733.0
  },
  "by_strategy": {
   "orb15": {
@@ -966,12 +975,12 @@
   },
   "vwap": {
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
-   "today_trades": 1,
-   "today_net": -585,
-   "open": 2,
-   "all_trades": 115,
+   "today_trades": 2,
+   "today_net": -1184,
+   "open": 1,
+   "all_trades": 116,
    "all_wins": 43,
-   "all_net": -12338
+   "all_net": -12937
   },
   "trap90": {
    "desc": "WARNING demo: +0.15% target / -1.5% stop",
@@ -1283,11 +1292,11 @@
    },
    "vwap": {
     "days": 39,
-    "trades": 115,
-    "net": -12338,
-    "per_trade": -107,
-    "t": -2.2,
-    "drawdown": -12398,
+    "trades": 116,
+    "net": -12937,
+    "per_trade": -112,
+    "t": -2.28,
+    "drawdown": -12998,
     "passed": 0,
     "of": 7,
     "ready": false,
@@ -1302,31 +1311,31 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "115 of 150 trades"
+      "now": "116 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -107 a trade"
+      "now": "Rs -112 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -2.20"
+      "now": "t = -2.28"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -3527 then Rs -8811"
+      "now": "Rs -2994 then Rs -9943"
      },
      {
       "id": "drawdown",
       "need": "Worst losing run under Rs 10,000",
       "ok": false,
-      "now": "Rs -12398"
+      "now": "Rs -12998"
      },
      {
       "id": "history",

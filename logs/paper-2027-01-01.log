@@ -182,3 +182,7 @@ NSE's own daily file: latest saved is 2026-12-31
 11:35  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day
 11:50  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day
 12:00  SKIP  TCS         vwap      VWAP loss: max 3 trades a day
+12:05  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day
+12:05  CLOSE NTPC        stop       @ 315.25  net Rs -599 [vwap] (charges 82)
+12:05  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day
+12:10  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day
