@@ -206,3 +206,5 @@ NSE's own daily file: latest saved is 2026-12-31
 12:50  SKIP  SUNPHARMA   orb30_2r  ORB30 down: max 3 trades a day
 12:50  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day
 12:55  CLOSE AXISBANK    target     @ 1426.05  net Rs +417 [orb60] (charges 57)
+13:00  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day
+13:00  SKIP  TCS         vwap      VWAP loss: max 3 trades a day
