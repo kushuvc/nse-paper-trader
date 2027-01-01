@@ -129,3 +129,16 @@ NSE's own daily file: latest saved is 2026-12-31
 10:35  SKIP  TMPV        orb30_2r  ORB30 up: max 3 trades a day
 10:35  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day
 10:40  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day
+10:45  CLOSE COALINDIA   stop       @ 385.55  net Rs -470 [orb60] (charges 82)
+10:45  SKIP  GRASIM      vwap      VWAP reclaim: max 3 trades a day
+10:45  SKIP  HDFCLIFE    orb60     ORB60 up: max 3 trades a day
+10:45  SKIP  HINDALCO    vwap      VWAP reclaim: max 3 trades a day
+10:45  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day
+10:45  SKIP  TITAN       orb30_2r  ORB30 up: max 3 trades a day
+10:45  SKIP  TITAN       orb60     ORB60 up: max 3 trades a day
+10:50  SKIP  ADANIPORTS  vwap      VWAP loss: max 3 trades a day
+10:50  SKIP  DRREDDY     orb60     ORB60 up: max 3 trades a day
+10:50  SKIP  GRASIM      orb60     ORB60 up: max 3 trades a day
+10:50  SKIP  INFY        vwap      VWAP loss: max 3 trades a day
+10:50  SKIP  TCS         vwap      VWAP loss: max 3 trades a day
+10:50  SKIP  TATACONSUM  vwap      VWAP loss: max 3 trades a day
