@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 11:11 IST",
- "updated_ts": 1798782081,
+ "updated": "2027-01-01 11:21 IST",
+ "updated_ts": 1798782683,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -277,13 +277,6 @@
  ],
  "today_net": 452.0,
  "log": [
-  "10:15  SKIP  SBILIFE     orb30_2r  ORB30 down: max 3 trades a day",
-  "10:15  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
-  "10:15  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
-  "10:20  OPEN  AXISBANK    BUY     38 @ 1413.00  stop 1399.95  target 1426.05  [orb60: ORB60 up]",
-  "10:20  OPEN  COALINDIA   BUY    258 @ 386.90  stop 385.55  target 388.20  [orb60: ORB60 up]",
-  "10:25  OPEN  HCLTECH     SHORT   70 @ 1419.50  stop 1424.20  target 1410.10  [vwap: VWAP loss]",
-  "10:25  OPEN  ICICIBANK   BUY     60 @ 1640.00  stop 1632.00  target 1648.00  [orb60: ORB60 up]",
   "10:25  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
   "10:25  SKIP  M&M         orb60     ORB60 up: max 3 trades a day",
   "10:25  OPEN  NTPC        SHORT  318 @ 313.75  stop 315.25  target 310.85  [vwap: VWAP loss]",
@@ -336,7 +329,14 @@
   "11:10  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
   "11:10  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day",
   "11:10  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
-  "11:10  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day"
+  "11:10  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day",
+  "11:15  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
+  "11:20  SKIP  ADANIENT    orb60     ORB60 up: max 3 trades a day",
+  "11:20  SKIP  EICHERMOT   orb60     ORB60 up: max 3 trades a day",
+  "11:20  SKIP  HINDUNILVR  orb15     ORB15 up: max 3 trades a day",
+  "11:20  SKIP  HINDUNILVR  orb30_2r  ORB30 up: max 3 trades a day",
+  "11:20  SKIP  NESTLEIND   orb60     ORB60 up: max 3 trades a day",
+  "11:20  SKIP  SUNPHARMA   vwap      VWAP loss: max 3 trades a day"
  ],
  "all_trades": 775,
  "all_wins": 395,
