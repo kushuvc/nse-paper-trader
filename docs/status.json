@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 14:46 IST",
- "updated_ts": 1798794985,
+ "updated": "2027-01-01 14:56 IST",
+ "updated_ts": 1798795587,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -313,8 +313,6 @@
  ],
  "today_net": -917.0,
  "log": [
-  "11:35  SKIP  HINDALCO    orb60     ORB60 up: max 3 trades a day",
-  "11:35  CLOSE POWERGRID   stop       @ 271.25  net Rs -585 [vwap] (charges 82)",
   "11:35  SKIP  POWERGRID   orb30_2r  ORB30 up: max 3 trades a day",
   "11:35  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day",
   "11:50  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day",
@@ -372,7 +370,9 @@
   "14:45  SKIP  AXISBANK    vwap      VWAP reclaim: after 14:30",
   "14:45  SKIP  ONGC        orb15     ORB15 up: after 14:30",
   "14:45  SKIP  ONGC        orb30_2r  ORB30 up: after 14:30",
-  "14:45  SKIP  ONGC        orb60     ORB60 up: after 14:30"
+  "14:45  SKIP  ONGC        orb60     ORB60 up: after 14:30",
+  "14:55  SKIP  BAJAJ-AUTO  vwap      VWAP reclaim: after 14:30",
+  "14:55  SKIP  RELIANCE    vwap      VWAP reclaim: after 14:30"
  ],
  "all_trades": 779,
  "all_wins": 396,
