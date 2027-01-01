@@ -107,3 +107,14 @@ NSE's own daily file: latest saved is 2026-12-31
 10:15  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day
 10:20  OPEN  AXISBANK    BUY     38 @ 1413.00  stop 1399.95  target 1426.05  [orb60: ORB60 up]
 10:20  OPEN  COALINDIA   BUY    258 @ 386.90  stop 385.55  target 388.20  [orb60: ORB60 up]
+10:25  OPEN  HCLTECH     SHORT   70 @ 1419.50  stop 1424.20  target 1410.10  [vwap: VWAP loss]
+10:25  OPEN  ICICIBANK   BUY     60 @ 1640.00  stop 1632.00  target 1648.00  [orb60: ORB60 up]
+10:25  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  M&M         orb60     ORB60 up: max 3 trades a day
+10:25  OPEN  NTPC        SHORT  318 @ 313.75  stop 315.25  target 310.85  [vwap: VWAP loss]
+10:25  OPEN  POWERGRID   SHORT  370 @ 270.00  stop 271.25  target 267.50  [vwap: VWAP loss]
+10:25  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day
+10:25  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day
+10:30  SKIP  ADANIENT    orb30_2r  ORB30 up: max 3 trades a day
+10:30  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day
+10:30  SKIP  LT          orb60     ORB60 up: max 3 trades a day

@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 10:21 IST",
- "updated_ts": 1798779071,
+ "updated": "2027-01-01 10:31 IST",
+ "updated_ts": 1798779673,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -78,6 +78,50 @@
    "target": 388.2,
    "entry_time": "10:20",
    "note": "ORB60 up"
+  },
+  "vwap|HCLTECH": {
+   "strategy": "vwap",
+   "symbol": "HCLTECH",
+   "side": -1,
+   "qty": 70,
+   "entry": 1419.5,
+   "stop": 1424.2,
+   "target": 1410.1,
+   "entry_time": "10:25",
+   "note": "VWAP loss"
+  },
+  "orb60|ICICIBANK": {
+   "strategy": "orb60",
+   "symbol": "ICICIBANK",
+   "side": 1,
+   "qty": 60,
+   "entry": 1640.0,
+   "stop": 1632.0,
+   "target": 1648.0,
+   "entry_time": "10:25",
+   "note": "ORB60 up"
+  },
+  "vwap|NTPC": {
+   "strategy": "vwap",
+   "symbol": "NTPC",
+   "side": -1,
+   "qty": 318,
+   "entry": 313.75,
+   "stop": 315.25,
+   "target": 310.85,
+   "entry_time": "10:25",
+   "note": "VWAP loss"
+  },
+  "vwap|POWERGRID": {
+   "strategy": "vwap",
+   "symbol": "POWERGRID",
+   "side": -1,
+   "qty": 370,
+   "entry": 270.0,
+   "stop": 271.25,
+   "target": 267.5,
+   "entry_time": "10:25",
+   "note": "VWAP loss"
   }
  },
  "closed": [
@@ -224,17 +268,6 @@
  ],
  "today_net": 922.0,
  "log": [
-  "09:40  SKIP  ETERNAL     orb15     ORB15 up: max 3 trades a day",
-  "09:40  SKIP  HCLTECH     orb15     ORB15 down: max 3 trades a day",
-  "09:45  SKIP  ADANIPORTS  orb15     ORB15 down: max 3 trades a day",
-  "09:45  CLOSE ASIANPAINT  target     @ 2448.85  net Rs +205 [orb15] (charges 82)",
-  "09:45  SKIP  BEL         orb15     ORB15 down: max 3 trades a day",
-  "09:45  SKIP  NESTLEIND   orb15     ORB15 up: max 3 trades a day",
-  "09:45  SKIP  SBILIFE     orb15     ORB15 down: max 3 trades a day",
-  "09:50  CLOSE ADANIENT    target     @ 2206.20  net Rs +371 [orb15] (charges 81)",
-  "09:50  CLOSE ASIANPAINT  target     @ 2457.90  net Rs +886 [gap_fade] (charges 83)",
-  "09:50  OPEN  ASIANPAINT  BUY     15 @ 2459.20  stop 2427.35  target 2522.80  [orb30_2r: ORB30 up]",
-  "09:50  OPEN  BSE         BUY      5 @ 4201.90  stop 4110.20  target 4385.30  [orb30_2r: ORB30 up]",
   "09:50  SKIP  BHARTIARTL  orb15     ORB15 up: max 3 trades a day",
   "09:50  OPEN  BHARTIARTL  BUY     24 @ 1973.00  stop 1952.40  target 2014.20  [orb30_2r: ORB30 up]",
   "09:50  SKIP  DRREDDY     orb15     ORB15 up: max 3 trades a day",
@@ -283,7 +316,18 @@
   "10:15  SKIP  TECHM       orb15     ORB15 up: max 3 trades a day",
   "10:15  SKIP  TECHM       orb30_2r  ORB30 up: max 3 trades a day",
   "10:20  OPEN  AXISBANK    BUY     38 @ 1413.00  stop 1399.95  target 1426.05  [orb60: ORB60 up]",
-  "10:20  OPEN  COALINDIA   BUY    258 @ 386.90  stop 385.55  target 388.20  [orb60: ORB60 up]"
+  "10:20  OPEN  COALINDIA   BUY    258 @ 386.90  stop 385.55  target 388.20  [orb60: ORB60 up]",
+  "10:25  OPEN  HCLTECH     SHORT   70 @ 1419.50  stop 1424.20  target 1410.10  [vwap: VWAP loss]",
+  "10:25  OPEN  ICICIBANK   BUY     60 @ 1640.00  stop 1632.00  target 1648.00  [orb60: ORB60 up]",
+  "10:25  SKIP  INDIGO      orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  M&M         orb60     ORB60 up: max 3 trades a day",
+  "10:25  OPEN  NTPC        SHORT  318 @ 313.75  stop 315.25  target 310.85  [vwap: VWAP loss]",
+  "10:25  OPEN  POWERGRID   SHORT  370 @ 270.00  stop 271.25  target 267.50  [vwap: VWAP loss]",
+  "10:25  SKIP  SBILIFE     orb60     ORB60 down: max 3 trades a day",
+  "10:25  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day",
+  "10:30  SKIP  ADANIENT    orb30_2r  ORB30 up: max 3 trades a day",
+  "10:30  SKIP  EICHERMOT   vwap      VWAP reclaim: max 3 trades a day",
+  "10:30  SKIP  LT          orb60     ORB60 up: max 3 trades a day"
  ],
  "all_trades": 774,
  "all_wins": 395,
@@ -879,7 +923,7 @@
    "desc": "first-hour range breakout, stop at mid, 1R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 2,
+   "open": 3,
    "all_trades": 114,
    "all_wins": 55,
    "all_net": -11155
@@ -906,7 +950,7 @@
    "desc": "VWAP reclaim/loss with the day's trend, 2R",
    "today_trades": 0,
    "today_net": 0,
-   "open": 0,
+   "open": 3,
    "all_trades": 114,
    "all_wins": 43,
    "all_net": -11753
