@@ -182,16 +182,8 @@ NSE's own daily file: latest saved is 2026-12-31
 11:35  SKIP  POWERGRID   orb60     ORB60 up: max 3 trades a day
 11:50  SKIP  BHARTIARTL  vwap      VWAP reclaim: max 3 trades a day
 12:00  SKIP  TCS         vwap      VWAP loss: max 3 trades a day
-12:05  SKIP  HINDUNILVR  orb60     ORB60 up: max 3 trades a day
-12:05  CLOSE NTPC        stop       @ 315.25  net Rs -599 [vwap] (charges 82)
-12:05  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day
-12:10  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day
-2027-01-01: 10 closed (6 won), 7 still open, net Rs -733 after charges
-  orb15     2 trades, net Rs +577
-  orb30_2r  0 trades, net Rs +0
-  orb60     1 trades, net Rs -470
-  gap_go    0 trades, net Rs +0
-  gap_fade  2 trades, net Rs +342
-  vwap      2 trades, net Rs -1184
-  trap90    3 trades, net Rs +4
-  learner   0 trades, net Rs +0
+Shift until 15:20 IST (started 12:15)
+NSE's own end-of-day files -> data/nse/ (looking back 7 days) ...
+  2026-12-25: no file from NSE (a holiday, or not published yet)
+0 new. 122 days saved, 2026-07-08 to 2026-12-31.
+Latest day, 2026-12-31: 1892 of 2837 shares rose (67.4%), Nifty 50 25,310 (+0.92%), 40.2% of the money traded was taken for delivery, India VIX 13.37.

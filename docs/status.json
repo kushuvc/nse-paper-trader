@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01 12:15 IST",
- "updated_ts": 1798785945,
- "in_session": false,
+ "updated": "2027-01-01 12:16 IST",
+ "updated_ts": 1798785962,
+ "in_session": true,
  "strategies": [
   "orb15",
   "orb30_2r",
