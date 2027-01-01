@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 13:06 IST",
- "updated_ts": 1798788970,
+ "updated": "2027-01-01 13:16 IST",
+ "updated_ts": 1798789571,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -304,9 +304,6 @@
  ],
  "today_net": -316.0,
  "log": [
-  "10:55  SKIP  SBIN        orb15     ORB15 down: max 3 trades a day",
-  "10:55  SKIP  SBIN        orb30_2r  ORB30 down: max 3 trades a day",
-  "11:00  SKIP  INFY        orb30_2r  ORB30 down: max 3 trades a day",
   "11:00  SKIP  INFY        orb60     ORB60 down: max 3 trades a day",
   "11:00  SKIP  ULTRACEMCO  orb15     ORB15 up: max 3 trades a day",
   "11:00  SKIP  ULTRACEMCO  orb30_2r  ORB30 up: max 3 trades a day",
@@ -363,7 +360,10 @@
   "12:50  SKIP  SUNPHARMA   orb60     ORB60 down: max 3 trades a day",
   "12:55  CLOSE AXISBANK    target     @ 1426.05  net Rs +417 [orb60] (charges 57)",
   "13:00  SKIP  ETERNAL     orb60     ORB60 up: max 3 trades a day",
-  "13:00  SKIP  TCS         vwap      VWAP loss: max 3 trades a day"
+  "13:00  SKIP  TCS         vwap      VWAP loss: max 3 trades a day",
+  "13:10  SKIP  APOLLOHOSP  orb30_2r  ORB30 up: max 3 trades a day",
+  "13:10  SKIP  APOLLOHOSP  orb60     ORB60 up: max 3 trades a day",
+  "13:10  SKIP  TATASTEEL   vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 778,
  "all_wins": 396,
