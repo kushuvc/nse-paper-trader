@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 13:56 IST",
- "updated_ts": 1798791977,
+ "updated": "2027-01-01 14:06 IST",
+ "updated_ts": 1798792579,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -313,8 +313,6 @@
  ],
  "today_net": -917.0,
  "log": [
-  "11:10  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day",
-  "11:10  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day",
   "11:15  SKIP  TATACONSUM  orb60     ORB60 up: max 3 trades a day",
   "11:20  SKIP  ADANIENT    orb60     ORB60 up: max 3 trades a day",
@@ -372,7 +370,9 @@
   "13:35  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
   "13:45  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
   "13:50  CLOSE ICICIBANK   stop       @ 1632.00  net Rs -601 [orb60] (charges 82)",
-  "13:50  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day"
+  "13:50  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day",
+  "14:05  SKIP  ETERNAL     vwap      VWAP reclaim: max 3 trades a day",
+  "14:05  SKIP  LT          vwap      VWAP reclaim: max 3 trades a day"
  ],
  "all_trades": 779,
  "all_wins": 396,
