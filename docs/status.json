@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 13:46 IST",
- "updated_ts": 1798791376,
+ "updated": "2027-01-01 13:56 IST",
+ "updated_ts": 1798791977,
  "in_session": true,
  "strategies": [
   "orb15",
@@ -67,17 +67,6 @@
    "target": 1410.1,
    "entry_time": "10:25",
    "note": "VWAP loss"
-  },
-  "orb60|ICICIBANK": {
-   "strategy": "orb60",
-   "symbol": "ICICIBANK",
-   "side": 1,
-   "qty": 60,
-   "entry": 1640.0,
-   "stop": 1632.0,
-   "target": 1648.0,
-   "entry_time": "10:25",
-   "note": "ORB60 up"
   }
  },
  "closed": [
@@ -300,12 +289,30 @@
    "net": 417.07,
    "r": 0.841,
    "mode": "live"
+  },
+  {
+   "strategy": "orb60",
+   "symbol": "ICICIBANK",
+   "side": 1,
+   "qty": 60,
+   "entry": 1640.0,
+   "stop": 1632.0,
+   "target": 1648.0,
+   "entry_time": "10:25",
+   "note": "ORB60 up",
+   "date": "2027-01-01",
+   "exit": 1632.0,
+   "exit_time": "13:50",
+   "reason": "stop",
+   "gross": -519.26,
+   "charges": 81.74,
+   "net": -601.0,
+   "r": -1.252,
+   "mode": "live"
   }
  ],
- "today_net": -316.0,
+ "today_net": -917.0,
  "log": [
-  "11:10  SKIP  BAJFINANCE  orb60     ORB60 up: max 3 trades a day",
-  "11:10  SKIP  JSWSTEEL    vwap      VWAP loss: max 3 trades a day",
   "11:10  SKIP  MAXHEALTH   vwap      VWAP loss: max 3 trades a day",
   "11:10  SKIP  NESTLEIND   vwap      VWAP reclaim: max 3 trades a day",
   "11:10  SKIP  TATACONSUM  vwap      VWAP reclaim: max 3 trades a day",
@@ -363,12 +370,35 @@
   "13:35  SKIP  BAJAJFINSV  vwap      VWAP loss: max 3 trades a day",
   "13:35  SKIP  DRREDDY     vwap      VWAP reclaim: max 3 trades a day",
   "13:35  SKIP  RELIANCE    orb60     ORB60 down: max 3 trades a day",
-  "13:45  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day"
+  "13:45  SKIP  HDFCBANK    vwap      VWAP loss: max 3 trades a day",
+  "13:50  CLOSE ICICIBANK   stop       @ 1632.00  net Rs -601 [orb60] (charges 82)",
+  "13:50  SKIP  TECHM       orb60     ORB60 down: max 3 trades a day"
  ],
- "all_trades": 778,
+ "all_trades": 779,
  "all_wins": 396,
- "all_net": -51766.0,
+ "all_net": -52367.0,
  "recent": [
+  {
+   "date": "2027-01-01",
+   "symbol": "ICICIBANK",
+   "strategy": "orb60",
+   "side": "1",
+   "qty": "60",
+   "entry_time": "10:25",
+   "entry": "1640.0",
+   "stop": "1632.0",
+   "target": "1648.0",
+   "exit_time": "13:50",
+   "exit": "1632.0",
+   "reason": "stop",
+   "gross": "-519.26",
+   "charges": "81.74",
+   "net": "-601.0",
+   "r": "-1.252",
+   "mode": "live",
+   "via": "",
+   "setup": ""
+  },
   {
    "date": "2027-01-01",
    "symbol": "AXISBANK",
@@ -872,27 +902,6 @@
    "mode": "live",
    "via": "",
    "setup": ""
-  },
-  {
-   "date": "2026-12-31",
-   "symbol": "TMPV",
-   "strategy": "vwap",
-   "side": "-1",
-   "qty": "411",
-   "entry_time": "10:30",
-   "entry": "243.05",
-   "stop": "243.7",
-   "target": "241.75",
-   "exit_time": "12:55",
-   "exit": "243.7",
-   "reason": "stop",
-   "gross": "-307.16",
-   "charges": "82.42",
-   "net": "-389.58",
-   "r": "-1.458",
-   "mode": "live",
-   "via": "",
-   "setup": ""
   }
  ],
  "by_day": {
@@ -934,7 +943,7 @@
   "2026-12-29": -2091.0,
   "2026-12-30": -5396.0,
   "2026-12-31": -2506.0,
-  "2027-01-01": -316.0
+  "2027-01-01": -917.0
  },
  "by_strategy": {
   "orb15": {
@@ -957,12 +966,12 @@
   },
   "orb60": {
    "desc": "first-hour range breakout, stop at mid, 1R",
-   "today_trades": 2,
-   "today_net": -53,
-   "open": 1,
-   "all_trades": 116,
+   "today_trades": 3,
+   "today_net": -654,
+   "open": 0,
+   "all_trades": 117,
    "all_wins": 56,
-   "all_net": -11208
+   "all_net": -11809
   },
   "gap_go": {
    "desc": "gap >=1% that continues: join, 2R",
@@ -1136,10 +1145,10 @@
    },
    "orb60": {
     "days": 39,
-    "trades": 116,
-    "net": -11208,
-    "per_trade": -97,
-    "t": -2.46,
+    "trades": 117,
+    "net": -11809,
+    "per_trade": -101,
+    "t": -2.57,
     "drawdown": -13172,
     "passed": 0,
     "of": 7,
@@ -1155,25 +1164,25 @@
       "id": "trades",
       "need": "150+ paper trades",
       "ok": false,
-      "now": "116 of 150 trades"
+      "now": "117 of 150 trades"
      },
      {
       "id": "profit",
       "need": "Profit per trade after charges",
       "ok": false,
-      "now": "Rs -97 a trade"
+      "now": "Rs -101 a trade"
      },
      {
       "id": "luck",
       "need": "Too strong to be luck (t of 3 or more)",
       "ok": false,
-      "now": "t = -2.46"
+      "now": "t = -2.57"
      },
      {
       "id": "steady",
       "need": "Profitable in both halves",
       "ok": false,
-      "now": "Rs -5134 then Rs -6075"
+      "now": "Rs -5134 then Rs -6676"
      },
      {
       "id": "drawdown",
