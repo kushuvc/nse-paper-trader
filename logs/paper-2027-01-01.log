@@ -248,3 +248,13 @@ NSE's own daily file: latest saved is 2026-12-31
 15:15  CLOSE BHARTIARTL  square-off @ 1971.00  net Rs -117 [orb30_2r] (charges 50)
 15:15  CLOSE HCLTECH     square-off @ 1421.50  net Rs -262 [vwap] (charges 82)
 15:15  SKIP  ULTRACEMCO  vwap      VWAP reclaim: past square-off
+15:20  SKIP  GRASIM      vwap      VWAP reclaim: past square-off
+2027-01-01: 17 closed (7 won), 0 still open, net Rs -1758 after charges
+  orb15     3 trades, net Rs +410
+  orb30_2r  3 trades, net Rs -412
+  orb60     3 trades, net Rs -654
+  gap_go    0 trades, net Rs +0
+  gap_fade  2 trades, net Rs +342
+  vwap      3 trades, net Rs -1446
+  trap90    3 trades, net Rs +4
+  learner   0 trades, net Rs +0

@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01 15:16 IST",
- "updated_ts": 1798796790,
- "in_session": true,
+ "updated": "2027-01-01 15:20 IST",
+ "updated_ts": 1798797041,
+ "in_session": false,
  "strategies": [
   "orb15",
   "orb30_2r",
@@ -357,7 +357,6 @@
  ],
  "today_net": -1758.0,
  "log": [
-  "12:05  SKIP  NTPC        orb60     ORB60 up: max 3 trades a day",
   "12:10  SKIP  HDFCBANK    orb60     ORB60 up: max 3 trades a day",
   "12:20  SKIP  COALINDIA   vwap      VWAP reclaim: max 3 trades a day",
   "12:20  SKIP  ICICIBANK   vwap      VWAP reclaim: max 3 trades a day",
@@ -416,7 +415,8 @@
   "15:15  CLOSE BSE         square-off @ 4176.30  net Rs -159 [orb30_2r] (charges 22)",
   "15:15  CLOSE BHARTIARTL  square-off @ 1971.00  net Rs -117 [orb30_2r] (charges 50)",
   "15:15  CLOSE HCLTECH     square-off @ 1421.50  net Rs -262 [vwap] (charges 82)",
-  "15:15  SKIP  ULTRACEMCO  vwap      VWAP reclaim: past square-off"
+  "15:15  SKIP  ULTRACEMCO  vwap      VWAP reclaim: past square-off",
+  "15:20  SKIP  GRASIM      vwap      VWAP reclaim: past square-off"
  ],
  "all_trades": 784,
  "all_wins": 396,
